@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What can I make? | The Spice Atlas</title>
+<meta name="description" content="Traditional recipes, desserts, savory dishes, drinks and modern interpretations for every spice in the atlas.">
+<meta property="og:title" content="What can I make? | The Spice Atlas">
+<meta property="og:description" content="Traditional recipes, desserts, savory dishes, drinks and modern interpretations for every spice in the atlas.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="preconnect" href="https://thumb.wikimedia.org">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas.css?v=1796078479">
+<script>document.documentElement.className='js'</script>
+</head>
+<body class="no-hero p-cook">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-head>
+  <a class="wordmark" href="index.html" aria-label="The Spice Atlas, home"><span>The</span> Spice Atlas</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main"><a href="atlas.html">The Map</a><a href="library.html">Library</a><a href="flavor.html">Flavor</a><a href="cook.html" aria-current="page">Cook</a><a href="stories.html">Stories</a></nav>
+</header>
+<main id="main">
+<header class="page-head wrap"><p class="eyebrow">What can I make?</p><h1>Cook with what you have discovered</h1><p class="dek">Every dish and recipe in the atlas, by spice and by course. Traditional preparations are marked apart from modern ones.</p></header>
+<section class="cook wrap">
+  <div class="cook-tools">
+    <div><h2 class="minor">Cook with</h2><div class="chips" role="group" aria-label="Filter by spice" data-cook-spice></div></div>
+    <div><h2 class="minor">I feel like</h2><div class="chips" role="group" aria-label="Filter by course" data-cook-course></div></div>
+  </div>
+  <h2 class="minor">Recipes written out in full</h2>
+  <ul class="recipe-list" data-cook-recipes></ul>
+  <h2 class="minor">Dishes to know</h2>
+  <div class="cook-dishes" data-cook-dishes aria-live="polite"></div>
+  <p class="empty" data-cook-empty hidden>No dishes match both choices yet. Clear one of them to see more.</p>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">The Spice Atlas</p>
+      <p class="foot-line">Explore the origin. Discover the story. Experience the flavor.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="atlas.html">The Map</a><a href="library.html">Library</a><a href="flavor.html">Flavor</a><a href="cook.html" aria-current="page">Cook</a><a href="stories.html">Stories</a><a href="credits.html">Sources and credits</a>
+    </nav>
+    <p class="foot-note">A spice is never just an ingredient. It is a plant, a landscape, a livelihood, a tradition, a history, an aroma and, in the end, a meal shared with others.</p>
+  </div>
+</footer>
+<script src="assets/atlas.js?v=1796078479" defer></script>
+<script src="assets/data.js?v=1796078479" defer></script><script src="assets/explore.js?v=1796078479" defer></script>
+</body>
+</html>

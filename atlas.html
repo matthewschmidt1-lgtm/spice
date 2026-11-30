@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World Spice Map | The Spice Atlas</title>
+<meta name="description" content="An interactive atlas of where spices originated, where they grow today and the routes that carried them.">
+<meta property="og:title" content="The World Spice Map | The Spice Atlas">
+<meta property="og:description" content="An interactive atlas of where spices originated, where they grow today and the routes that carried them.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="preconnect" href="https://thumb.wikimedia.org">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas.css?v=1796078479">
+<script>document.documentElement.className='js'</script>
+</head>
+<body class="no-hero p-atlas">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-head>
+  <a class="wordmark" href="index.html" aria-label="The Spice Atlas, home"><span>The</span> Spice Atlas</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main"><a href="atlas.html" aria-current="page">The Map</a><a href="library.html">Library</a><a href="flavor.html">Flavor</a><a href="cook.html">Cook</a><a href="stories.html">Stories</a></nav>
+</header>
+<main id="main">
+<header class="page-head wrap"><p class="eyebrow">The World Spice Map</p><h1>Where the world&#x27;s spices come from</h1><p class="dek">Choose a spice, or select a country, to see where it began, where it grows now and how it travelled.</p></header>
+<section class="atlas wrap" aria-label="Interactive world spice map">
+  <div class="atlas-bar">
+    <div class="layers" role="group" aria-label="Map layers">
+      <label><input type="checkbox" data-layer="origin" checked><i class="mk mk-origin"></i>Historical origins</label>
+      <label><input type="checkbox" data-layer="modern" checked><i class="mk mk-modern"></i>Grown today</label>
+      <label><input type="checkbox" data-layer="routes" checked><i class="mk-route"></i>Trade routes</label>
+    </div>
+    <button type="button" class="reset" data-atlas-reset>Show whole world</button>
+  </div>
+  <div class="atlas-layout">
+    <div class="map map-atlas" data-map="atlas" role="application" aria-label="World map of spice origins and growing regions. Every spice is also listed in the panel beside the map."></div>
+    <aside class="atlas-panel" aria-live="polite">
+      <div data-atlas-detail></div>
+      <h2 class="minor">The spices</h2>
+      <ul class="atlas-spices" data-atlas-list></ul>
+    </aside>
+  </div>
+  <p class="map-foot">Origins follow botanical and historical consensus where there is one, and are marked debated where there is not. Growing regions show major commercial producers, not every place a spice is planted. Routes are drawn only where a written record survives.</p>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">The Spice Atlas</p>
+      <p class="foot-line">Explore the origin. Discover the story. Experience the flavor.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="atlas.html" aria-current="page">The Map</a><a href="library.html">Library</a><a href="flavor.html">Flavor</a><a href="cook.html">Cook</a><a href="stories.html">Stories</a><a href="credits.html">Sources and credits</a>
+    </nav>
+    <p class="foot-note">A spice is never just an ingredient. It is a plant, a landscape, a livelihood, a tradition, a history, an aroma and, in the end, a meal shared with others.</p>
+  </div>
+</footer>
+<script src="assets/atlas.js?v=1796078479" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" defer></script><script src="assets/data.js?v=1796078479" defer></script><script src="assets/map.js?v=1796078479" defer></script>
+</body>
+</html>

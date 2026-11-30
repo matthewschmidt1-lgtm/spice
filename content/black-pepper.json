@@ -1,0 +1,926 @@
+{
+ "slug": "black-pepper",
+ "name": "Black Pepper",
+ "botanical": "Piper nigrum L.",
+ "family": "Piperaceae",
+ "category": "Fruits and berries",
+ "part_used": "Dried fruit of the vine, picked green for black pepper, ripe for white",
+ "regions_line": "Malabar Coast, Vietnam, Brazil, Sumatra, Bangka and Kampot",
+ "origin": {
+  "label": "Western Ghats, south-western India",
+  "certainty": "established",
+  "note": "Piper nigrum is native to the wet evergreen forests of the Western Ghats, where wild vines still grow, and it was first brought into cultivation on the Malabar Coast below them. When that happened is not recorded. [1][2]"
+ },
+ "tagline": "One Malabar berry, picked three ways",
+ "accent": "#2E4B2B",
+ "intro": [
+  "Black pepper is the dried fruit of Piper nigrum, a woody vine native to the rain-soaked forests of the Western Ghats in south-western India. On the Malabar Coast it still climbs the way it does in the wild, up the trunks of living trees, in house gardens where jackfruit, areca palm and coconut share the ground. For well over a thousand years this coast was the main source of the pepper that reached the Mediterranean, and the trade made and unmade ports from Muziris to Venice and Lisbon. [1][3]",
+  "Black, white and green peppercorns are not different plants. All three are the same berry, picked at a different stage and handled in a different way: dried whole in the sun for black, soaked and stripped of its skin for white, preserved before it can darken for green. Vietnam now harvests far more than India, and Brazil and Indonesia are major growers, yet the trade still sells its best grades under the names Malabar and Tellicherry, the old address left on the sack. [1][2]"
+ ],
+ "character": {
+  "aroma": "Woody and resinous, with pine, citrus peel and a faint floral lift from the essential oil held in the wrinkled outer skin.",
+  "flavor": "A clean, slow-building heat from piperine that sits on the tongue and the back of the throat, with a mild bitterness behind it.",
+  "culinary": "Simmered whole in stocks and pickles, cracked coarse for crusts and masalas, and ground at the last moment as the everyday seasoning of much of the world."
+ },
+ "hero": {
+  "file": "Pfefferplantage im Seeds of Hope Projekt im Lake Periyar Nationalpark.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pfefferplantage_im_Seeds_of_Hope_Projekt_im_Lake_Periyar_Nationalpark.jpg/1920px-Pfefferplantage_im_Seeds_of_Hope_Projekt_im_Lake_Periyar_Nationalpark.jpg",
+  "w": 1920,
+  "h": 1440,
+  "alt": "Pickers on tall bamboo ladders among rows of leafy pepper vines trained up slender living trees",
+  "caption": "Pepper harvest on single-pole bamboo ladders in a smallholder plantation beside Periyar National Park, in the hills of southern Kerala.",
+  "credit": "Bäuerliche Erzeugergemeinschaft Schwäbisch Hall",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pfefferplantage_im_Seeds_of_Hope_Projekt_im_Lake_Periyar_Nationalpark.jpg"
+ },
+ "botanical_plate": {
+  "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 144) (8231737637).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_144%29_%288231737637%29.jpg",
+  "w": 1402,
+  "h": 1978,
+  "alt": "Colour botanical plate of a flowering pepper branch with heart-shaped leaves, flower spikes and details of the fruit",
+  "caption": "Piper nigrum from Koehler's Medizinal-Pflanzen, published in Gera, Germany, around 1890.",
+  "credit": "Franz Eugen Koehler, Koehler's Medizinal-Pflanzen (Biodiversity Heritage Library)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_144%29_%288231737637%29.jpg"
+ },
+ "land": {
+  "place": "The Malabar Coast and the Western Ghats foothills, Kerala",
+  "paragraphs": [
+   "Kerala is a strip of land between about 35 and 120 kilometres wide, held between the Arabian Sea and the wall of the Western Ghats. The south-west monsoon breaks against those hills in early June and by September has delivered most of the year's rain, around 3,000 millimetres in an average year. Behind the beaches lie lagoons and backwaters, then laterite midlands of coconut, areca and rubber, then the high ranges: the Wayanad plateau in the north and the cardamom and tea country of Idukki in the south. These two hill districts are the heart of Kerala's pepper. [1][2]",
+   "Pepper here is seldom a field crop. The traditional homestead is a mixed garden around a house of laterite block and timber under a steep clay-tile roof, built to shed monsoon rain, and the vines are trained up whatever is already standing: jackfruit, mango, areca palm, coconut, or the thorny coral tree, called murikku, planted for the purpose. In Wayanad, and across the state line in Kodagu in Karnataka, the vines climb the silver oaks that shade coffee. A family may own a few dozen vines or a few hundred, and the spikes are picked by hand from a single-pole bamboo ladder. [1][2]",
+   "The harvest runs downhill to the coast. For centuries the collecting point has been Kochi, where the spice warehouses of Mattancherry and Jew Town stand along the harbour beside the Paradesi Synagogue of 1568, and where pepper is still cleaned, graded and bagged for export. About 30 kilometres north lies the country of older Muziris, the port Roman ships sailed for. In the kitchen, pepper was the heat of Malabar cooking long before chillies arrived from the Americas in the sixteenth century, and it still leads in pepper-roasted chicken and beef and in the dry-ginger coffee called chukku kaapi. [3]"
+  ],
+  "facts": [
+   {
+    "label": "Terrain",
+    "value": "Coastal backwaters, laterite midlands and the forested slopes of the Western Ghats, all within a few hours of each other"
+   },
+   {
+    "label": "Climate",
+    "value": "Humid tropical; south-west monsoon from June to September, a lighter north-east monsoon in October and November"
+   },
+   {
+    "label": "Elevation",
+    "value": "Pepper is grown from sea level to about 1,500 metres"
+   },
+   {
+    "label": "Architecture",
+    "value": "Laterite and timber houses with steep clay-tile roofs and deep verandas; tile-roofed spice godowns on the Kochi waterfront"
+   },
+   {
+    "label": "At the market",
+    "value": "Garbled pepper in jute sacks, graded by sieve size in the warehouses of Mattancherry"
+   },
+   {
+    "label": "On the table",
+    "value": "Coarsely crushed pepper with curry leaves, coconut oil and shallots; pepper and dry ginger in chukku kaapi"
+   }
+  ],
+  "regions": [
+   {
+    "name": "Wayanad",
+    "country": "India",
+    "lat": 11.61,
+    "lon": 76.08,
+    "kind": "origin",
+    "note": "A forested plateau in the Ghats of northern Kerala where pepper climbs the shade trees of coffee gardens and homesteads."
+   },
+   {
+    "name": "Idukki",
+    "country": "India",
+    "lat": 9.75,
+    "lon": 77.12,
+    "kind": "origin",
+    "note": "The high ranges of southern Kerala, a leading pepper district, where the harvest runs later than on the plains."
+   },
+   {
+    "name": "Muziris",
+    "country": "India",
+    "lat": 10.16,
+    "lon": 76.21,
+    "kind": "historic",
+    "note": "The pepper port named in Greek, Latin and Tamil sources of the first centuries CE, generally placed near Kodungallur and Pattanam."
+   },
+   {
+    "name": "Kochi",
+    "country": "India",
+    "lat": 9.96,
+    "lon": 76.26,
+    "kind": "historic",
+    "note": "The harbour that the Portuguese, Dutch and British held in turn, and still the centre of the Malabar pepper trade at Mattancherry."
+   },
+   {
+    "name": "Central Highlands",
+    "country": "Vietnam",
+    "lat": 12.67,
+    "lon": 108.04,
+    "kind": "modern",
+    "note": "The basalt plateaus of Đắk Lắk, Đắk Nông and Gia Lai, core of the world's largest pepper harvest."
+   },
+   {
+    "name": "Tomé-Açu, Pará",
+    "country": "Brazil",
+    "lat": -2.42,
+    "lon": -48.15,
+    "kind": "modern",
+    "note": "The Amazonian settlement where Japanese immigrants established Brazilian pepper growing in the 1930s."
+   },
+   {
+    "name": "Lampung",
+    "country": "Indonesia",
+    "lat": -5.1,
+    "lon": 105.3,
+    "kind": "modern",
+    "note": "The southern tip of Sumatra, source of Lampung black pepper and a pepper coast since before European contact."
+   },
+   {
+    "name": "Muntok, Bangka",
+    "country": "Indonesia",
+    "lat": -2.07,
+    "lon": 105.16,
+    "kind": "modern",
+    "note": "The island port that gave its name to Muntok white pepper, made by retting ripe berries in water."
+   },
+   {
+    "name": "Kampot",
+    "country": "Cambodia",
+    "lat": 10.61,
+    "lon": 104.18,
+    "kind": "modern",
+    "note": "Small farms near the Gulf of Thailand whose black, red and white pepper carries a protected geographical indication."
+   }
+  ],
+  "images": [
+   {
+    "file": "Wayanad tea plantations and forests Kerala India.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Wayanad_tea_plantations_and_forests_Kerala_India.jpg/1920px-Wayanad_tea_plantations_and_forests_Kerala_India.jpg",
+    "w": 1920,
+    "h": 1440,
+    "alt": "Green hills with tea gardens and forest under low cloud, a mountain ridge behind",
+    "caption": "Plantations and forest on the Wayanad plateau in the Western Ghats of northern Kerala.",
+    "credit": "Ms Sarah Welch",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wayanad_tea_plantations_and_forests_Kerala_India.jpg"
+   },
+   {
+    "file": "Pepper House, a Spice Warehouse, Fort Kochi, Kerala, India.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pepper_House%2C_a_Spice_Warehouse%2C_Fort_Kochi%2C_Kerala%2C_India.jpg/1920px-Pepper_House%2C_a_Spice_Warehouse%2C_Fort_Kochi%2C_Kerala%2C_India.jpg",
+    "w": 1920,
+    "h": 1080,
+    "alt": "Two-storey whitewashed warehouse buildings with clay-tile roofs around a grass courtyard",
+    "caption": "Pepper House, a historic spice warehouse in Fort Kochi, built around a courtyard under clay-tile roofs and now used as an art space.",
+    "credit": "N. Vivekananthamoorthy",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pepper_House%2C_a_Spice_Warehouse%2C_Fort_Kochi%2C_Kerala%2C_India.jpg"
+   },
+   {
+    "file": "Spice Warehouse on Bazaar Street in Mattancherry..JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Spice_Warehouse_on_Bazaar_Street_in_Mattancherry..JPG/1920px-Spice_Warehouse_on_Bazaar_Street_in_Mattancherry..JPG",
+    "w": 1920,
+    "h": 1440,
+    "alt": "Open sacks of dried spices standing on the floor of a dim warehouse with wooden shelving",
+    "caption": "A spice warehouse on the bazaar street of Mattancherry, Kochi, the old centre of the Malabar spice trade.",
+    "credit": "Rudolph.A.furtado",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spice_Warehouse_on_Bazaar_Street_in_Mattancherry..JPG"
+   }
+  ]
+ },
+ "cultivation": {
+  "paragraphs": [
+   "Piper nigrum is a perennial climber. Its main stems grip a support with short roots at every node and can reach ten metres, though growers usually keep them within reach of a ladder. The fruit is borne on the side branches, on hanging spikes about a finger long that carry dozens of small berries each. The plant wants what the Ghats foothills give it: heat, humidity, 2,000 millimetres of rain or more, broken shade and a well-drained soil rich in humus. Waterlogged roots invite Phytophthora foot rot, the disease growers call quick wilt, which can kill a vine in weeks. [1][2][9]",
+   "Vines are raised from cuttings, traditionally taken from the runner shoots at the base of a good mother vine, and set at the foot of the standard with the first monsoon rains. They begin to bear in the third or fourth year and reach full yield around the seventh or eighth. Karimunda remains the best known of Kerala's many traditional cultivars, and Panniyur 1, bred at the research station at Panniyur in Kannur district, was the first hybrid. Vietnam grows the same species very differently, in dense, irrigated, heavily fed stands on posts of concrete, brick or dead timber. [1][2][9]"
+  ],
+  "facts": [
+   {
+    "label": "Plant",
+    "value": "Perennial woody climbing vine of the family Piperaceae, productive for 15 to 20 years or more"
+   },
+   {
+    "label": "Part used",
+    "value": "The fruit, a small single-seeded drupe borne on hanging spikes"
+   },
+   {
+    "label": "Soil",
+    "value": "Well-drained, humus-rich loam or laterite soil, slightly acid, about pH 5.5 to 6.5"
+   },
+   {
+    "label": "Climate",
+    "value": "Humid tropics with 2,000 to 3,000 mm of rain and a short dry spell before flowering"
+   },
+   {
+    "label": "Propagation",
+    "value": "Rooted cuttings from runner shoots, trained up living trees or posts"
+   },
+   {
+    "label": "Time to first harvest",
+    "value": "Third or fourth year; full bearing by the seventh or eighth"
+   }
+  ],
+  "timeline": [
+   {
+    "when": "February to April",
+    "what": "The dry months. Runner shoots are cut and rooted in nursery bags, and the base of each vine is mulched against the heat."
+   },
+   {
+    "when": "May to June",
+    "what": "Pre-monsoon showers bring a flush of new shoots and flower spikes. Rooted cuttings are planted at the foot of their standards as the monsoon sets in."
+   },
+   {
+    "when": "June to September",
+    "what": "The south-west monsoon. Spikes flower and set fruit, new growth is tied to the standard, and the support trees are lopped to let in light."
+   },
+   {
+    "when": "October to November",
+    "what": "Berries swell and harden on the spike through the lighter rains of the north-east monsoon."
+   },
+   {
+    "when": "November to February",
+    "what": "Harvest, six to eight months after flowering: from November on the plains, running into February and March in the high ranges of Idukki and Wayanad."
+   }
+  ],
+  "image": {
+   "file": "Pepper negrum on tree support.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pepper_negrum_on_tree_support.jpg/1920px-Pepper_negrum_on_tree_support.jpg",
+   "w": 1920,
+   "h": 1440,
+   "alt": "A pepper vine with glossy leaves and long hanging spikes of green berries climbing a tree trunk",
+   "caption": "A pepper vine in fruit on a living tree standard on a misty day in Kerala.",
+   "credit": "Schlawensko",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pepper_negrum_on_tree_support.jpg"
+  }
+ },
+ "craft": {
+  "paragraphs": [
+   "Picking starts when one or two berries on a spike have turned orange or red and the rest are full and hard. Pickers climb single-pole bamboo ladders, snap the spikes off whole and drop them into a bag slung from the shoulder. The berries are threshed from their stalks, traditionally by treading the heaped spikes underfoot, then spread on bamboo mats or clean concrete in the sun. Over several days the green skin oxidises, shrivels and turns black around the pale seed. Many farmers first dip the berries in boiling water for a minute, which speeds drying and gives an even, darker colour. [1][9]",
+   "White pepper starts with riper fruit. The berries are bagged and steeped in water, ideally running, for a week or more until the skin softens and rots loose. It is rubbed away, and the bare seed is washed and dried to a pale cream. This is the specialty of Bangka island in Indonesia, sold as Muntok white. Green pepper is the unripe berry kept from darkening, either in brine or by rapid dehydration or freeze-drying. Before export, black pepper is garbled, an old trade word for cleaning and sieving, and the boldest Malabar berries are sold as Tellicherry Garbled Extra Bold. [1][2]"
+  ],
+  "steps": [
+   {
+    "title": "Picking",
+    "text": "Whole spikes are taken by hand when the first berries on them turn orange or red, in several rounds as the vine ripens unevenly."
+   },
+   {
+    "title": "Threshing",
+    "text": "Berries are separated from the stalks by treading or rubbing the heaped spikes, or with a small mechanical thresher."
+   },
+   {
+    "title": "Blanching",
+    "text": "An optional dip of about a minute in boiling water cleans the berries and speeds the browning reaction in the skin."
+   },
+   {
+    "title": "Sun drying",
+    "text": "Berries are spread thin on mats or concrete and raked for several days until black, wrinkled and dry enough to rattle, at roughly 10 to 12 percent moisture."
+   },
+   {
+    "title": "Garbling",
+    "text": "The dried crop is winnowed and sieved to remove stalks, dust and light, hollow berries, then sorted by size into trade grades."
+   },
+   {
+    "title": "Bagging",
+    "text": "Graded pepper is packed in clean, dry sacks and kept off the floor and away from damp until shipment."
+   }
+  ],
+  "by_the_numbers": {
+   "figure": "3 kg",
+   "text": "of fresh green berries, roughly, dry down to one kilogram of black pepper [9]"
+  },
+  "images": [
+   {
+    "file": "Pfefferpflücker im Seeds of Hope Projekt im Lake Periyar Nationalpark.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pfefferpfl%C3%BCcker_im_Seeds_of_Hope_Projekt_im_Lake_Periyar_Nationalpark.jpg/1920px-Pfefferpfl%C3%BCcker_im_Seeds_of_Hope_Projekt_im_Lake_Periyar_Nationalpark.jpg",
+    "w": 1920,
+    "h": 2868,
+    "alt": "A man standing on a ladder reaches into a tall pepper vine, a cloth harvest bag slung over his shoulder",
+    "caption": "A pepper picker at work with his shoulder bag in a plantation beside Periyar National Park, Kerala.",
+    "credit": "Bäuerliche Erzeugergemeinschaft Schwäbisch Hall",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pfefferpfl%C3%BCcker_im_Seeds_of_Hope_Projekt_im_Lake_Periyar_Nationalpark.jpg"
+   },
+   {
+    "file": "Pepper drying in Munnar Hills-WUS07149.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pepper_drying_in_Munnar_Hills-WUS07149.jpg/1920px-Pepper_drying_in_Munnar_Hills-WUS07149.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Rectangles of green and black pepper berries spread on tarpaulins on a flat white rooftop, with palms and forested hills behind",
+    "caption": "Pepper at different stages of drying on a rooftop in the Munnar hills of Idukki, Kerala.",
+    "credit": "Rainer Halama",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pepper_drying_in_Munnar_Hills-WUS07149.jpg"
+   }
+  ]
+ },
+ "journey": {
+  "paragraphs": [
+   "Pepper reached the Mediterranean long before anyone there knew where it grew. By the first century CE, captains sailing from Roman Egypt had learned to ride the summer monsoon straight across the Arabian Sea from the mouth of the Red Sea to Muziris, load pepper, and return on the winter winds. The Periplus of the Erythraean Sea, a merchant's handbook of that century, says large ships went to Muziris and Nelcynda for the sheer volume of pepper, and Tamil poems of the same age describe foreign ships arriving with gold and leaving with pepper. Excavations since 2007 at Pattanam, north of Kochi, have produced Roman amphora sherds, and the site is widely, though not universally, identified with Muziris. [4][7]",
+   "After Rome, the trade passed through Arab, Persian, Gujarati and Jewish merchants to Alexandria, and from there Venetian galleys carried it into Europe. Breaking that chain was the purpose of Vasco da Gama's voyage, which reached Calicut in May 1498. Portuguese forts followed, then the Dutch, who took Cochin in 1663, then the English at Tellicherry. Meanwhile the vine itself had travelled. It was established in Sumatra and Java well before Europeans arrived, American ships from Salem made fortunes in Sumatran pepper after 1797, and in the twentieth century it was planted at scale in Brazil and then Vietnam. [3][8][10]"
+  ],
+  "timeline": [
+   {
+    "date": "1213 BCE",
+    "title": "Peppercorns in a pharaoh's nose",
+    "text": "Black peppercorns were found in the nostrils of the mummy of Ramesses II when it was examined in Paris in 1976. How they reached Egypt from India is not known. [8]",
+    "status": "documented"
+   },
+   {
+    "date": "c. 1st to 3rd century CE",
+    "title": "Muchiri in Tamil verse",
+    "text": "Poems of the Sangam anthologies describe the fine ships of the Yavanas, the westerners, coming to Muchiri on the Periyar with gold and returning with pepper. [7]",
+    "status": "documented"
+   },
+   {
+    "date": "c. 40 to 70 CE",
+    "title": "The Periplus names the pepper ports",
+    "text": "A Greek merchant's guide lists Muziris and Nelcynda as the marts for pepper, grown in a district it calls Cottonara, and describes the monsoon sailing from Egypt. [4]",
+    "status": "documented"
+   },
+   {
+    "date": "77 CE",
+    "title": "Pliny prices it",
+    "text": "In his Natural History, Pliny gives Roman prices per pound of 15 denarii for long pepper, 7 for white and 4 for black. [5]",
+    "status": "documented"
+   },
+   {
+    "date": "2nd century CE",
+    "title": "The Muziris papyrus",
+    "text": "A papyrus now in Vienna records a loan agreement and customs valuation for a cargo shipped from Muziris to Alexandria aboard a ship called the Hermapollon. Pepper is reconstructed as the bulk of the load. [7]",
+    "status": "documented"
+   },
+   {
+    "date": "408 CE",
+    "title": "Rome ransomed in pepper",
+    "text": "According to the historian Zosimus, the Goth Alaric lifted his siege of Rome for a ransom that included 3,000 pounds of pepper along with gold, silver and silk. [8]",
+    "status": "documented"
+   },
+   {
+    "date": "1341",
+    "title": "A flood remakes the coast",
+    "text": "A great flood of the Periyar in 1341 is traditionally credited with silting the harbour of Muziris and opening the estuary at Kochi. The date rests on later tradition.",
+    "status": "interpretation"
+   },
+   {
+    "date": "May 1498",
+    "title": "Da Gama anchors off Calicut",
+    "text": "Vasco da Gama's ships reached the Malabar Coast by way of the Cape of Good Hope with a pilot taken on at Malindi, opening a direct sea route between Europe and the pepper ports. [8][10]",
+    "status": "documented"
+   },
+   {
+    "date": "c. 1500",
+    "title": "The vines and the rain",
+    "text": "A story told across Kerala has the Zamorin of Calicut, warned that the Portuguese were carrying off pepper cuttings, reply that they could take the vines but not the monsoon. No contemporary record of the remark is known.",
+    "status": "legend"
+   },
+   {
+    "date": "1797",
+    "title": "Salem finds Sumatra",
+    "text": "Captain Jonathan Carnes returned to Salem, Massachusetts, in the schooner Rajah with a cargo of pepper bought direct on the west coast of Sumatra. [10]",
+    "status": "documented"
+   }
+  ],
+  "routes": [
+   {
+    "name": "Monsoon route from Muziris to Alexandria",
+    "era": "1st and 2nd centuries CE",
+    "points": [
+     [
+      10.16,
+      76.21,
+      "Muziris"
+     ],
+     [
+      14.0,
+      58.0,
+      "Arabian Sea"
+     ],
+     [
+      12.4,
+      47.0,
+      "Gulf of Aden"
+     ],
+     [
+      12.55,
+      43.35,
+      "Bab el-Mandeb"
+     ],
+     [
+      20.5,
+      38.3,
+      "Red Sea"
+     ],
+     [
+      23.91,
+      35.47,
+      "Berenike"
+     ],
+     [
+      31.2,
+      29.92,
+      "Alexandria"
+     ]
+    ]
+   },
+   {
+    "name": "Venetian galleys from Alexandria",
+    "era": "13th to 15th centuries",
+    "points": [
+     [
+      31.2,
+      29.92,
+      "Alexandria"
+     ],
+     [
+      34.3,
+      25.0,
+      "South of Crete"
+     ],
+     [
+      37.0,
+      19.5,
+      "Ionian Sea"
+     ],
+     [
+      40.2,
+      18.9,
+      "Strait of Otranto"
+     ],
+     [
+      43.2,
+      15.2,
+      "Adriatic Sea"
+     ],
+     [
+      45.43,
+      12.34,
+      "Venice"
+     ]
+    ]
+   },
+   {
+    "name": "Cape route of Vasco da Gama",
+    "era": "1497 to 1498",
+    "points": [
+     [
+      38.7,
+      -9.2,
+      "Lisbon"
+     ],
+     [
+      15.0,
+      -24.0,
+      "Cape Verde Islands"
+     ],
+     [
+      -36.0,
+      19.0,
+      "Cape of Good Hope"
+     ],
+     [
+      -33.0,
+      31.0,
+      "Indian Ocean"
+     ],
+     [
+      -16.0,
+      42.0,
+      "Mozambique Channel"
+     ],
+     [
+      -3.22,
+      40.2,
+      "Malindi"
+     ],
+     [
+      11.25,
+      75.77,
+      "Calicut"
+     ]
+    ]
+   }
+  ],
+  "today": "Vietnam is the largest grower by a wide margin. FAO figures for 2023 put world production at about 855,000 tonnes, of which Vietnam harvested some 257,000, close to a third, followed by Brazil with 127,000, Indonesia with 70,000 and India with 66,000. [12] India eats most of what it grows and imports pepper as well, and the coffee estates of Kodagu and Chikkamagaluru in Karnataka now rival Kerala's homesteads in output. The crop travels as whole dried berries, bagged and packed into shipping containers, to grinders and packers in North America, Europe, the Gulf and Asia. Origin names carry weight again: Malabar pepper and Kampot pepper are both protected geographical indications."
+ },
+ "preservation": {
+  "paragraphs": [
+   "On the Malabar Coast, dried pepper has long travelled and waited in jute gunny sacks, stacked in the thick-walled, tile-roofed godowns of Mattancherry. The principle is simple: the berry is its own container. The wrinkled black skin and the hard seed beneath hold the volatile oil in, so whole pepper dried to around 11 or 12 percent moisture keeps its character for years if it stays dry. Damp is the real danger, because under-dried pepper moulds in the sack. [1][9]",
+   "Export pepper today is packed in new jute or woven polypropylene bags, often with a liner, and international standards set limits for moisture, light berries and extraneous matter. At home, buy whole peppercorns and grind them as needed. Ground pepper loses its aroma within months as the oils evaporate, and light slowly breaks down piperine, so a clear grinder on a sunny windowsill is the worst place for it. [1][6]"
+  ],
+  "facts": [
+   {
+    "label": "Whole",
+    "value": "Two to three years in good condition, and usable well beyond that"
+   },
+   {
+    "label": "Ground",
+    "value": "Aroma fades noticeably within three to four months"
+   },
+   {
+    "label": "Enemies",
+    "value": "Moisture, light, heat and air, in roughly that order"
+   },
+   {
+    "label": "Best container",
+    "value": "An airtight tin or opaque jar in a cool cupboard, with a small working supply in the mill"
+   },
+   {
+    "label": "Signs of age",
+    "value": "Heat without fragrance, a dusty or musty smell, berries that crush to grey powder with no oily sheen"
+   }
+  ],
+  "image": {
+   "file": "നാടൻ-കുരുമുളക്സംഭരണകേന്ദ്രം.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%E0%B4%A8%E0%B4%BE%E0%B4%9F%E0%B5%BB-%E0%B4%95%E0%B5%81%E0%B4%B0%E0%B5%81%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D%E0%B4%B8%E0%B4%82%E0%B4%AD%E0%B4%B0%E0%B4%A3%E0%B4%95%E0%B5%87%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%8D%E0%B4%B0%E0%B4%82.jpg/1920px-%E0%B4%A8%E0%B4%BE%E0%B4%9F%E0%B5%BB-%E0%B4%95%E0%B5%81%E0%B4%B0%E0%B5%81%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D%E0%B4%B8%E0%B4%82%E0%B4%AD%E0%B4%B0%E0%B4%A3%E0%B4%95%E0%B5%87%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%8D%E0%B4%B0%E0%B4%82.jpg",
+   "w": 1920,
+   "h": 1296,
+   "alt": "Five workers scoop a heap of dried black pepper from a concrete yard into jute sacks beside a blue steel drum",
+   "caption": "Dried pepper is measured into jute sacks at a local collection yard in Kerala.",
+   "credit": "Challiyan",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%A8%E0%B4%BE%E0%B4%9F%E0%B5%BB-%E0%B4%95%E0%B5%81%E0%B4%B0%E0%B5%81%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D%E0%B4%B8%E0%B4%82%E0%B4%AD%E0%B4%B0%E0%B4%A3%E0%B4%95%E0%B5%87%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%8D%E0%B4%B0%E0%B4%82.jpg"
+  }
+ },
+ "flavor": {
+  "paragraphs": [
+   "Pepper's heat and pepper's smell are two separate things. The pungency comes from piperine, an alkaloid that makes up roughly 5 to 9 percent of good black pepper. It is far milder than the capsaicin of chillies, by about a hundredfold, and it builds more slowly. The aroma comes from an essential oil, a few percent of the berry by weight and held largely in the outer skin, dominated by terpenes such as sabinene, pinene, limonene and caryophyllene, which give the pine, citrus and wood notes. [1][6]",
+   "This explains the three colours. White pepper, having lost its skin, keeps the heat but little of the fresh aroma, and the soaking adds a musty, fermented note that cooks in southern China, Indonesia and northern Europe value in pale soups and sauces. Green pepper is softer and herbal. The peppery smell itself was traced in 2008 to rotundone, a compound detectable at minute concentrations, which also gives some Syrah wines their pepper note. [6][11]"
+  ],
+  "profile": {
+   "sweet": 0,
+   "earthy": 2,
+   "warm": 4,
+   "floral": 1,
+   "smoky": 0,
+   "citrusy": 2,
+   "peppery": 5,
+   "pungent": 4,
+   "bitter": 1,
+   "hot": 3
+  },
+  "compounds": [
+   {
+    "name": "Piperine",
+    "note": "The alkaloid responsible for the heat: steady, slow to build, felt on the tongue and throat"
+   },
+   {
+    "name": "Rotundone",
+    "note": "A sesquiterpene that carries the unmistakable peppery smell, potent at trace levels"
+   },
+   {
+    "name": "Sabinene",
+    "note": "A terpene of the essential oil that reads as fresh, woody and slightly citrus"
+   },
+   {
+    "name": "Beta-caryophyllene",
+    "note": "A woody, clove-like terpene that gives the aroma its warm base"
+   }
+  ],
+  "in_the_pan": "Piperine survives ordinary cooking and dissolves in fat and alcohol far more readily than in water, so pepper warmed briefly in oil, butter or ghee tastes rounder and hotter. The aromatic oils are volatile and long simmering drives them off, which is why cooks add whole or cracked pepper early for depth and grind more over the dish at the end for fragrance. Scorched pepper turns acrid.",
+  "pairings": [
+   {
+    "name": "Pecorino Romano",
+    "why": "The whole of Rome's cacio e pepe: sharp sheep's cheese, toasted pepper and pasta water"
+   },
+   {
+    "name": "Beef",
+    "why": "From the cracked crust of a French steak au poivre to Kerala's dry-fried beef with coconut"
+   },
+   {
+    "name": "Crab",
+    "why": "Stir-fried with green peppercorns in Kep and Kampot, and with crushed black pepper in Singapore"
+   },
+   {
+    "name": "Coconut",
+    "why": "Coconut oil and fried coconut slivers carry pepper through the meat dishes of Kerala"
+   },
+   {
+    "name": "Curry leaves",
+    "why": "Crackled in oil with crushed pepper at the start or finish of many Malabar dishes"
+   },
+   {
+    "name": "Garlic",
+    "why": "Pounded together with pepper for Tamil pepper rasam and for Khmer stir-fries"
+   },
+   {
+    "name": "Ginger",
+    "why": "Dry ginger and pepper are boiled together in Kerala's chukku kaapi"
+   },
+   {
+    "name": "Tamarind",
+    "why": "Its sourness frames pepper's heat in the thin pepper rasam of Tamil Nadu"
+   },
+   {
+    "name": "Lime",
+    "why": "Salt, ground pepper and lime juice make the table dip for grilled meat and seafood in Vietnam and Cambodia"
+   },
+   {
+    "name": "Strawberries",
+    "why": "A few turns of the mill over sugared berries is a modern Italian and French habit"
+   }
+  ],
+  "cuisines": [
+   "Malabar and Kerala",
+   "Tamil",
+   "Roman",
+   "French",
+   "Vietnamese",
+   "Khmer",
+   "Singaporean"
+  ]
+ },
+ "dishes": [
+  {
+   "name": "Erachi ularthiyathu",
+   "region": "Central Kerala, India",
+   "course": "Savory",
+   "kind": "traditional",
+   "background": "The dry-fried beef of Kerala's Syrian Christian households. The meat is first cooked with spices until tender, then fried slowly with coconut slivers and curry leaves until dark and almost dry.",
+   "role": "Pepper supplies the main heat and the dark, woody edge, added in the masala and again coarsely crushed at the end.",
+   "ingredients": [
+    "beef",
+    "black pepper",
+    "coconut slivers",
+    "curry leaves",
+    "shallots",
+    "ginger",
+    "garlic",
+    "coconut oil"
+   ],
+   "technique": "Pressure-cook or simmer spiced beef until tender, then fry it down in coconut oil with shallots, coconut and curry leaves, finishing with fresh crushed pepper.",
+   "image": {
+    "file": "Traditional Beef Ularthiyathu.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Traditional_Beef_Ularthiyathu.JPG/1920px-Traditional_Beef_Ularthiyathu.JPG",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Dark, dry-fried pieces of beef with curry leaves in a black iron pan",
+    "caption": "Beef ularthiyathu, fried down with coconut and curry leaves, Kerala.",
+    "credit": "Shobha Elizabeth John",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_Beef_Ularthiyathu.JPG"
+   }
+  },
+  {
+   "name": "Chukku kaapi",
+   "region": "Kerala, India",
+   "course": "Drink",
+   "kind": "traditional",
+   "background": "A hot, dark household drink of the Kerala monsoon, named for chukku, dry ginger. Recipes vary by family, but dry ginger, black pepper and palm jaggery are constant.",
+   "role": "Crushed peppercorns give a throat-warming heat that stands up to the jaggery.",
+   "ingredients": [
+    "dry ginger",
+    "black peppercorns",
+    "palm jaggery",
+    "coffee powder",
+    "tulsi leaves",
+    "water"
+   ],
+   "technique": "Crush the ginger and pepper, boil with water and jaggery for several minutes, add coffee powder, then strain into glasses.",
+   "image": null
+  },
+  {
+   "name": "Cá kho tộ",
+   "region": "Mekong Delta, southern Vietnam",
+   "course": "Savory",
+   "kind": "traditional",
+   "background": "Catfish braised in a clay pot with fish sauce and dark caramel, an everyday dish of southern Vietnamese home cooking, eaten with plain rice and a sour soup.",
+   "role": "A heavy hand of ground black pepper cuts the sweetness of the caramel and the salt of the fish sauce.",
+   "ingredients": [
+    "catfish steaks",
+    "fish sauce",
+    "caramel sauce",
+    "shallots",
+    "garlic",
+    "black pepper",
+    "bird's eye chilli"
+   ],
+   "technique": "Marinate the fish with fish sauce, sugar and pepper, then simmer it gently in caramel and a little water in a clay pot until the sauce is thick and glossy.",
+   "image": {
+    "file": "Phú Quốc 2022 (cá kho tộ) (2).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ph%C3%BA_Qu%E1%BB%91c_2022_%28c%C3%A1_kho_t%E1%BB%99%29_%282%29.jpg/1920px-Ph%C3%BA_Qu%E1%BB%91c_2022_%28c%C3%A1_kho_t%E1%BB%99%29_%282%29.jpg",
+    "w": 1920,
+    "h": 2560,
+    "alt": "Fish steaks in a dark caramel sauce with chopped spring onion in a small metal pot on a red tablecloth",
+    "caption": "Cá kho tộ, caramelised braised fish, served in its pot on Phú Quốc island in southern Vietnam.",
+    "credit": "Phương Huy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ph%C3%BA_Qu%E1%BB%91c_2022_%28c%C3%A1_kho_t%E1%BB%99%29_%282%29.jpg"
+   }
+  },
+  {
+   "name": "Kdam chha mrech kchei",
+   "region": "Kep and Kampot, Cambodia",
+   "course": "Savory",
+   "kind": "traditional",
+   "background": "Crab stir-fried with fresh green peppercorns is the signature plate of the crab market at Kep, a few kilometres from the pepper farms of Kampot.",
+   "role": "Whole sprigs of green pepper are eaten with the crab, bursting with a bright, herbal heat that dried pepper cannot give.",
+   "ingredients": [
+    "blue swimmer crab",
+    "fresh green peppercorns on the stem",
+    "garlic",
+    "spring onion",
+    "fish sauce",
+    "palm sugar"
+   ],
+   "technique": "Fry garlic in a hot wok, add cracked crab and the peppercorn sprigs, and toss with fish sauce, a little sugar and spring onion until the crab is just cooked.",
+   "image": {
+    "file": "Fried crab with green pepper.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fried_crab_with_green_pepper.jpg/1920px-Fried_crab_with_green_pepper.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Stir-fried crab pieces with spring onion and sprigs of green peppercorns on a white square plate",
+    "caption": "Fried crab with fresh green pepper at Kep, on the Cambodian coast next to Kampot.",
+    "credit": "eric yeargan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried_crab_with_green_pepper.jpg"
+   }
+  },
+  {
+   "name": "Pfeffernüsse",
+   "region": "Northern Germany",
+   "course": "Dessert and baking",
+   "kind": "traditional",
+   "background": "Small domed spice biscuits baked for Advent and Christmas, with cousins in the Dutch pepernoten and Danish pebernødder. The name means pepper nuts, and it recalls a time when northern European bakers used the word pepper loosely for costly imported spices in general.",
+   "role": "A measured pinch of ground pepper, often white, gives a dry warmth beneath the honey, cinnamon, clove and cardamom.",
+   "ingredients": [
+    "flour",
+    "honey",
+    "sugar",
+    "butter",
+    "egg",
+    "ground pepper",
+    "cinnamon",
+    "cloves",
+    "icing sugar"
+   ],
+   "technique": "Make a stiff honey and spice dough, rest it, roll into small balls, bake until firm, and glaze or dust with icing sugar.",
+   "image": {
+    "file": "Ostfrkueche-1827.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ostfrkueche-1827.jpg/1920px-Ostfrkueche-1827.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "A blue and white plate piled with small pale domed biscuits on a wooden table",
+    "caption": "East Frisian Pfeffernüsse from the North Sea coast of Germany.",
+    "credit": "Matthias Süßen",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ostfrkueche-1827.jpg"
+   }
+  },
+  {
+   "name": "Black pepper crab",
+   "region": "Singapore",
+   "course": "Modern",
+   "kind": "contemporary",
+   "background": "A creation of Singapore's seafood restaurants in the second half of the twentieth century, and with chilli crab one of the city's two famous crab dishes. It is fried dry, not cooked in a sauce.",
+   "role": "Pepper is the dish: several tablespoons, coarsely crushed and toasted, coat every piece of shell.",
+   "ingredients": [
+    "mud crab",
+    "black peppercorns",
+    "butter",
+    "garlic",
+    "shallots",
+    "oyster sauce",
+    "soy sauce"
+   ],
+   "technique": "Fry the cracked crab until just cooked, then toss it in a wok of butter, garlic and a large quantity of toasted crushed pepper with a little oyster and soy sauce.",
+   "image": {
+    "file": "Black pepper crab, New Ubin Seafood, Singapore - 20150424.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Black_pepper_crab%2C_New_Ubin_Seafood%2C_Singapore_-_20150424.jpg/1920px-Black_pepper_crab%2C_New_Ubin_Seafood%2C_Singapore_-_20150424.jpg",
+    "w": 1920,
+    "h": 1440,
+    "alt": "Crab in a dark, glossy coating of crushed black pepper on a blue and white platter",
+    "caption": "Black pepper crab at a seafood restaurant in Sin Ming, Singapore.",
+    "credit": "Smuconlaw",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_pepper_crab%2C_New_Ubin_Seafood%2C_Singapore_-_20150424.jpg"
+   },
+   "feature": true
+  }
+ ],
+ "kitchen": {
+  "simple": {
+   "title": "Cacio e pepe",
+   "origin": "Rome, Lazio",
+   "kind": "traditional",
+   "intro": "Three ingredients and a technique: pasta, Pecorino Romano and a great deal of black pepper, bound with starchy cooking water. It is the plainest way to taste what freshly cracked, toasted pepper can do.",
+   "serves": "2",
+   "time": "20 minutes",
+   "ingredients": [
+    "200 g tonnarelli or spaghetti",
+    "100 g Pecorino Romano, very finely grated",
+    "2 teaspoons whole black peppercorns (about 6 g)",
+    "Salt"
+   ],
+   "steps": [
+    "Crack the peppercorns coarsely in a mortar or under a heavy pan. Toast them in a wide dry frying pan over medium heat for about a minute, until fragrant, then take the pan off the heat.",
+    "Boil the pasta in about 2 litres of lightly salted water, less water than usual so that it turns cloudy with starch. Cook until two minutes short of done.",
+    "Put the cheese in a bowl. Ladle out a cup of pasta water and let it cool for a minute, then work 3 to 4 tablespoons of it into the cheese to make a thick, smooth paste.",
+    "Add a small ladle of pasta water to the pepper pan and return it to medium heat. Lift the pasta into the pan and toss for a minute or two, adding water as needed, until it is just cooked and coated in a little starchy liquid.",
+    "Take the pan off the heat and wait 30 seconds. Add the cheese paste and toss hard, loosening with a spoonful of pasta water at a time, until the sauce is creamy and clings. Serve at once with more pepper."
+   ],
+   "note": "The cheese clumps if it meets boiling liquid. Taking the pan off the heat before adding it is the whole secret."
+  },
+  "adventurous": {
+   "title": "Kerala pepper chicken (kurumulaku kozhi)",
+   "origin": "Kerala, Malabar Coast",
+   "kind": "traditional",
+   "intro": "A home-style dry roast in which black pepper, not chilli, carries the heat, the way Malabar cooking was seasoned before chillies arrived. Every household has its own proportions; this is a representative version.",
+   "serves": "4",
+   "time": "1 hour, plus 30 minutes marinating",
+   "ingredients": [
+    "800 g chicken on the bone, cut into small pieces",
+    "1 1/2 tablespoons black peppercorns (about 12 g), coarsely crushed",
+    "1/2 teaspoon ground turmeric",
+    "1 tablespoon lemon juice",
+    "1 teaspoon salt, or to taste",
+    "3 tablespoons coconut oil",
+    "1 teaspoon fennel seeds",
+    "2 sprigs curry leaves",
+    "250 g shallots or 2 medium onions, thinly sliced",
+    "20 g ginger (a 3 cm piece), crushed",
+    "6 cloves garlic, crushed",
+    "2 green chillies, slit",
+    "1 tablespoon ground coriander",
+    "100 ml water"
+   ],
+   "steps": [
+    "Rub the chicken with two thirds of the crushed pepper, the turmeric, lemon juice and salt. Leave for 30 minutes.",
+    "Heat the coconut oil in a wide, heavy pan over medium heat. Add the fennel seeds and one sprig of curry leaves, and when they crackle add the shallots. Fry for 8 to 10 minutes, stirring, until soft and golden brown.",
+    "Add the ginger, garlic and green chillies and fry for 2 minutes. Stir in the ground coriander and cook for 30 seconds.",
+    "Add the chicken with its marinade and turn it in the pan for 5 minutes until it loses its raw colour. Pour in the water, cover, and cook on low heat for 20 to 25 minutes until the chicken is tender.",
+    "Uncover, raise the heat to medium and fry for 8 to 10 minutes, stirring often, until the liquid has gone and the masala coats the chicken darkly.",
+    "Stir in the remaining pepper and curry leaves, cook for one more minute, and rest for five minutes before serving with rice, parotta or appam."
+   ],
+   "note": "Crush the pepper just before cooking and keep it coarse. Fine pre-ground pepper makes the dish dusty and flat."
+  },
+  "tips": [
+   "Buy whole peppercorns and grind as you cook. Nothing else makes as much difference.",
+   "For crusts and dry roasts, crack peppercorns under a heavy pan or in a mortar. Uneven pieces give bursts of heat that a fine grind cannot.",
+   "Toast whole or cracked pepper in a dry pan for a minute before using it as a main flavour. Stop as soon as it smells fragrant.",
+   "Season twice in long-cooked dishes: early for depth of heat, and again at the table for aroma.",
+   "Choose white pepper for its own fermented character in pale soups and stir-fries, not only to hide black specks."
+  ],
+  "substitutions": [
+   "There is no true substitute for black pepper. If you have none, leave it out rather than reach for chilli, which gives a different kind of heat.",
+   "White pepper can stand in for black where only heat is wanted, but it lacks the fresh aroma and brings its own musty note. Use a little less.",
+   "Long pepper, Piper longum, is the closest relative in the spice cupboard: hotter, sweeter and more resinous. Grate it and use sparingly.",
+   "Green peppercorns in brine are a different ingredient, soft and herbal. They do not replace dried pepper, and dried pepper does not replace them."
+  ],
+  "storage": "Keep whole peppercorns airtight, dry and out of the light, and they stay good for two to three years. Buy ground pepper only in small amounts and use it within a few months.",
+  "related": [
+   "Long pepper",
+   "Cardamom",
+   "Ginger",
+   "Turmeric"
+  ]
+ },
+ "sources": [
+  {
+   "id": 1,
+   "cite": "Ravindran, P. N. (ed.). Black Pepper: Piper nigrum. Medicinal and Aromatic Plants, Industrial Profiles. Harwood Academic Publishers, 2000."
+  },
+  {
+   "id": 2,
+   "cite": "Nair, K. P. Prabhakaran. Agronomy and Economy of Black Pepper and Cardamom: The King and Queen of Spices. Elsevier, 2011."
+  },
+  {
+   "id": 3,
+   "cite": "Dalby, Andrew. Dangerous Tastes: The Story of Spices. British Museum Press, 2000."
+  },
+  {
+   "id": 4,
+   "cite": "Casson, Lionel. The Periplus Maris Erythraei: Text with Introduction, Translation, and Commentary. Princeton University Press, 1989."
+  },
+  {
+   "id": 5,
+   "cite": "Pliny the Elder. Natural History, Book 12. Translated by H. Rackham. Loeb Classical Library, Harvard University Press, 1945."
+  },
+  {
+   "id": 6,
+   "cite": "McGee, Harold. On Food and Cooking: The Science and Lore of the Kitchen. Revised edition. Scribner, 2004."
+  },
+  {
+   "id": 7,
+   "cite": "De Romanis, Federico. The Indo-Roman Pepper Trade and the Muziris Papyrus. Oxford University Press, 2020."
+  },
+  {
+   "id": 8,
+   "cite": "Turner, Jack. Spice: The History of a Temptation. Alfred A. Knopf, 2004."
+  },
+  {
+   "id": 9,
+   "cite": "ICAR Indian Institute of Spices Research. Black Pepper. Extension pamphlet. Kozhikode, Kerala, 2015."
+  },
+  {
+   "id": 10,
+   "cite": "Shaffer, Marjorie. Pepper: A History of the World's Most Influential Spice. Thomas Dunne Books, St. Martin's Press, 2013."
+  },
+  {
+   "id": 11,
+   "cite": "Wood, C., Siebert, T. E., Parker, M., et al. From Wine to Pepper: Rotundone, an Obscure Sesquiterpene, Is a Potent Spicy Aroma Compound. Journal of Agricultural and Food Chemistry 56 (10), 2008, pp. 3738 to 3744."
+  },
+  {
+   "id": 12,
+   "cite": "Food and Agriculture Organization of the United Nations. FAOSTAT: Crops and livestock products, Pepper (Piper spp.). FAO, Rome."
+  }
+ ]
+}

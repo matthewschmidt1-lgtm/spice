@@ -1,0 +1,1117 @@
+{
+ "home_hero": {
+  "file": "DRYING CHILLIES,DORNALA,AP - panoramio.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/DRYING_CHILLIES%2CDORNALA%2CAP_-_panoramio.jpg/1920px-DRYING_CHILLIES%2CDORNALA%2CAP_-_panoramio.jpg",
+  "w": 1920,
+  "h": 1440,
+  "alt": "Wide fields of red chili peppers spread on the ground to dry, with green scrub, a line of low hills and a broad cloudy sky behind",
+  "caption": "Red chilies drying in the sun at Dornala, Andhra Pradesh, India, in January 2014.",
+  "credit": "Rajaraman Sundaram",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:DRYING_CHILLIES,DORNALA,AP_-_panoramio.jpg"
+ },
+ "home_secondary": [
+  {
+   "file": "Spice market in Marrakech, 20250125 1103 7191.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Spice_market_in_Marrakech%2C_20250125_1103_7191.jpg/1920px-Spice_market_in_Marrakech%2C_20250125_1103_7191.jpg",
+   "w": 1920,
+   "h": 1282,
+   "alt": "A covered market lane lined with green painted spice stalls, sacks and cones of ground spices, with shoppers walking past",
+   "caption": "A spice seller's lane in the souks of Marrakech, Morocco, January 2025.",
+   "credit": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spice_market_in_Marrakech,_20250125_1103_7191.jpg"
+  },
+  {
+   "file": "Biber Kurutma.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Biber_Kurutma.jpg/1920px-Biber_Kurutma.jpg",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Dozens of strings of red peppers hanging to dry on the wall of an old timber and mud brick house, with a woman in the doorway",
+   "caption": "Strings of red peppers drying on a house wall in Çukurören, Bilecik province, Turkey.",
+   "credit": "Turpcan",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Biber_Kurutma.jpg"
+  }
+ ],
+ "lesser_known": [
+  "grains-of-paradise",
+  "sumac",
+  "sichuan-pepper",
+  "fenugreek"
+ ],
+ "entries": [
+  {
+   "slug": "cloves",
+   "name": "Cloves",
+   "botanical": "Syzygium aromaticum (L.) Merr. & L.M.Perry",
+   "family": "Myrtaceae",
+   "category": "Flowers and stigmas",
+   "part_used": "Dried unopened flower buds",
+   "origin": {
+    "label": "Maluku Islands, Indonesia",
+    "lat": 0.79,
+    "lon": 127.38,
+    "certainty": "established",
+    "note": "The clove tree is native to a handful of small volcanic islands in North Maluku, among them Ternate, Tidore, Moti, Makian and Bacan."
+   },
+   "producers": [
+    {
+     "name": "Minahasa, North Sulawesi",
+     "country": "Indonesia",
+     "lat": 1.3,
+     "lon": 124.9
+    },
+    {
+     "name": "Analanjirofo coast",
+     "country": "Madagascar",
+     "lat": -17.38,
+     "lon": 49.41
+    },
+    {
+     "name": "Zanzibar and Pemba",
+     "country": "Tanzania",
+     "lat": -5.2,
+     "lon": 39.77
+    }
+   ],
+   "summary": "Cloves are the dried, unopened flower buds of an evergreen tree native to a few small volcanic islands in North Maluku, among them Ternate and Tidore. In the seventeenth century the Dutch East India Company confined the crop to Ambon and cut down trees elsewhere to hold its monopoly, until the French administrator Pierre Poivre had seedlings smuggled to Mauritius in 1770. From there the tree reached Zanzibar and Madagascar. The flavour is hot, sweet and slightly numbing, dominated by eugenol. Cloves season rice, braises, pickles and baked fruit, and much of Indonesia's harvest goes into kretek cigarettes.",
+   "flavors": [
+    "warm",
+    "sweet",
+    "pungent"
+   ],
+   "pairings": [
+    "Orange",
+    "Apple",
+    "Pork",
+    "Rice",
+    "Onion",
+    "Red wine"
+   ],
+   "dishes": [
+    {
+     "name": "Biryani",
+     "region": "South Asia"
+    },
+    {
+     "name": "Pilau",
+     "region": "Zanzibar and the Swahili coast"
+    },
+    {
+     "name": "Glühwein",
+     "region": "Germany and Austria"
+    }
+   ],
+   "image": {
+    "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 125) (8231728869).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_125%29_%288231728869%29.jpg",
+    "w": 1399,
+    "h": 1969,
+    "alt": "Botanical plate of a clove branch with leaves and clusters of red flower buds, with details of bud, flower and fruit",
+    "caption": "Clove, from Köhler's Medizinal-Pflanzen, 1890, labelled with the older name Caryophyllus aromaticus.",
+    "credit": "Köhler's Medizinal-Pflanzen, via Biodiversity Heritage Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_125)_(8231728869).jpg"
+   }
+  },
+  {
+   "slug": "nutmeg",
+   "name": "Nutmeg",
+   "botanical": "Myristica fragrans Houtt.",
+   "family": "Myristicaceae",
+   "category": "Seeds",
+   "part_used": "Dried seed kernel",
+   "origin": {
+    "label": "Banda Islands, Indonesia",
+    "lat": -4.52,
+    "lon": 129.9,
+    "certainty": "established",
+    "note": "Myristica fragrans is native to the Banda Islands in the south of Maluku, which were the world's only source of nutmeg and mace until the late eighteenth century."
+   },
+   "producers": [
+    {
+     "name": "Banda Islands, Maluku",
+     "country": "Indonesia",
+     "lat": -4.52,
+     "lon": 129.9
+    },
+    {
+     "name": "Siau Island, North Sulawesi",
+     "country": "Indonesia",
+     "lat": 2.72,
+     "lon": 125.4
+    },
+    {
+     "name": "Grenada",
+     "country": "Grenada",
+     "lat": 12.11,
+     "lon": -61.68
+    },
+    {
+     "name": "Central Kerala",
+     "country": "India",
+     "lat": 10.0,
+     "lon": 76.6
+    }
+   ],
+   "summary": "Nutmeg is the seed kernel of Myristica fragrans, an evergreen tree native to the Banda Islands of eastern Indonesia. The same apricot-like fruit also yields mace, the red aril wrapped around the seed. For centuries the Bandas were the world's only source, and in the Treaty of Breda of 1667 England gave up its claim to the tiny Banda island of Run while keeping Manhattan, taken from the Dutch three years earlier. Freshly grated, nutmeg is warm, sweet and resinous. It belongs in white sauces, creamed spinach, custards, sausages and filled pasta.",
+   "flavors": [
+    "warm",
+    "sweet",
+    "earthy"
+   ],
+   "pairings": [
+    "Milk",
+    "Spinach",
+    "Potato",
+    "Cheese",
+    "Egg",
+    "Pumpkin"
+   ],
+   "dishes": [
+    {
+     "name": "Béchamel sauce",
+     "region": "France"
+    },
+    {
+     "name": "Tortellini in brodo",
+     "region": "Bologna and Modena, Italy"
+    },
+    {
+     "name": "Eggnog",
+     "region": "United States and Britain"
+    }
+   ],
+   "image": {
+    "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 132) (8231732301).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_132%29_%288231732301%29.jpg",
+    "w": 1393,
+    "h": 1987,
+    "alt": "Botanical plate of a nutmeg branch in flower, with the split fruit showing the seed wrapped in red mace",
+    "caption": "Nutmeg, Myristica fragrans, from Köhler's Medizinal-Pflanzen, 1890: the open fruit shows seed and aril.",
+    "credit": "Köhler's Medizinal-Pflanzen, via Biodiversity Heritage Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_132)_(8231732301).jpg"
+   }
+  },
+  {
+   "slug": "mace",
+   "name": "Mace",
+   "botanical": "Myristica fragrans Houtt.",
+   "family": "Myristicaceae",
+   "category": "Fruits and berries",
+   "part_used": "Dried aril, the lacy covering of the nutmeg seed",
+   "origin": {
+    "label": "Banda Islands, Indonesia",
+    "lat": -4.52,
+    "lon": 129.9,
+    "certainty": "established",
+    "note": "Mace comes from the same fruit as nutmeg, and the tree is native to the Banda Islands in the south of Maluku."
+   },
+   "producers": [
+    {
+     "name": "Banda Islands, Maluku",
+     "country": "Indonesia",
+     "lat": -4.52,
+     "lon": 129.9
+    },
+    {
+     "name": "Siau Island, North Sulawesi",
+     "country": "Indonesia",
+     "lat": 2.72,
+     "lon": 125.4
+    },
+    {
+     "name": "Grenada",
+     "country": "Grenada",
+     "lat": 12.11,
+     "lon": -61.68
+    },
+    {
+     "name": "Central Kerala",
+     "country": "India",
+     "lat": 10.0,
+     "lon": 76.6
+    }
+   ],
+   "summary": "Mace is the aril, a lacy scarlet net that clings to the shell of the nutmeg seed inside the fruit of Myristica fragrans. Nutmeg and mace are therefore two spices from one fruit, both native to the Banda Islands. Peeled off by hand, flattened and dried, the aril fades to amber pieces called blades. In 1621 the Dutch East India Company under Jan Pieterszoon Coen seized the Bandas to control both spices, killing or expelling most of the islanders. Mace tastes like a lighter, more peppery nutmeg, and suits butter sauces, potted shellfish, pale sausages and rice.",
+   "flavors": [
+    "warm",
+    "sweet",
+    "peppery"
+   ],
+   "pairings": [
+    "Butter",
+    "Shrimp",
+    "Veal",
+    "Cream",
+    "Potato",
+    "Rice"
+   ],
+   "dishes": [
+    {
+     "name": "Potted shrimps",
+     "region": "Morecambe Bay, England"
+    },
+    {
+     "name": "Weisswurst",
+     "region": "Bavaria, Germany"
+    },
+    {
+     "name": "Awadhi biryani",
+     "region": "Lucknow, India"
+    }
+   ],
+   "image": {
+    "file": "Nutmeg fruit seed and aril.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Nutmeg_fruit_seed_and_aril.jpg/1920px-Nutmeg_fruit_seed_and_aril.jpg",
+    "w": 1920,
+    "h": 1244,
+    "alt": "A nutmeg fruit cut in two: one half shows the pale hollow flesh, the other holds the dark seed wrapped in bright red aril",
+    "caption": "A split nutmeg fruit, with the scarlet aril that dries to become mace still around the seed.",
+    "credit": "Slashme",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nutmeg_fruit_seed_and_aril.jpg"
+   }
+  },
+  {
+   "slug": "cumin",
+   "name": "Cumin",
+   "botanical": "Cuminum cyminum L.",
+   "family": "Apiaceae",
+   "category": "Seeds",
+   "part_used": "Dried fruits, commonly called seeds",
+   "origin": {
+    "label": "Eastern Mediterranean and Southwest Asia",
+    "lat": 35.0,
+    "lon": 38.5,
+    "certainty": "debated",
+    "note": "Cumin has been cultivated for so long that its wild origin is uncertain; it is usually placed somewhere between the eastern Mediterranean and Central Asia."
+   },
+   "producers": [
+    {
+     "name": "Unjha and North Gujarat",
+     "country": "India",
+     "lat": 23.8,
+     "lon": 72.39
+    },
+    {
+     "name": "Jodhpur and western Rajasthan",
+     "country": "India",
+     "lat": 26.24,
+     "lon": 73.02
+    },
+    {
+     "name": "Central Anatolia",
+     "country": "Turkey",
+     "lat": 37.87,
+     "lon": 32.48
+    },
+    {
+     "name": "Aleppo plain",
+     "country": "Syria",
+     "lat": 36.2,
+     "lon": 37.16
+    }
+   ],
+   "summary": "Cumin is the dried fruit, always called a seed, of a slender annual of the parsley family. It is an ancient crop of the eastern Mediterranean and Southwest Asia, and the word itself is old: it appears as ku-mi-no on Linear B tablets from Mycenaean Greece. Today India grows most of the world's supply, largely in Gujarat and Rajasthan, and the market town of Unjha is the hub of the trade. The taste is earthy, warm and slightly bitter, and deepens when the seeds are toasted or bloomed in hot fat. Cumin anchors dals, chili, kebabs, falafel and Dutch Leiden cheese.",
+   "flavors": [
+    "earthy",
+    "warm",
+    "bitter"
+   ],
+   "pairings": [
+    "Lamb",
+    "Chickpeas",
+    "Yogurt",
+    "Tomato",
+    "Beans",
+    "Carrot"
+   ],
+   "dishes": [
+    {
+     "name": "Jeera rice",
+     "region": "North India"
+    },
+    {
+     "name": "Chili con carne",
+     "region": "Texas, United States"
+    },
+    {
+     "name": "Leidse kaas",
+     "region": "Leiden, Netherlands"
+    }
+   ],
+   "image": {
+    "file": "Cumin seed whole.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cumin_seed_whole.JPG/1920px-Cumin_seed_whole.JPG",
+    "w": 1920,
+    "h": 1440,
+    "alt": "A heap of whole cumin seeds, slender, ridged and light brown, on a pale surface",
+    "caption": "Whole cumin seeds, the dried fruits of Cuminum cyminum.",
+    "credit": "Miansari66",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cumin_seed_whole.JPG"
+   }
+  },
+  {
+   "slug": "coriander",
+   "name": "Coriander",
+   "botanical": "Coriandrum sativum L.",
+   "family": "Apiaceae",
+   "category": "Seeds",
+   "part_used": "Dried fruits, commonly called seeds",
+   "origin": {
+    "label": "Eastern Mediterranean and Southwest Asia",
+    "lat": 32.0,
+    "lon": 35.5,
+    "certainty": "debated",
+    "note": "Coriander grows wild or as a weed across the Near East and southern Europe, and it is not settled where it was first taken into cultivation."
+   },
+   "producers": [
+    {
+     "name": "Kota and the Hadoti plateau, Rajasthan",
+     "country": "India",
+     "lat": 25.18,
+     "lon": 75.83
+    },
+    {
+     "name": "Guna, Madhya Pradesh",
+     "country": "India",
+     "lat": 24.65,
+     "lon": 77.31
+    },
+    {
+     "name": "Southern Russia",
+     "country": "Russia",
+     "lat": 47.23,
+     "lon": 39.7
+    }
+   ],
+   "summary": "Coriander seed is the dried fruit of Coriandrum sativum, the same plant whose leaves are sold as cilantro. It is one of the oldest recorded flavourings of the eastern Mediterranean: fruits were found in the Nahal Hemar cave in Israel, in a layer roughly 8,000 years old, and about half a litre of them lay in the tomb of Tutankhamun. Where the plant was first sown rather than gathered is still debated. The ripe seed is mild, lemony and faintly sweet, quite unlike the leaf. It forms the bulk of many curry powders, perfumes pickles and sausages, and flavours many gins and Belgian wheat beers.",
+   "flavors": [
+    "citrusy",
+    "warm",
+    "sweet",
+    "floral"
+   ],
+   "pairings": [
+    "Cumin",
+    "Pork",
+    "Orange",
+    "Lentils",
+    "Mushroom",
+    "Carrot"
+   ],
+   "dishes": [
+    {
+     "name": "Afelia",
+     "region": "Cyprus"
+    },
+    {
+     "name": "Boerewors",
+     "region": "South Africa"
+    },
+    {
+     "name": "Dukkah",
+     "region": "Egypt"
+    }
+   ],
+   "image": {
+    "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 145) (8232800542).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_145%29_%288232800542%29.jpg",
+    "w": 1378,
+    "h": 1987,
+    "alt": "Botanical plate of a coriander plant with feathery upper leaves, pale pink flower umbels and round ribbed fruits",
+    "caption": "Coriander, Coriandrum sativum, from Köhler's Medizinal-Pflanzen, 1890.",
+    "credit": "Köhler's Medizinal-Pflanzen, via Biodiversity Heritage Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_145)_(8232800542).jpg"
+   }
+  },
+  {
+   "slug": "star-anise",
+   "name": "Star anise",
+   "botanical": "Illicium verum Hook.f.",
+   "family": "Schisandraceae",
+   "category": "Fruits and berries",
+   "part_used": "Dried star-shaped fruits",
+   "origin": {
+    "label": "Guangxi, China, and northern Vietnam",
+    "lat": 22.8,
+    "lon": 107.4,
+    "certainty": "established",
+    "note": "The tree is native to the subtropical hills of southern China and northeastern Vietnam, which remain the centre of the world crop."
+   },
+   "producers": [
+    {
+     "name": "Guangxi",
+     "country": "China",
+     "lat": 23.9,
+     "lon": 106.62
+    },
+    {
+     "name": "Funing, Yunnan",
+     "country": "China",
+     "lat": 23.63,
+     "lon": 105.63
+    },
+    {
+     "name": "Lang Son",
+     "country": "Vietnam",
+     "lat": 21.85,
+     "lon": 106.76
+    }
+   ],
+   "summary": "Star anise is the dried, star-shaped fruit of a small evergreen tree native to the hills of southern China and northern Vietnam, where Guangxi and Lang Son still supply most of the world. Each of its points, usually eight, is a woody carpel holding one glossy seed. It is unrelated to anise, though both owe their liquorice taste to the same compound, anethole. A close relative, Japanese star anise, is poisonous and must never be confused with it. Sweet, warm and persistent, star anise goes into Chinese five-spice, red-braised pork and the long-simmered broth of pho.",
+   "flavors": [
+    "sweet",
+    "warm"
+   ],
+   "pairings": [
+    "Pork",
+    "Beef",
+    "Duck",
+    "Soy sauce",
+    "Orange",
+    "Pear"
+   ],
+   "dishes": [
+    {
+     "name": "Pho",
+     "region": "Northern Vietnam"
+    },
+    {
+     "name": "Hong shao rou",
+     "region": "Hunan and Shanghai, China"
+    },
+    {
+     "name": "Tea eggs",
+     "region": "China and Taiwan"
+    }
+   ],
+   "image": {
+    "file": "Dried Star Anise Fruit Seeds.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dried_Star_Anise_Fruit_Seeds.jpg/1920px-Dried_Star_Anise_Fruit_Seeds.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Dried star anise fruits, each a brown eight-pointed star, with a small pile of glossy seeds, on a white background",
+    "caption": "Dried fruits and seeds of star anise, Illicium verum.",
+    "credit": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dried_Star_Anise_Fruit_Seeds.jpg"
+   }
+  },
+  {
+   "slug": "fenugreek",
+   "name": "Fenugreek",
+   "botanical": "Trigonella foenum-graecum L.",
+   "family": "Fabaceae",
+   "category": "Seeds",
+   "part_used": "Dried seeds",
+   "origin": {
+    "label": "Eastern Mediterranean and Southwest Asia",
+    "lat": 35.5,
+    "lon": 40.0,
+    "certainty": "debated",
+    "note": "Fenugreek is an old crop of the Near East, but its wild ancestor and the place of its first cultivation have not been firmly identified."
+   },
+   "producers": [
+    {
+     "name": "Bikaner and Sikar, Rajasthan",
+     "country": "India",
+     "lat": 28.02,
+     "lon": 73.31
+    },
+    {
+     "name": "Gujarat",
+     "country": "India",
+     "lat": 23.0,
+     "lon": 72.0
+    },
+    {
+     "name": "Nile Valley",
+     "country": "Egypt",
+     "lat": 26.56,
+     "lon": 31.7
+    },
+    {
+     "name": "Amhara and Oromia highlands",
+     "country": "Ethiopia",
+     "lat": 10.3,
+     "lon": 38.9
+    }
+   ],
+   "summary": "Fenugreek is the hard, amber seed of a clover-like annual in the pea family, long grown from the eastern Mediterranean to India. Its Latin name, foenum-graecum, means Greek hay: Roman farmers, Cato among them, sowed it as fodder for cattle. Rajasthan now grows most of India's crop. Raw seeds are bitter, but gentle toasting brings out a scent of burnt sugar and maple from the compound sotolon. Fenugreek flavours Indian pickles and the Bengali five-seed mix panch phoron, the whipped Yemeni relish hulbah, the Ethiopian spice blend berbere and the paste that coats Turkish pastirma.",
+   "flavors": [
+    "bitter",
+    "sweet",
+    "earthy"
+   ],
+   "pairings": [
+    "Lentils",
+    "Potato",
+    "Fish",
+    "Mango",
+    "Tomato",
+    "Lamb"
+   ],
+   "dishes": [
+    {
+     "name": "Saltah",
+     "region": "Sana'a and highland Yemen"
+    },
+    {
+     "name": "Pastirma",
+     "region": "Kayseri, Turkey"
+    },
+    {
+     "name": "Aam ka achar",
+     "region": "North India"
+    }
+   ],
+   "image": {
+    "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 155) (8231742921).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_155%29_%288231742921%29.jpg",
+    "w": 1465,
+    "h": 2017,
+    "alt": "Botanical plate of a fenugreek plant with three-part leaves, pale flowers, long curved pods and seeds",
+    "caption": "Fenugreek, Trigonella foenum-graecum, from Köhler's Medizinal-Pflanzen, 1890.",
+    "credit": "Köhler's Medizinal-Pflanzen, via Biodiversity Heritage Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_155)_(8231742921).jpg"
+   },
+   "hook": "Many imitation maple syrups are flavoured with fenugreek, because one of its aroma compounds, sotolon, smells of maple and burnt sugar."
+  },
+  {
+   "slug": "sumac",
+   "name": "Sumac",
+   "botanical": "Rhus coriaria L.",
+   "family": "Anacardiaceae",
+   "category": "Fruits and berries",
+   "part_used": "Dried and ground fruits",
+   "origin": {
+    "label": "Mediterranean basin and Southwest Asia",
+    "lat": 36.5,
+    "lon": 36.5,
+    "certainty": "established",
+    "note": "Rhus coriaria grows wild on dry, rocky hillsides from the Mediterranean eastwards to Iran and Afghanistan."
+   },
+   "producers": [
+    {
+     "name": "Gaziantep and southeastern Anatolia",
+     "country": "Turkey",
+     "lat": 37.07,
+     "lon": 37.38
+    },
+    {
+     "name": "Hills of South Lebanon",
+     "country": "Lebanon",
+     "lat": 33.27,
+     "lon": 35.4
+    }
+   ],
+   "summary": "Sumac is the dried, coarsely ground fruit of Rhus coriaria, a shrub of dry hillsides from the Mediterranean to Afghanistan. Its small fruits ripen in dense, upright, dark red clusters covered in sour hairs. The species name coriaria comes from the Latin for leather: the tannin-rich leaves were long used to tan fine skins. In the kitchen sumac gives sourness without liquid, and the Greek physician Dioscorides, writing in the first century CE, already describes it sprinkled on food. Brick red, tart and slightly astringent, it is scattered over grilled meat, onions and salads and is an essential part of the Levantine blend za'atar.",
+   "flavors": [
+    "citrusy",
+    "earthy"
+   ],
+   "pairings": [
+    "Onion",
+    "Chicken",
+    "Lamb",
+    "Tomato",
+    "Yogurt",
+    "Cucumber"
+   ],
+   "dishes": [
+    {
+     "name": "Musakhan",
+     "region": "Palestine"
+    },
+    {
+     "name": "Fattoush",
+     "region": "Lebanon and the Levant"
+    },
+    {
+     "name": "Chelow kabab",
+     "region": "Iran"
+    }
+   ],
+   "image": {
+    "file": "EB1911 Sumach - Rhus coriaria.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EB1911_Sumach_-_Rhus_coriaria.jpg",
+    "w": 801,
+    "h": 976,
+    "alt": "Black and white engraving of a sumac branch with toothed compound leaves and a dense upright flower cluster, with details of flower, fruit cluster and seed",
+    "caption": "Sumac, Rhus coriaria, as drawn for the 1911 Encyclopaedia Britannica.",
+    "credit": "Encyclopaedia Britannica, 11th edition, 1911",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:EB1911_Sumach_-_Rhus_coriaria.jpg"
+   },
+   "hook": "The coriaria in its botanical name means leather: for centuries the leaves of the sumac bush went to the tanner while the sour red fruit went to the kitchen."
+  },
+  {
+   "slug": "paprika",
+   "name": "Paprika",
+   "botanical": "Capsicum annuum L.",
+   "family": "Solanaceae",
+   "category": "Fruits and berries",
+   "part_used": "Dried and ground ripe fruits",
+   "origin": {
+    "label": "Mexico for the plant; Spain and Hungary for the spice",
+    "lat": 18.46,
+    "lon": -97.39,
+    "certainty": "established",
+    "note": "Capsicum annuum was domesticated in Mexico; the mild red powder called pimentón or paprika was developed in Spain and Hungary after the plant crossed the Atlantic."
+   },
+   "producers": [
+    {
+     "name": "Kalocsa and Szeged",
+     "country": "Hungary",
+     "lat": 46.4,
+     "lon": 19.5
+    },
+    {
+     "name": "La Vera, Extremadura",
+     "country": "Spain",
+     "lat": 40.13,
+     "lon": -5.66
+    },
+    {
+     "name": "Murcia",
+     "country": "Spain",
+     "lat": 37.99,
+     "lon": -1.13
+    },
+    {
+     "name": "Xinjiang",
+     "country": "China",
+     "lat": 41.76,
+     "lon": 86.15
+    }
+   ],
+   "summary": "Paprika is a powder ground from dried, ripe red peppers of Capsicum annuum, a plant domesticated in Mexico and carried to Spain after 1493. Two European traditions shaped the spice. In La Vera, in Extremadura, the peppers are dried for about two weeks over smouldering oak, which gives pimentón its smoke. On the Hungarian plain around Szeged and Kalocsa they are air dried and milled into grades from sweet to hot. In 1937 Albert Szent-Györgyi, a biochemist working in Szeged, won a Nobel Prize for research that used local paprika peppers. Sweet, earthy and faintly bitter, paprika colours gulyás, chorizo and many stews.",
+   "flavors": [
+    "sweet",
+    "earthy",
+    "smoky"
+   ],
+   "pairings": [
+    "Onion",
+    "Pork",
+    "Chicken",
+    "Potato",
+    "Sour cream",
+    "Octopus"
+   ],
+   "dishes": [
+    {
+     "name": "Gulyás",
+     "region": "Great Hungarian Plain"
+    },
+    {
+     "name": "Csirkepaprikás",
+     "region": "Hungary"
+    },
+    {
+     "name": "Pulpo a feira",
+     "region": "Galicia, Spain"
+    }
+   ],
+   "image": {
+    "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 127) (8231730035).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_127%29_%288231730035%29.jpg",
+    "w": 1414,
+    "h": 1975,
+    "alt": "Botanical plate of a Capsicum annuum plant with white flowers, a green fruit and one ripe red pepper, with cross sections",
+    "caption": "Capsicum annuum, the species ground for paprika, from Köhler's Medizinal-Pflanzen, 1890.",
+    "credit": "Köhler's Medizinal-Pflanzen, via Biodiversity Heritage Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_127)_(8231730035).jpg"
+   }
+  },
+  {
+   "slug": "ginger",
+   "name": "Ginger",
+   "botanical": "Zingiber officinale Roscoe",
+   "family": "Zingiberaceae",
+   "category": "Roots and rhizomes",
+   "part_used": "Fresh or dried rhizome",
+   "origin": {
+    "label": "Tropical Asia, probably Island Southeast Asia",
+    "lat": 2.0,
+    "lon": 112.0,
+    "certainty": "debated",
+    "note": "Ginger is not known in the wild, so its homeland is inferred; most accounts place its domestication in tropical Asia, with Island Southeast Asia, southern China and India all proposed."
+   },
+   "producers": [
+    {
+     "name": "Wayanad, Kerala",
+     "country": "India",
+     "lat": 11.69,
+     "lon": 76.13
+    },
+    {
+     "name": "Laiwu, Shandong",
+     "country": "China",
+     "lat": 36.21,
+     "lon": 117.68
+    },
+    {
+     "name": "Southern Kaduna",
+     "country": "Nigeria",
+     "lat": 9.87,
+     "lon": 7.95
+    }
+   ],
+   "summary": "Ginger is the fresh or dried rhizome of Zingiber officinale, a reed-like plant that is unknown in the wild and has been propagated by division for thousands of years, probably first in tropical Asia. Because a living piece of rhizome survives a sea voyage, it was among the first Asian spices transplanted to the Americas, and by the late sixteenth century the Spanish Caribbean was shipping it back to Europe. India is the largest grower today. Fresh ginger is hot, lemony and juicy; dried, it turns warmer and sharper. It is basic to Chinese, Indian and Japanese cooking and to European gingerbread.",
+   "flavors": [
+    "hot",
+    "pungent",
+    "citrusy",
+    "warm"
+   ],
+   "pairings": [
+    "Garlic",
+    "Soy sauce",
+    "Lemon",
+    "Honey",
+    "Scallion",
+    "Chicken"
+   ],
+   "dishes": [
+    {
+     "name": "Buta no shogayaki",
+     "region": "Japan"
+    },
+    {
+     "name": "Masala chai",
+     "region": "North India"
+    },
+    {
+     "name": "Gingerbread",
+     "region": "England and northern Europe"
+    }
+   ],
+   "image": {
+    "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 172) (8232814894).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_172%29_%288232814894%29.jpg",
+    "w": 1441,
+    "h": 1981,
+    "alt": "Botanical plate of ginger showing leafy shoots, a yellow and purple flower spike and the knobbly branched rhizome",
+    "caption": "Ginger, Zingiber officinale, from Köhler's Medizinal-Pflanzen, 1890.",
+    "credit": "Köhler's Medizinal-Pflanzen, via Biodiversity Heritage Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_172)_(8232814894).jpg"
+   }
+  },
+  {
+   "slug": "chili-peppers",
+   "name": "Chili peppers",
+   "botanical": "Capsicum annuum L. and four other domesticated Capsicum species",
+   "family": "Solanaceae",
+   "category": "Fruits and berries",
+   "part_used": "Fresh or dried fruits",
+   "origin": {
+    "label": "Mexico, with other species from South America",
+    "lat": 18.46,
+    "lon": -97.39,
+    "certainty": "established",
+    "note": "Capsicum annuum was domesticated in Mexico; the other cultivated species, Capsicum chinense, frutescens, baccatum and pubescens, come from South America and the Caribbean basin."
+   },
+   "producers": [
+    {
+     "name": "Guntur, Andhra Pradesh",
+     "country": "India",
+     "lat": 16.31,
+     "lon": 80.44
+    },
+    {
+     "name": "Zunyi, Guizhou",
+     "country": "China",
+     "lat": 27.73,
+     "lon": 106.93
+    },
+    {
+     "name": "Zacatecas",
+     "country": "Mexico",
+     "lat": 23.17,
+     "lon": -102.87
+    },
+    {
+     "name": "Kahramanmaraş and Şanlıurfa",
+     "country": "Turkey",
+     "lat": 37.58,
+     "lon": 36.93
+    }
+   ],
+   "summary": "Chili peppers are the fruits of five domesticated Capsicum species, of which Capsicum annuum, first cultivated in Mexico some 6,000 years ago, is the most widely grown. Columbus met them in the Caribbean in 1492 and named them after pepper, the spice he had hoped to find. Within about a century Portuguese and Spanish ships had carried them to Africa, India, China and Southeast Asia, where they now seem native. Their heat comes from capsaicin, concentrated in the pale tissue that holds the seeds, and has been measured in Scoville units since 1912. Dried chilies range from fruity and mild to smoky and fierce.",
+   "flavors": [
+    "hot",
+    "pungent",
+    "sweet"
+   ],
+   "pairings": [
+    "Garlic",
+    "Tomato",
+    "Lime",
+    "Chocolate",
+    "Beans",
+    "Maize"
+   ],
+   "dishes": [
+    {
+     "name": "Mole poblano",
+     "region": "Puebla, Mexico"
+    },
+    {
+     "name": "Mapo tofu",
+     "region": "Chengdu, Sichuan, China"
+    },
+    {
+     "name": "Vindaloo",
+     "region": "Goa, India"
+    }
+   ],
+   "image": {
+    "file": "Dried Chillies at Grandhasiri Village in Guntur district.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Dried_Chillies_at_Grandhasiri_Village_in_Guntur_district.JPG/1920px-Dried_Chillies_at_Grandhasiri_Village_in_Guntur_district.JPG",
+    "w": 1920,
+    "h": 1385,
+    "alt": "Red chilies spread in large patches across a sheet of bare rock to dry, with heaps of chilies and scrub behind",
+    "caption": "Chilies drying on open rock at Grandhasiri village, Guntur district, Andhra Pradesh, India, 2014.",
+    "credit": "Adityamadhav83",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dried_Chillies_at_Grandhasiri_Village_in_Guntur_district.JPG"
+   }
+  },
+  {
+   "slug": "mustard-seed",
+   "name": "Mustard seed",
+   "botanical": "Sinapis alba L., Brassica juncea (L.) Czern. and Brassica nigra (L.) W.D.J.Koch",
+   "family": "Brassicaceae",
+   "category": "Seeds",
+   "part_used": "Dried seeds",
+   "origin": {
+    "label": "Mediterranean basin and Western Asia",
+    "lat": 36.0,
+    "lon": 36.0,
+    "certainty": "debated",
+    "note": "White and black mustard are native to the Mediterranean region and Western Asia, while brown mustard is a natural hybrid whose place of origin in Asia is still discussed."
+   },
+   "producers": [
+    {
+     "name": "Saskatchewan",
+     "country": "Canada",
+     "lat": 50.45,
+     "lon": -104.6
+    },
+    {
+     "name": "Terai plains",
+     "country": "Nepal",
+     "lat": 27.53,
+     "lon": 84.35
+    },
+    {
+     "name": "Bharatpur, Rajasthan",
+     "country": "India",
+     "lat": 27.22,
+     "lon": 77.49
+    }
+   ],
+   "summary": "Mustard seed comes from three related plants of the cabbage family: white or yellow mustard, brown mustard and black mustard. The dry seeds have almost no smell. Their heat appears only when they are crushed and wetted, which lets an enzyme release the pungent oils. The name records an old recipe: Roman and medieval cooks ground the seeds with must, unfermented grape juice. Canada, chiefly Saskatchewan, is now the leading exporter, and supplies much of the seed for Dijon mustard. Whole seeds are popped in hot oil across India; ground, they make table mustards from Bengal's kasundi to Bavarian sweet mustard.",
+   "flavors": [
+    "pungent",
+    "hot",
+    "bitter"
+   ],
+   "pairings": [
+    "Pork",
+    "Beef",
+    "Honey",
+    "Cabbage",
+    "Fish",
+    "Potato"
+   ],
+   "dishes": [
+    {
+     "name": "Shorshe ilish",
+     "region": "Bengal"
+    },
+    {
+     "name": "Lapin à la moutarde",
+     "region": "Burgundy, France"
+    },
+    {
+     "name": "Mostarda di Cremona",
+     "region": "Lombardy, Italy"
+    }
+   ],
+   "image": {
+    "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 14) BHL303588.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_14%29_BHL303588.jpg/1920px-K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_14%29_BHL303588.jpg",
+    "w": 1920,
+    "h": 2715,
+    "alt": "Botanical plate of black mustard with lobed leaves, yellow four-petalled flowers, slender pods and seeds",
+    "caption": "Black mustard, Brassica nigra, from Köhler's Medizinal-Pflanzen, 1887.",
+    "credit": "Köhler's Medizinal-Pflanzen, via Biodiversity Heritage Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_14)_BHL303588.jpg"
+   }
+  },
+  {
+   "slug": "sichuan-pepper",
+   "name": "Sichuan pepper",
+   "botanical": "Zanthoxylum bungeanum Maxim. and Zanthoxylum armatum DC.",
+   "family": "Rutaceae",
+   "category": "Fruits and berries",
+   "part_used": "Dried fruit husks, with the seeds removed",
+   "origin": {
+    "label": "Western and central China",
+    "lat": 29.35,
+    "lon": 102.65,
+    "certainty": "established",
+    "note": "The prickly ash species used as Sichuan pepper are native to China, where the spice was in use many centuries before chilies arrived."
+   },
+   "producers": [
+    {
+     "name": "Hanyuan, Sichuan",
+     "country": "China",
+     "lat": 29.35,
+     "lon": 102.65
+    },
+    {
+     "name": "Hancheng, Shaanxi",
+     "country": "China",
+     "lat": 35.48,
+     "lon": 110.44
+    },
+    {
+     "name": "Wudu, Gansu",
+     "country": "China",
+     "lat": 33.39,
+     "lon": 104.93
+    },
+    {
+     "name": "Jiangjin, Chongqing",
+     "country": "China",
+     "lat": 29.29,
+     "lon": 106.26
+    }
+   ],
+   "summary": "Sichuan pepper is the dried husk of the small fruits of several prickly ash shrubs, chiefly Zanthoxylum bungeanum for the red spice and Zanthoxylum armatum for the green. The plants belong to the citrus family and are no relation of black pepper or chilies. Native to China, the spice is named in the Book of Odes and seasoned Chinese food for many centuries before chilies arrived. From 1968 to 2005 the United States banned its import for fear it might carry citrus canker. It smells of citrus peel and leaves a tingling numbness, the ma of Sichuan's ma la cooking.",
+   "flavors": [
+    "citrusy",
+    "pungent",
+    "warm"
+   ],
+   "pairings": [
+    "Chili",
+    "Tofu",
+    "Beef",
+    "Chicken",
+    "Garlic",
+    "Ginger"
+   ],
+   "dishes": [
+    {
+     "name": "Mapo tofu",
+     "region": "Chengdu, Sichuan, China"
+    },
+    {
+     "name": "Shuizhu niurou",
+     "region": "Sichuan, China"
+    },
+    {
+     "name": "Dan dan mian",
+     "region": "Sichuan, China"
+    }
+   ],
+   "image": {
+    "file": "Sichuan pepper.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sichuan_pepper.jpg/1920px-Sichuan_pepper.jpg",
+    "w": 1920,
+    "h": 1440,
+    "alt": "Dried red Sichuan pepper husks, split open to show their pale insides, scattered on a white plate",
+    "caption": "Sichuan pepper from Qingxi in Hanyuan county, Sichuan, China.",
+    "credit": "Matt K",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sichuan_pepper.jpg"
+   },
+   "hook": "Sichuan pepper is the husk of a citrus relative, not a pepper, and what it delivers is not heat but a tingle that feels like a faint vibration on the lips."
+  },
+  {
+   "slug": "grains-of-paradise",
+   "name": "Grains of paradise",
+   "botanical": "Aframomum melegueta K.Schum.",
+   "family": "Zingiberaceae",
+   "category": "Seeds",
+   "part_used": "Dried seeds",
+   "origin": {
+    "label": "Coastal West Africa",
+    "lat": 6.3,
+    "lon": -10.8,
+    "certainty": "established",
+    "note": "Aframomum melegueta is native to the humid forest belt along the West African coast, from Guinea and Liberia east to Nigeria."
+   },
+   "producers": [
+    {
+     "name": "Ashanti and Eastern regions",
+     "country": "Ghana",
+     "lat": 6.69,
+     "lon": -1.62
+    },
+    {
+     "name": "Southern Nigeria",
+     "country": "Nigeria",
+     "lat": 7.38,
+     "lon": 3.95
+    },
+    {
+     "name": "Liberia",
+     "country": "Liberia",
+     "lat": 6.3,
+     "lon": -10.8
+    }
+   ],
+   "summary": "Grains of paradise are the small, red-brown seeds of Aframomum melegueta, a relative of ginger and cardamom that grows in the wet coastal forests of West Africa. Carried north across the Sahara, they were selling in European markets by the thirteenth century, and the trade name, which hinted at an origin in Eden, was good salesmanship. The shore of present-day Liberia became known to Europeans as the Grain Coast. The seeds are peppery and warm, with notes of cardamom and citrus. They season West African pepper soups, appear in some North African spice blends, and flavour certain gins and aquavits.",
+   "flavors": [
+    "peppery",
+    "warm",
+    "citrusy"
+   ],
+   "pairings": [
+    "Goat",
+    "Fish",
+    "Ginger",
+    "Lamb",
+    "Yam",
+    "Red wine"
+   ],
+   "dishes": [
+    {
+     "name": "Pepper soup",
+     "region": "Nigeria and coastal West Africa"
+    },
+    {
+     "name": "Hippocras",
+     "region": "Medieval France and England"
+    }
+   ],
+   "image": {
+    "file": "Grains of paradise (Aframomum melegueta).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Grains_of_paradise_%28Aframomum_melegueta%29.jpg/1920px-Grains_of_paradise_%28Aframomum_melegueta%29.jpg",
+    "w": 1920,
+    "h": 1447,
+    "alt": "Close view of grains of paradise: small, rough, brown seeds each with a pale pointed tip",
+    "caption": "Seeds of grains of paradise, Aframomum melegueta.",
+    "credit": "Shaddiii",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grains_of_paradise_(Aframomum_melegueta).jpg"
+   },
+   "hook": "European sailors once knew the shore of present-day Liberia as the Grain Coast, named for this small peppery seed."
+  }
+ ]
+}

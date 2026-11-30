@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flavor Discovery | The Spice Atlas</title>
+<meta name="description" content="Discover spices by flavor: sweet, earthy, warm, floral, smoky, citrusy, peppery, pungent, bitter or hot, and explore traditional pairings.">
+<meta property="og:title" content="Flavor Discovery | The Spice Atlas">
+<meta property="og:description" content="Discover spices by flavor: sweet, earthy, warm, floral, smoky, citrusy, peppery, pungent, bitter or hot, and explore traditional pairings.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="preconnect" href="https://thumb.wikimedia.org">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas.css?v=1796078479">
+<script>document.documentElement.className='js'</script>
+</head>
+<body class="no-hero p-flavor">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-head>
+  <a class="wordmark" href="index.html" aria-label="The Spice Atlas, home"><span>The</span> Spice Atlas</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main"><a href="atlas.html">The Map</a><a href="library.html">Library</a><a href="flavor.html" aria-current="page">Flavor</a><a href="cook.html">Cook</a><a href="stories.html">Stories</a></nav>
+</header>
+<main id="main">
+<header class="page-head wrap"><p class="eyebrow">Flavor Discovery</p><h1>Start with what you like</h1><p class="dek">Pick a character you enjoy and see which spices carry it. Or pick a spice and see what it has always been cooked with.</p></header>
+<section class="flavor-tool wrap">
+  <h2 class="minor">By character</h2>
+  <div class="chips big" role="group" aria-label="Choose a flavor" data-flavor-chips><button type="button" data-flavor="sweet">Sweet</button><button type="button" data-flavor="earthy">Earthy</button><button type="button" data-flavor="warm">Warm</button><button type="button" data-flavor="floral">Floral</button><button type="button" data-flavor="smoky">Smoky</button><button type="button" data-flavor="citrusy">Citrusy</button><button type="button" data-flavor="peppery">Peppery</button><button type="button" data-flavor="pungent">Pungent</button><button type="button" data-flavor="bitter">Bitter</button><button type="button" data-flavor="hot">Hot</button></div>
+  <div data-flavor-results class="flavor-results" aria-live="polite"></div>
+</section>
+<section class="pairing-tool" id="pairing">
+  <div class="wrap">
+    <header class="sec-head"><p class="eyebrow">The pairing explorer</p><h2>What goes with what</h2>
+    <p>Pairings listed here come from established dishes and long kitchen practice in the regions that use each spice.</p></header>
+    <div class="pair-layout">
+      <div>
+        <label class="select"><span>Choose a spice</span><select data-pair-spice></select></label>
+        <label class="select"><span>Or an ingredient</span><select data-pair-ing><option value="">Any ingredient</option></select></label>
+      </div>
+      <div data-pair-results aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">The Spice Atlas</p>
+      <p class="foot-line">Explore the origin. Discover the story. Experience the flavor.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="atlas.html">The Map</a><a href="library.html">Library</a><a href="flavor.html" aria-current="page">Flavor</a><a href="cook.html">Cook</a><a href="stories.html">Stories</a><a href="credits.html">Sources and credits</a>
+    </nav>
+    <p class="foot-note">A spice is never just an ingredient. It is a plant, a landscape, a livelihood, a tradition, a history, an aroma and, in the end, a meal shared with others.</p>
+  </div>
+</footer>
+<script src="assets/atlas.js?v=1796078479" defer></script>
+<script src="assets/data.js?v=1796078479" defer></script><script src="assets/explore.js?v=1796078479" defer></script>
+</body>
+</html>

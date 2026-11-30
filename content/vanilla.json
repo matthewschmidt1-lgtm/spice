@@ -1,0 +1,841 @@
+{
+ "slug": "vanilla",
+ "name": "Vanilla",
+ "botanical": "Vanilla planifolia Andrews",
+ "family": "Orchidaceae",
+ "category": "Pods",
+ "part_used": "Cured, full-grown seed pods of a climbing orchid",
+ "regions_line": "Veracruz, Madagascar, Réunion, Tahiti and beyond",
+ "origin": {
+  "label": "Gulf lowlands of Mexico and Central America",
+  "certainty": "established",
+  "note": "Vanilla planifolia is native to humid forests from Mexico into Central America, and genetic work points to Mexico's Gulf coast as the source of the cultivated plants now grown around the world [5]. How early the Totonac of Veracruz planted it, rather than gathering pods from the forest, is less certain: firm records of cultivation begin in the eighteenth century [5][6]."
+ },
+ "tagline": "An orchid pod that must be taught its scent",
+ "accent": "#5B3A1E",
+ "intro": [
+  "Vanilla is the cured seed pod of a climbing orchid, Vanilla planifolia, native to the humid lowland forests of Mexico and Central America. Nothing about the fresh pod suggests the spice: it is green, almost scentless and faintly bitter. The fragrance is made afterwards, over months of killing, sweating, sunning and resting, a craft first worked out on the Gulf coast of Mexico, in the Totonac country around Papantla, Veracruz [1][5].",
+  "Today most of the world's vanilla grows an ocean away, in the SAVA region of north-east Madagascar, where every flower is pollinated by hand with a gesture devised in 1841 by Edmond Albius, an enslaved twelve year old on the island of Réunion [2][8]. This page keeps the two places distinct: Veracruz, where the plant and the craft began, and Madagascar, where the modern crop lives, with Réunion and Tahiti noted along the way."
+ ],
+ "character": {
+  "aroma": "Sweet, creamy and rounded, with dried fruit, wood, a little tobacco and a faint smokiness beneath the vanillin.",
+  "flavor": "Almost nothing on the tongue itself: its sweetness is an aroma, and a cured pod chewed without sugar is mildly bitter.",
+  "culinary": "Infused into milk, cream, syrups and spirits, it rounds and lengthens other flavours, above all dairy, egg, chocolate and fruit."
+ },
+ "hero": {
+  "file": "Sambava - grading vanilla beans.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sambava_-_grading_vanilla_beans.jpg/1920px-Sambava_-_grading_vanilla_beans.jpg",
+  "w": 1920,
+  "h": 1285,
+  "alt": "Women seated along a long table on a shaded veranda, sorting heaps of dark cured vanilla beans",
+  "caption": "Women grade cured vanilla beans in Sambava, in the SAVA region of north-east Madagascar, 2001.",
+  "credit": "Jonathan Talbot, World Resources Institute",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sambava_-_grading_vanilla_beans.jpg"
+ },
+ "botanical_plate": {
+  "file": "Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 114) (8232785888).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_114%29_%288232785888%29.jpg/1280px-K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_114%29_%288232785888%29.jpg",
+  "w": 1280,
+  "h": 1719,
+  "alt": "Colour botanical plate of Vanilla planifolia showing a flowering stem, leaves, flower details and a pod",
+  "caption": "Vanilla planifolia, plate 114 from Köhler's Medizinal-Pflanzen, published in Germany around 1890.",
+  "credit": "F. E. Köhler, G. Pabst and others",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_114)_(8232785888).jpg"
+ },
+ "land": {
+  "place": "Papantla and the Totonacapan, Veracruz",
+  "paragraphs": [
+   "Papantla de Olarte sits on a knot of low green hills a short drive inland from the Gulf of Mexico, in the north of the state of Veracruz. This is the Totonacapan, the country of the Totonac people: humid heat, summer rain, and in winter the cool, wet northerly winds that locals call nortes. A few kilometres to the west stand the pyramids of El Tajín, a city that flourished between the ninth and thirteenth centuries and is now a World Heritage Site.",
+   "Vanilla here was a crop of the forest edge. Vines were planted in the acahual, the secondary growth that follows a maize field, and trained up small living trees, with shade overhead and leaf litter at the root [3][7]. In the nineteenth century the trade made Papantla prosperous and contentious: the historian Emilio Kourí has traced how vanilla money drove the breakup of Totonac communal lands [7]. The town still calls itself the city that perfumed the world.",
+   "The crop is far smaller now, but its presence is everywhere. Cured pods are sold around the main square, plaited into small figures of flowers, crosses and baskets, or steeped into a sweet liqueur. Each year around Corpus Christi the town holds its fair, and voladores descend on ropes from a tall pole beside the church, a ceremony that UNESCO inscribed on its list of intangible heritage in 2009 [10]. In the same year Vainilla de Papantla received a Mexican denomination of origin [3].",
+   "The modern heartland lies about 16,000 kilometres away. SAVA takes its name from four towns in north-east Madagascar, Sambava, Antalaha, Vohémar and Andapa, on a cyclone-prone coast backed by the rainforest of the Marojejy and Masoala massifs. There vanilla is a smallholder crop, grown in family plots under shade trees, cured in village yards and town warehouses, and sold through collectors to exporters in Sambava and Antalaha [2][4]."
+  ],
+  "facts": [
+   {
+    "label": "Terrain",
+    "value": "Low, rolling hills of the Gulf coastal plain, drained by the Tecolutla and Cazones rivers"
+   },
+   {
+    "label": "Climate",
+    "value": "Hot and humid, with summer rains and cool, wet nortes in winter"
+   },
+   {
+    "label": "Elevation",
+    "value": "Papantla lies at roughly 200 metres; vanilla is a lowland crop, grown from near sea level to about 600 metres"
+   },
+   {
+    "label": "Architecture",
+    "value": "Whitewashed streets and red tile roofs climbing to a hilltop church; in the countryside, Totonac houses of wood and palm thatch"
+   },
+   {
+    "label": "At the market",
+    "value": "Bundles of cured pods, figures plaited from whole beans, extract and vanilla liqueur"
+   },
+   {
+    "label": "On the table",
+    "value": "Maize in every form: tamales, the giant pit-baked zacahuil, and atole scented with vanilla"
+   }
+  ],
+  "regions": [
+   {
+    "name": "Papantla, Veracruz",
+    "country": "Mexico",
+    "lat": 20.45,
+    "lon": -97.32,
+    "kind": "origin",
+    "note": "Totonac heartland of vanilla growing and curing, and the centre of the Vainilla de Papantla denomination of origin."
+   },
+   {
+    "name": "Sainte-Suzanne, Réunion",
+    "country": "France",
+    "lat": -20.91,
+    "lon": 55.61,
+    "kind": "historic",
+    "note": "Where Edmond Albius worked out practical hand pollination in 1841; the island's old name gives Bourbon vanilla its title."
+   },
+   {
+    "name": "Nosy Be",
+    "country": "Madagascar",
+    "lat": -13.33,
+    "lon": 48.27,
+    "kind": "historic",
+    "note": "The island off the north-west coast where planters from Réunion established Madagascar's first vanilla around 1880."
+   },
+   {
+    "name": "Sambava, SAVA",
+    "country": "Madagascar",
+    "lat": -14.27,
+    "lon": 50.17,
+    "kind": "modern",
+    "note": "Capital of the SAVA region and the main collecting, curing and exporting town of the world's largest vanilla crop."
+   },
+   {
+    "name": "Antalaha, SAVA",
+    "country": "Madagascar",
+    "lat": -14.9,
+    "lon": 50.28,
+    "kind": "modern",
+    "note": "Port town south of Sambava, long a base for vanilla exporters and their curing yards."
+   },
+   {
+    "name": "Java",
+    "country": "Indonesia",
+    "lat": -7.3,
+    "lon": 110.0,
+    "kind": "modern",
+    "note": "Vanilla has been grown on Java since the Dutch colonial period, and Indonesia is the second largest producer in FAO figures."
+   },
+   {
+    "name": "East Sepik",
+    "country": "Papua New Guinea",
+    "lat": -3.8,
+    "lon": 143.0,
+    "kind": "modern",
+    "note": "The Sepik lowlands are the centre of Papua New Guinea's smallholder vanilla."
+   },
+   {
+    "name": "Taha'a",
+    "country": "French Polynesia",
+    "lat": -16.62,
+    "lon": -151.5,
+    "kind": "modern",
+    "note": "The island that grows most Tahitian vanilla, a separate hybrid orchid, Vanilla × tahitensis, with a more floral, anise-like scent."
+   }
+  ],
+  "images": [
+   {
+    "file": "View over Town from Balcony of Hotel Tajin - Papantla - Veracruz - Mexico (16014699012).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/View_over_Town_from_Balcony_of_Hotel_Tajin_-_Papantla_-_Veracruz_-_Mexico_%2816014699012%29.jpg/1920px-View_over_Town_from_Balcony_of_Hotel_Tajin_-_Papantla_-_Veracruz_-_Mexico_%2816014699012%29.jpg",
+    "w": 1920,
+    "h": 1440,
+    "alt": "View across clay tile roofs to houses climbing green hills",
+    "caption": "Papantla de Olarte, Veracruz, seen across tiled roofs to the wooded hills of the Totonacapan.",
+    "credit": "Adam Jones",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_over_Town_from_Balcony_of_Hotel_Tajin_-_Papantla_-_Veracruz_-_Mexico_(16014699012).jpg"
+   },
+   {
+    "file": "Pirámide de los Nichos, El Tajín I.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Pir%C3%A1mide_de_los_Nichos%2C_El_Taj%C3%ADn_I.jpg/1920px-Pir%C3%A1mide_de_los_Nichos%2C_El_Taj%C3%ADn_I.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Stepped stone pyramid with rows of square niches, set on grass with forest behind",
+    "caption": "The Pyramid of the Niches at El Tajín, the ancient city a few kilometres from Papantla, Veracruz.",
+    "credit": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pir%C3%A1mide_de_los_Nichos,_El_Taj%C3%ADn_I.jpg"
+   },
+   {
+    "file": "Los voladores de Papantla 04 Papantla de Olarte, Veracruz, México.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Los_voladores_de_Papantla_04_Papantla_de_Olarte%2C_Veracruz%2C_M%C3%A9xico.jpg/1920px-Los_voladores_de_Papantla_04_Papantla_de_Olarte%2C_Veracruz%2C_M%C3%A9xico.jpg",
+    "w": 1920,
+    "h": 1285,
+    "alt": "Voladores in embroidered red costumes seated on a frame at the top of a pole, one playing flute and drum",
+    "caption": "Voladores prepare to descend from the top of their pole in Papantla de Olarte, Veracruz.",
+    "credit": "Jesús Eduardo Arteaga Flores",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Los_voladores_de_Papantla_04_Papantla_de_Olarte,_Veracruz,_M%C3%A9xico.jpg"
+   }
+  ]
+ },
+ "cultivation": {
+  "paragraphs": [
+   "Vanilla planifolia is a fleshy vine that climbs by aerial roots, with thick, flat leaves and a stem that will run many metres into the canopy if left alone. Growers loop it back down so that the flowers stay within reach. It is propagated from stem cuttings set at the foot of a living support tree, and it wants broken shade, steady warmth and humidity, and a root run of loose leaf mould rather than heavy soil. A cutting usually flowers in about its third year [3][4].",
+   "The flower is pale greenish yellow, opens at dawn and wilts the same day. Inside it, a flap of tissue called the rostellum stands between the pollen and the stigma, so the flower cannot fertilise itself unaided. In Mexico a small share of flowers are pollinated by wild bees, long said to be stingless Melipona, although later fieldwork points to orchid bees as likelier visitors and the question is not settled [3][5]. Everywhere else, and now in Mexico too, people do the work.",
+   "The gesture takes a few seconds. A sliver of bamboo or a thorn lifts the rostellum aside, and the thumb presses the pollen mass down onto the stigma. A practised worker can pollinate well over a thousand flowers in a morning [2]. The pod reaches full length within weeks, then needs eight to nine months on the vine before it is ready to pick [3]."
+  ],
+  "facts": [
+   {
+    "label": "Plant",
+    "value": "Perennial climbing orchid, rooted in the ground and clinging to a support tree"
+   },
+   {
+    "label": "Part used",
+    "value": "The full-grown but still unripe fruit, a pod usually 15 to 25 centimetres long"
+   },
+   {
+    "label": "Soil",
+    "value": "Light and free-draining, under a deep mulch of decomposing leaves"
+   },
+   {
+    "label": "Climate",
+    "value": "Humid tropics, roughly 20 to 30 °C, with a drier spell that prompts flowering"
+   },
+   {
+    "label": "Propagation",
+    "value": "Stem cuttings planted against a living support such as gliricidia"
+   },
+   {
+    "label": "Time to first harvest",
+    "value": "About three years to first flowers, then eight to nine months for the pods to mature"
+   }
+  ],
+  "timeline": [
+   {
+    "when": "Years one to three",
+    "what": "A cutting roots at the foot of its support tree and climbs. The grower mulches it and loops the vine down so that it stays within arm's reach."
+   },
+   {
+    "when": "October to December in Madagascar, March to May in Veracruz",
+    "what": "Flowering. Each bloom lasts part of one day, so plots are walked every morning and each open flower is pollinated by hand."
+   },
+   {
+    "when": "The following eight to nine months",
+    "what": "Pods lengthen quickly, then slowly fill and mature. In Madagascar growers prick identifying marks into the green skin to deter theft."
+   },
+   {
+    "when": "June to August in Madagascar, from December in Veracruz",
+    "what": "Harvest, ideally pod by pod as the tip begins to yellow. Pods picked too early hold too little of the vanillin precursor to cure well."
+   },
+   {
+    "when": "The next four to six months",
+    "what": "Killing, sweating, drying and conditioning, after which the beans are graded, bundled and shipped."
+   }
+  ],
+  "image": {
+   "file": "Fécondation de la vanille à Madagascar - Emile Prudhomme - btv1b10103461d.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/F%C3%A9condation_de_la_vanille_%C3%A0_Madagascar_-_Emile_Prudhomme_-_btv1b10103461d.jpg/1920px-F%C3%A9condation_de_la_vanille_%C3%A0_Madagascar_-_Emile_Prudhomme_-_btv1b10103461d.jpg",
+   "w": 1920,
+   "h": 1397,
+   "alt": "Black and white photograph of a man in a cap pollinating flowers on a vanilla vine by hand",
+   "caption": "Hand pollination of vanilla flowers in Madagascar, photographed by Émile Prudhomme between 1902 and 1906.",
+   "credit": "Émile Prudhomme, Bibliothèque nationale de France",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:F%C3%A9condation_de_la_vanille_%C3%A0_Madagascar_-_Emile_Prudhomme_-_btv1b10103461d.jpg"
+  }
+ },
+ "craft": {
+  "paragraphs": [
+   "A green vanilla pod holds its flavour locked away. The vanillin is bound to sugar as glucovanillin, and the enzyme that can free it sits in a different part of the fruit, kept apart for as long as the cells are intact. Curing is the controlled management of that meeting, followed by slow drying so that the bean will keep without losing its aromatic oils [3][4].",
+   "Two traditions achieve it. In Veracruz pods were traditionally killed by the sun or in an oven, then sweated in blanket-lined boxes and sunned on mats for weeks. On Réunion in the nineteenth century growers replaced the oven with a brief scalding in hot water, and this Bourbon method is the one Madagascar uses today [3][4]. Whichever way it begins, the process takes months and a great deal of handling: each bean is picked up, checked and sorted many times before it is sold."
+  ],
+  "steps": [
+   {
+    "title": "Sorting",
+    "text": "Green pods are sorted by size and ripeness so that every batch behaves alike in the next stage. Split and damaged pods are cured separately."
+   },
+   {
+    "title": "Killing",
+    "text": "The living pod is stopped and its cells disrupted. In the Bourbon method, baskets of pods are plunged for about three minutes into water at roughly 63 to 65 °C; in Mexico the sun or an oven does the same work [3]."
+   },
+   {
+    "title": "Sweating",
+    "text": "Still hot, the pods are packed into wooden boxes lined with wool blankets and left for a day or two. They turn from green to chocolate brown, and the first vanilla aroma appears."
+   },
+   {
+    "title": "Sun drying",
+    "text": "For several weeks the beans are spread on blankets in the sun for a few hours each day, then rolled up warm and returned to their boxes to sweat again overnight."
+   },
+   {
+    "title": "Shade drying",
+    "text": "The beans move indoors to slatted racks in airy sheds for a month or more, and are turned and checked one by one as they slowly lose water."
+   },
+   {
+    "title": "Conditioning",
+    "text": "Sorted by length and quality, tied in bundles and closed in boxes lined with waxed paper, the beans rest for three months or longer while the aroma deepens and rounds out."
+   }
+  ],
+  "by_the_numbers": {
+   "figure": "5 to 6",
+   "text": "kilograms of green pods, roughly, for one kilogram of cured beans [3]"
+  },
+  "images": [
+   {
+    "file": "Woman sorting vanilla in Sambava Madagascar.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Woman_sorting_vanilla_in_Sambava_Madagascar.jpg/1920px-Woman_sorting_vanilla_in_Sambava_Madagascar.jpg",
+    "w": 1920,
+    "h": 1489,
+    "alt": "Two women sorting a large pile of dark cured vanilla beans on a wooden table outdoors",
+    "caption": "Sorting cured vanilla beans on an outdoor table in Sambava, Madagascar.",
+    "credit": "Lemurbaby",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Woman_sorting_vanilla_in_Sambava_Madagascar.jpg"
+   },
+   {
+    "file": "Vanilla fruit réunion4.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Vanilla_fruit_r%C3%A9union4.jpg/1920px-Vanilla_fruit_r%C3%A9union4.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Rows of raised wooden trays filled with brown vanilla pods drying in sunlight",
+    "caption": "Vanilla pods drying in the sun on raised trays at Bras-Panon, on the east coast of Réunion.",
+    "credit": "Ekrem Canli",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vanilla_fruit_r%C3%A9union4.jpg"
+   }
+  ]
+ },
+ "journey": {
+  "paragraphs": [
+   "Long before Europeans tasted it, vanilla was travelling inland from the Gulf coast. The Mexica of the central highlands called the cured pod tlilxochitl, black flower, and used it to scent cacao drinks. Bernardino de Sahagún's Nahua informants describe it in the Florentine Codex, and the Badianus manuscript of 1552 holds the earliest known drawing of the plant [1][6]. The Spanish shipped pods home with cacao through the port of Veracruz, and for two centuries Europe knew vanilla mainly as a seasoning for chocolate.",
+   "Its second career depended on moving the plant itself. Cuttings reached European hothouses and then, around 1820, the French island of Bourbon, now Réunion, where the vines grew well and bore almost nothing, because nothing pollinated them. In 1836 the Liège botanist Charles Morren fertilised a flower by hand. In 1841 Edmond Albius, a twelve year old enslaved on an estate at Sainte-Suzanne, found the quick, practical method still in use [8]. Planters carried vine and method to the Seychelles, the Comoros and, around 1880, Madagascar [2][4].",
+   "Chemistry opened a third chapter. Vanillin was isolated in 1858 and synthesised in Germany in 1874, and manufactured vanillin now supplies the great majority of the world's vanilla flavouring [3]. The cured bean survives as the costly and more complex original."
+  ],
+  "timeline": [
+   {
+    "date": "Undated",
+    "title": "The princess and the orchid",
+    "text": "A Totonac story told in Papantla says that Tzacopontziza, Morning Star, a young woman dedicated to the goddess Tonacayohua, fled with Zkatan-Oxga, Young Deer. Both were killed, and where their blood fell a shrub and a climbing orchid grew. The story is known from modern retellings [1].",
+    "status": "legend"
+   },
+   {
+    "date": "15th century",
+    "title": "Tribute to Tenochtitlan",
+    "text": "After the Mexica conquered the Totonac lowlands, vanilla is often said to have gone to the capital as tribute. The claim is widely repeated, but direct evidence for organised Totonac vanilla growing this early is thin [5][6].",
+    "status": "interpretation"
+   },
+   {
+    "date": "1552",
+    "title": "First drawing",
+    "text": "The Libellus de Medicinalibus Indorum Herbis, compiled by the Nahua physician Martín de la Cruz and put into Latin by Juan Badiano at Tlatelolco, illustrates tlilxochitl, the vanilla vine [1][6].",
+    "status": "documented"
+   },
+   {
+    "date": "1602 to 1605",
+    "title": "A flavour in its own right",
+    "text": "Hugh Morgan, apothecary to Elizabeth I of England, is credited with proposing vanilla as a flavouring apart from chocolate. He sent pods to the botanist Carolus Clusius, who described them in print in 1605 [1].",
+    "status": "interpretation"
+   },
+   {
+    "date": "1806 to 1808",
+    "title": "The orchid is named",
+    "text": "A vine flowers in the hothouse of Charles Greville at Paddington, and in 1808 Henry Andrews publishes the name Vanilla planifolia in London. European glasshouse plants became the source of cuttings sent to the tropics [3][5].",
+    "status": "documented"
+   },
+   {
+    "date": "1836",
+    "title": "Morren's experiment",
+    "text": "Charles Morren, professor of botany at Liège, pollinates vanilla flowers by hand in a hothouse and obtains pods, showing why the plant had been barren outside Mexico [8].",
+    "status": "documented"
+   },
+   {
+    "date": "1841",
+    "title": "Edmond Albius",
+    "text": "On the Bellier-Beaumont estate at Sainte-Suzanne, Réunion, the enslaved twelve year old Edmond Albius works out a fast way to pollinate the flower with a splinter and the thumb. It spreads across the island and then the Indian Ocean [2][8].",
+    "status": "documented"
+   },
+   {
+    "date": "1874",
+    "title": "Vanillin from the laboratory",
+    "text": "The German chemists Ferdinand Tiemann and Wilhelm Haarmann synthesise vanillin from coniferin, a compound in conifer sap, and begin producing it commercially at Holzminden [3].",
+    "status": "documented"
+   },
+   {
+    "date": "c. 1880",
+    "title": "Madagascar",
+    "text": "Planters from Réunion establish vanilla on Nosy Be. Over the following decades the crop moves to the wet north-east coast, which becomes the centre of world production in the twentieth century [2][4].",
+    "status": "documented"
+   }
+  ],
+  "routes": [
+   {
+    "name": "The Spanish fleet route",
+    "era": "16th to 18th century",
+    "points": [
+     [
+      19.2,
+      -96.13,
+      "Veracruz"
+     ],
+     [
+      24.0,
+      -90.0,
+      "Gulf of Mexico"
+     ],
+     [
+      23.13,
+      -82.38,
+      "Havana"
+     ],
+     [
+      31.0,
+      -70.0,
+      "Atlantic"
+     ],
+     [
+      38.5,
+      -28.5,
+      "Azores"
+     ],
+     [
+      36.53,
+      -6.29,
+      "Cádiz"
+     ],
+     [
+      37.39,
+      -5.99,
+      "Seville"
+     ]
+    ]
+   },
+   {
+    "name": "Bourbon vanilla reaches Madagascar",
+    "era": "c. 1880",
+    "points": [
+     [
+      -20.88,
+      55.45,
+      "Saint-Denis, Réunion"
+     ],
+     [
+      -15.5,
+      52.5,
+      "Indian Ocean"
+     ],
+     [
+      -11.5,
+      49.7,
+      "Cap d'Ambre"
+     ],
+     [
+      -12.3,
+      48.5,
+      "Mozambique Channel"
+     ],
+     [
+      -13.33,
+      48.27,
+      "Nosy Be"
+     ]
+    ]
+   }
+  ],
+  "today": "FAO figures for 2023 put world production of raw vanilla at about 7,400 tonnes, with Madagascar at roughly 42 percent and Indonesia at 25 percent, followed at a distance by Mexico, Papua New Guinea and China [9]. Most of Madagascar's crop is grown by smallholders in SAVA and sold through village collectors to export houses in Sambava and Antalaha, which ship graded beans by sea and air to flavour houses and food companies in North America and Europe [2][4]. Prices swing sharply with cyclones, speculation and theft, and Mexico, the plant's home, now supplies only a small share of the trade [9]."
+ },
+ "preservation": {
+  "paragraphs": [
+   "In both Veracruz and Madagascar, cured beans are sorted by length, tied into bundles, in Madagascar with raffia, and packed tightly into tin boxes lined with waxed paper. The container is part of the cure: closed in with their own moisture, the beans go on developing aroma for months, and exporters open the boxes at intervals to check each bundle for mould [3][4].",
+   "Modern shipments still travel in lined tins and cartons, with vacuum pouches and glass tubes for retail. A good bean is dark, oily and supple, and the international standard ISO 5565 sorts vanilla into categories by appearance and moisture [12]. Fine white needles on the surface, called givre, frost, in French, are crystallised vanillin and not mould, and the trade reads them as a mark of a well-cured bean [3]."
+  ],
+  "facts": [
+   {
+    "label": "Whole",
+    "value": "Two years or more if kept supple and airtight"
+   },
+   {
+    "label": "Ground",
+    "value": "Powder and scraped seeds fade within months; extract in alcohol keeps for years"
+   },
+   {
+    "label": "Enemies",
+    "value": "Dry air, heat and light, and mould where beans are stored damp"
+   },
+   {
+    "label": "Best container",
+    "value": "A narrow glass tube or jar, tightly closed, in a cool cupboard rather than the refrigerator"
+   },
+   {
+    "label": "Signs of age",
+    "value": "Pale, brittle beans that snap instead of bending; a musty or sour smell means mould"
+   }
+  ],
+  "image": {
+   "file": "Bourbon vanilla beans - extra noire - +20cm.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bourbon_vanilla_beans_-_extra_noire_-_%2B20cm.JPG/1920px-Bourbon_vanilla_beans_-_extra_noire_-_%2B20cm.JPG",
+   "w": 1920,
+   "h": 1285,
+   "alt": "A hand holding a tied bundle of long, dark, glossy vanilla beans above other bundles",
+   "caption": "A tied bundle of cured Bourbon vanilla beans from Madagascar, black grade and more than 20 centimetres long.",
+   "credit": "Alphaomega1010",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bourbon_vanilla_beans_-_extra_noire_-_%2B20cm.JPG"
+  }
+ },
+ "flavor": {
+  "paragraphs": [
+   "Vanillin, around two percent of a well-cured bean, gives the familiar sweet, creamy note, but it is only the loudest voice. More than 200 volatile compounds have been identified in cured vanilla, among them phenols, acids and aldehydes that add wood, smoke, dried fruit and spice [3][11]. That is the difference between a bean and a bottle of synthetic vanillin: one is a chord, the other a single note.",
+   "Origin and curing leave their marks. Bourbon beans from Madagascar and Réunion set the benchmark: rich and creamy, with a depth often compared to rum or dried fruit. Mexican beans are commonly described as a little spicier and woodier. Tahitian vanilla comes from a different orchid, Vanilla × tahitensis, a hybrid of V. planifolia and V. odorata, and carries less vanillin and more floral, anise-like aromatics [4]."
+  ],
+  "profile": {
+   "sweet": 5,
+   "earthy": 1,
+   "warm": 3,
+   "floral": 3,
+   "smoky": 1,
+   "citrusy": 0,
+   "peppery": 0,
+   "pungent": 0,
+   "bitter": 1,
+   "hot": 0
+  },
+  "compounds": [
+   {
+    "name": "Vanillin",
+    "note": "The dominant aroma: sweet, creamy, unmistakably vanilla"
+   },
+   {
+    "name": "p-Hydroxybenzaldehyde",
+    "note": "The second most abundant aromatic in cured beans, adding a faint sweet, almond-like tone"
+   },
+   {
+    "name": "Guaiacol",
+    "note": "A trace phenol that gives the smoky, woody edge"
+   },
+   {
+    "name": "Anisyl alcohol",
+    "note": "Prominent in Tahitian vanilla, and the source of its floral, anise-like character"
+   }
+  ],
+  "in_the_pan": "Vanilla's aromatics dissolve readily in fat and alcohol and less well in water, so cream, butter, egg yolk and spirits carry it best. Split the pod, scrape out the seeds and steep both in warm liquid, just below a simmer, for 15 to 30 minutes. Long boiling and high oven heat drive off the finer notes, which is why extract is usually stirred in off the heat.",
+  "pairings": [
+   {
+    "name": "Cream",
+    "why": "Fat carries vanillin, the basis of custards, ice cream and panna cotta"
+   },
+   {
+    "name": "Egg yolk",
+    "why": "Vanilla covers the sulphurous edge of cooked egg in crème anglaise and pastry cream"
+   },
+   {
+    "name": "Cacao",
+    "why": "The oldest pairing of all, from Mexica cacao drinks to modern chocolate"
+   },
+   {
+    "name": "Rum",
+    "why": "Steeped together as rhum arrangé across Réunion and Madagascar"
+   },
+   {
+    "name": "Coconut",
+    "why": "Coconut milk and vanilla meet in the sauces and sweets of Tahiti and the Indian Ocean islands"
+   },
+   {
+    "name": "Maize",
+    "why": "Vanilla scents atole, the hot masa drink of Mexico"
+   },
+   {
+    "name": "Strawberry",
+    "why": "Vanilla softens the fruit's acidity in jams, tarts and fools"
+   },
+   {
+    "name": "Pear",
+    "why": "Pears poached in vanilla syrup are a fixture of French home cooking"
+   },
+   {
+    "name": "Almond",
+    "why": "Ground nuts and vanilla sugar define the Christmas biscuits of central Europe"
+   },
+   {
+    "name": "Lobster",
+    "why": "A vanilla butter or cream sauce with shellfish is served from the Comoros to Paris"
+   }
+  ],
+  "cuisines": [
+   "Mexican",
+   "French",
+   "Réunionnais Creole",
+   "Malagasy",
+   "Tahitian",
+   "Central European baking"
+  ]
+ },
+ "dishes": [
+  {
+   "name": "Atole de vainilla",
+   "region": "Mexico",
+   "course": "Drink",
+   "kind": "traditional",
+   "background": "Atole is a hot drink of maize dough thinned with water or milk, made in Mexico since before the Spanish arrival and still sold at dawn beside tamal stands. Vanilla is one of its standard flavourings.",
+   "role": "Vanilla is the main flavour here, scenting a mild, creamy maize base.",
+   "ingredients": [
+    "masa or masa harina",
+    "milk",
+    "water",
+    "piloncillo or sugar",
+    "vanilla pod"
+   ],
+   "technique": "Masa is whisked smooth in water, then simmered with milk, sugar and a split vanilla pod, and stirred until thick enough to coat a spoon.",
+   "image": {
+    "file": "PatzcuaroLakeArea001.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/PatzcuaroLakeArea001.jpg/1920px-PatzcuaroLakeArea001.jpg",
+    "w": 1920,
+    "h": 1277,
+    "alt": "Two clay bowls of white atole on a wooden table beside a bowl of candied pumpkin",
+    "caption": "Plain atole served in clay bowls at Ihuatzio, Michoacán; the vanilla version is the same drink, scented with a pod.",
+    "credit": "AlejandroLinaresGarcia",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PatzcuaroLakeArea001.jpg"
+   }
+  },
+  {
+   "name": "Rhum arrangé à la vanille",
+   "region": "Madagascar and Réunion",
+   "course": "Drink",
+   "kind": "traditional",
+   "background": "Rhum arrangé is cane rum left to macerate with fruit, spices or both, a household habit across Réunion and Madagascar, where jars of it stand behind bars and on guesthouse tables. Vanilla is among the most common flavourings, alone or with fruit.",
+   "role": "The pods give the rum sweetness of aroma and a round, amber depth without added flavourings.",
+   "ingredients": [
+    "white cane rum",
+    "vanilla pods",
+    "cane sugar or syrup"
+   ],
+   "technique": "Split pods are dropped into a jar of rum with a little sugar and left for weeks or months, and the jar is topped up as it is drunk.",
+   "image": {
+    "file": "Local Flavoured Rum (24167738169).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Local_Flavoured_Rum_%2824167738169%29.jpg/1920px-Local_Flavoured_Rum_%2824167738169%29.jpg",
+    "w": 1920,
+    "h": 1267,
+    "alt": "Two shelves of glass bottles of rum filled with fruit and spices, each with a handwritten label, one reading vanille",
+    "caption": "Bottles of rhum arrangé on a bar shelf in Madagascar, vanilla among the flavours.",
+    "credit": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Local_Flavoured_Rum_(24167738169).jpg"
+   }
+  },
+  {
+   "name": "Canard à la vanille",
+   "region": "Réunion",
+   "course": "Savory",
+   "kind": "traditional",
+   "background": "Duck with vanilla is one of the best known dishes of Réunion's Creole kitchen, cooked for Sundays and celebrations on the island where hand pollination began. It is eaten with rice.",
+   "role": "Vanilla perfumes the braising juices and tempers the richness of the duck, with no sweetness added.",
+   "ingredients": [
+    "duck pieces",
+    "onion",
+    "garlic",
+    "thyme",
+    "vanilla pods",
+    "white wine or rum"
+   ],
+   "technique": "Duck pieces are browned, then braised slowly with onion, garlic, thyme and split vanilla pods until the sauce is reduced and glossy.",
+   "image": null
+  },
+  {
+   "name": "Crème brûlée",
+   "region": "France",
+   "course": "Dessert and baking",
+   "kind": "traditional",
+   "background": "A baked custard of cream and egg yolks under a sheet of burnt sugar. England's burnt cream and Catalonia's crema catalana are close relatives, and the vanilla version is now the standard.",
+   "role": "Vanilla is the only flavouring, infused into the cream before the custard is baked.",
+   "ingredients": [
+    "double cream",
+    "egg yolks",
+    "sugar",
+    "vanilla pod"
+   ],
+   "technique": "Cream is infused with a split pod, mixed with yolks and sugar, baked in a water bath until just set, chilled, then topped with sugar and caramelised under a flame.",
+   "image": {
+    "file": "Crème brûlée vanilla.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cr%C3%A8me_br%C3%BBl%C3%A9e_vanilla.jpg/1920px-Cr%C3%A8me_br%C3%BBl%C3%A9e_vanilla.jpg",
+    "w": 1920,
+    "h": 1476,
+    "alt": "Cups of baked custard with caramelised sugar tops",
+    "caption": "Individual servings of vanilla crème brûlée with their burnt sugar crust.",
+    "credit": "P1898",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_br%C3%BBl%C3%A9e_vanilla.jpg"
+   },
+   "feature": true
+  },
+  {
+   "name": "Vanillekipferl",
+   "region": "Austria and Bavaria",
+   "course": "Dessert and baking",
+   "kind": "traditional",
+   "background": "Small crescent biscuits of butter and ground almonds or walnuts, baked through Advent in Austria, Bavaria, Bohemia and Hungary. They are among the most familiar Christmas biscuits of central Europe.",
+   "role": "The warm biscuits are rolled in vanilla sugar, which melts into the surface.",
+   "ingredients": [
+    "flour",
+    "butter",
+    "ground almonds",
+    "icing sugar",
+    "vanilla sugar"
+   ],
+   "technique": "A short, nut-rich dough is shaped into crescents, baked pale and rolled in vanilla sugar while still warm.",
+   "image": {
+    "file": "Vanillekipferl-Nahaufnahme.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Vanillekipferl-Nahaufnahme.jpg/1920px-Vanillekipferl-Nahaufnahme.jpg",
+    "w": 1920,
+    "h": 1275,
+    "alt": "Close view of crescent shaped biscuits dusted with sugar in a tin",
+    "caption": "Vanillekipferl, the vanilla sugar crescents of the central European Advent.",
+    "credit": "Schlurcher",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vanillekipferl-Nahaufnahme.jpg"
+   }
+  },
+  {
+   "name": "Mahi mahi, sauce vanille",
+   "region": "Tahiti and the Society Islands",
+   "course": "Modern",
+   "kind": "contemporary",
+   "background": "Restaurants across French Polynesia serve grilled mahi mahi under a cream or coconut sauce scented with Tahitian vanilla, most of it grown on the island of Taha'a. It is a modern restaurant dish rather than an old island recipe, and has become a signature of the islands.",
+   "role": "Floral Tahitian vanilla scents a savoury sauce, set against lime and the sweetness of the fish.",
+   "ingredients": [
+    "mahi mahi",
+    "vanilla pod",
+    "coconut milk or cream",
+    "shallot",
+    "white wine",
+    "lime"
+   ],
+   "technique": "The fish is grilled or pan-fried and served with a reduced sauce of shallot, wine and coconut milk infused with a split vanilla pod.",
+   "image": null
+  }
+ ],
+ "kitchen": {
+  "simple": {
+   "title": "Crème anglaise",
+   "origin": "France",
+   "kind": "traditional",
+   "intro": "A pouring custard is the plainest way to taste a vanilla pod and the base of vanilla ice cream. It needs only patience and a low flame.",
+   "serves": "4 to 6",
+   "time": "25 minutes, plus chilling",
+   "ingredients": [
+    "500 ml whole milk",
+    "1 vanilla pod",
+    "5 egg yolks",
+    "75 g caster sugar",
+    "1 pinch of salt"
+   ],
+   "steps": [
+    "Split the vanilla pod lengthwise and scrape out the seeds with the back of a knife. Put milk, seeds and pod in a saucepan and heat until steaming, just short of a simmer. Take off the heat, cover and leave to infuse for 15 minutes.",
+    "Whisk the egg yolks, sugar and salt in a bowl until pale and slightly thickened.",
+    "Reheat the milk until steaming and pour it slowly onto the yolks, whisking all the time. Return the mixture to the pan.",
+    "Cook over a low heat, stirring constantly with a wooden spoon and reaching into the corners, until the custard coats the back of the spoon and a finger drawn through it leaves a clear line, 82 to 84 °C on a thermometer. Do not let it boil or it will curdle.",
+    "Strain at once into a cold bowl, press a sheet of baking paper onto the surface and chill. Serve cold with fruit, cake or poached pears."
+   ],
+   "note": "Rinse and dry the used pod and bury it in a jar of sugar to make vanilla sugar."
+  },
+  "adventurous": {
+   "title": "Mahi mahi with vanilla and coconut sauce",
+   "origin": "Tahiti, French Polynesia",
+   "kind": "adaptation",
+   "intro": "A home version of the fish with vanilla sauce served across French Polynesia. Any firm white fish will do in place of mahi mahi, and a Tahitian pod gives the most floral result.",
+   "serves": "4",
+   "time": "35 minutes",
+   "ingredients": [
+    "4 mahi mahi fillets, about 150 g each",
+    "1 vanilla pod",
+    "20 g butter",
+    "1 shallot, finely chopped",
+    "100 ml dry white wine",
+    "200 ml coconut milk",
+    "1 tablespoon lime juice",
+    "1 tablespoon neutral oil",
+    "salt and white pepper",
+    "steamed rice, to serve"
+   ],
+   "steps": [
+    "Split the vanilla pod lengthwise and scrape out the seeds. Keep both.",
+    "Melt the butter in a small saucepan over a low heat and cook the shallot for 3 minutes until soft but not coloured. Add the wine, raise the heat and boil until reduced by about two thirds.",
+    "Add the coconut milk, vanilla seeds and pod. Simmer gently for 8 to 10 minutes, stirring now and then, until the sauce lightly coats a spoon. Season with salt and the lime juice, and keep warm.",
+    "Pat the fish dry and season with salt and white pepper. Heat the oil in a frying pan over a medium-high heat and cook the fillets for 3 to 4 minutes on each side, until just opaque in the centre.",
+    "Remove the pod from the sauce. Serve the fish on rice with the sauce spooned over."
+   ],
+   "note": "The sauce should taste savoury, with vanilla as a scent. Do not add sugar."
+  },
+  "tips": [
+   "Choose beans that are dark, oily and flexible enough to wind around a finger without cracking.",
+   "Split the pod lengthwise and scrape the seeds with the back of a knife, then infuse the seeds and the pod together: much of the aroma is in the pod wall.",
+   "Rinse and dry a used pod and bury it in a jar of sugar. Within two weeks the sugar is scented.",
+   "Add extract off the heat or late in cooking, since its aroma is carried in alcohol and boils away."
+  ],
+  "substitutions": [
+   "Pure vanilla extract is the practical stand-in for a pod. Two to three teaspoons roughly replace one bean, without the seeds and with a little less depth.",
+   "Vanilla paste or ground vanilla powder gives the visible seeds as well as the flavour.",
+   "Synthetic vanillin, sold as vanilla flavouring or essence, supplies the main note cheaply and survives baking well, but it is one compound, not the whole aroma.",
+   "No other spice tastes like vanilla. If a dish is built around it, there is no real substitute."
+  ],
+  "storage": "Keep pods in a tightly closed glass tube or jar in a cool, dark cupboard, not in the refrigerator. Check them now and then, and use any that are drying out for infusions or vanilla sugar.",
+  "related": [
+   "Cinnamon",
+   "Cardamom",
+   "Saffron",
+   "Cloves"
+  ]
+ },
+ "sources": [
+  {
+   "id": 1,
+   "cite": "Rain, Patricia. Vanilla: The Cultural History of the World's Most Popular Flavor and Fragrance. J. P. Tarcher/Penguin, 2004."
+  },
+  {
+   "id": 2,
+   "cite": "Ecott, Tim. Vanilla: Travels in Search of the Luscious Substance. Michael Joseph, 2004."
+  },
+  {
+   "id": 3,
+   "cite": "Havkin-Frenkel, Daphna, and Faith C. Belanger, eds. Handbook of Vanilla Science and Technology. Wiley-Blackwell, 2011."
+  },
+  {
+   "id": 4,
+   "cite": "Odoux, Eric, and Michel Grisoni, eds. Vanilla. Medicinal and Aromatic Plants: Industrial Profiles. CRC Press, 2010."
+  },
+  {
+   "id": 5,
+   "cite": "Lubinsky, Pesach, Séverine Bory, Juan Hernández Hernández, Seung-Chul Kim and Arturo Gómez-Pompa. Origins and Dispersal of Cultivated Vanilla (Vanilla planifolia Jacks. [Orchidaceae]). Economic Botany 62 (2), 2008, pages 127 to 138."
+  },
+  {
+   "id": 6,
+   "cite": "Bruman, Henry. The Culture History of Mexican Vanilla. Hispanic American Historical Review 28 (3), 1948, pages 360 to 376."
+  },
+  {
+   "id": 7,
+   "cite": "Kourí, Emilio. A Pueblo Divided: Business, Property, and Community in Papantla, Mexico. Stanford University Press, 2004."
+  },
+  {
+   "id": 8,
+   "cite": "Arditti, Joseph, A. N. Rao and H. Nair. Hand-Pollination of Vanilla: How Many Discoverers? In Orchid Biology: Reviews and Perspectives X. Springer, 2009."
+  },
+  {
+   "id": 9,
+   "cite": "Food and Agriculture Organization of the United Nations. FAOSTAT, Crops and livestock products: Vanilla, raw.",
+   "url": "https://www.fao.org/faostat/en/#data/QCL"
+  },
+  {
+   "id": 10,
+   "cite": "UNESCO. Ritual ceremony of the Voladores. Representative List of the Intangible Cultural Heritage of Humanity, inscribed 2009.",
+   "url": "https://ich.unesco.org/en/RL/ritual-ceremony-of-the-voladores-00175"
+  },
+  {
+   "id": 11,
+   "cite": "McGee, Harold. On Food and Cooking: The Science and Lore of the Kitchen. Revised edition. Scribner, 2004."
+  },
+  {
+   "id": 12,
+   "cite": "International Organization for Standardization. ISO 5565-1:1999, Vanilla [Vanilla fragrans (Salisbury) Ames], Part 1: Specification."
+  }
+ ]
+}
