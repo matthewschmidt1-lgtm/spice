@@ -916,3 +916,5 @@ html:not(.js) .aroma-panel { display: grid; background: var(--a-bg); color: var(
 @media (max-width: 600px) { .aroma-tabs b { font-size: 18px; } .aroma-tabs button { padding: 8px 13px 8px 10px; } }
 @media (prefers-reduced-motion: reduce) { .aroma-tabs button { transition: none; } }
 @media (max-width: 760px) { .aroma-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--pad)); padding-right: var(--pad); } .aroma-tabs::-webkit-scrollbar { display: none; } .aroma-tabs button { flex: none; } }
+.passport-page { padding-bottom: 120px; }
+.passport-page .passport { margin: 0; }

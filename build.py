@@ -273,7 +273,7 @@ def shell(title, desc, body, root="", page="", accent=None, og=None, scripts=(),
       <p class="foot-line">%(tagline)s</p>
     </div>
     <nav aria-label="Footer">
-      <a href="%(root)sindex.html">Home</a>%(nav)s<a href="%(root)sindex.html#passport">Your passport</a><a href="%(root)scredits.html">Sources and credits</a>
+      <a href="%(root)sindex.html">Home</a>%(nav)s<a href="%(root)spassport.html">Your passport</a><a href="%(root)scredits.html">Sources and credits</a>
     </nav>
     <p class="foot-note">A spice is more than an ingredient. It carries the story of a place, the people who grow it, and the traditions that bring it to the table.</p>
   </div>
@@ -1050,171 +1050,8 @@ def home(spices, lib, stories, data):
   <div class="plates">%s</div>
 </section>""" % cards)
 
-    # 6. Connection: geography
-    ways = []
-    for slug in ("black-pepper", "cinnamon", "vanilla"):
-        d = by_slug.get(slug)
-        if d and d["routes"]:
-            r = d["routes"][0]
-            ways.append('<a href="map.html#spice=%s"><b>%s</b><span>%s</span><small>%s</small></a>' % (
-                e(slug), e(d["name"]), e(r["name"]), e(r["era"])))
-    b.append("""<section class="home-map" aria-labelledby="hm-title">
-  <div class="wrap">
-    <div class="hm-head" data-reveal>
-      <header class="sec-head"><p class="eyebrow">The World Spice Map</p><h2 id="hm-title">Where they began, and how they travelled</h2></header>
-      <p class="map-legend"><span><i class="mk mk-origin"></i>Where a spice began</span><span><i class="mk-route"></i>A route on record</span></p>
-    </div>
-    <div class="map map-preview" data-map="preview" role="img" aria-label="World map showing where twenty spices originated and the documented routes that carried six of them."></div>
-    <div class="hm-ways" data-reveal><p class="eyebrow">Three ways in</p>%s</div>
-    <p class="more"><a class="btn dark" href="map.html">Open the World Spice Map</a></p>
-  </div>
-</section>""" % "".join(ways))
-
-    # 7. Connection: people, then the long reads
-    def img_of(slug, path, idx=None):
-        s = sp.get(slug)
-        if not s:
-            return None
-        v = g(s, path)
-        if idx is not None:
-            v = v[idx] if isinstance(v, list) and len(v) > idx else None
-        return v if v and v.get("url") else None
-    albius = None
-    for x in (stories or {}).get("stories") or []:
-        for bl in x.get("blocks") or []:
-            if bl.get("type") == "image" and "Albius" in (bl.get("image") or {}).get("file", ""):
-                albius = (x, bl["image"])
-    sf, cf, vf = img_of("saffron", "craft.images", 0), img_of("cinnamon", "cultivation.image"), img_of("vanilla", "craft.images", 0)
-    if sf and cf and vf:
-        arch = ""
-        if albius:
-            x, im = albius
-            arch = """<aside class="archive" data-reveal>
-    %s
-    <div>
-      <p class="eyebrow">From the record</p>
-      <h3>Edmond Albius, Sainte-Suzanne, 1841</h3>
-      <p>Every vanilla flower on every plantation is still pollinated by hand, with a splinter and a thumb. The method that made plantations possible was found by a twelve-year-old enslaved boy on Bourbon, now Réunion. Freed in 1848, he was never paid for it.</p>
-      <a class="link" href="read/%s.html">Read his story</a>
-    </div>
-  </aside>""" % (figure(im, "archive-fig", "(min-width: 900px) 22vw, 60vw", where="home"), e(x["slug"]))
-        b.append("""<section class="people" aria-labelledby="pp-title">
-  <div class="wrap">
-    <div class="people-lead">
-      <header class="sec-head" data-reveal><p class="eyebrow">The people</p><h2 id="pp-title">Every jar has passed through someone's hands</h2>
-      <p>Photographed where the work is done. Their Wikimedia Commons captions do not name the people in them, so neither do we.</p></header>
-      <div class="people-big">%s
-        <p class="person-text">By afternoon the morning's saffron flowers are heaped on a table at home, and the household sits down together to draw three red threads from each one. A kilogram takes roughly 150,000 flowers.</p>
-        <a class="link" href="spices/saffron.html#craft">How saffron is made</a>
-      </div>
-    </div>
-    <div class="people-pair">
-      <div class="person" data-reveal>%s
-        <p class="person-text">Cinnamon is peeled the same day it is cut, with a curved scraper, a brass rod and a small knife called a kokaththa. The skill passes within families; under Portuguese and Dutch rule it was a duty laid on one community, the Salagama.</p>
-        <a class="link" href="spices/cinnamon.html#craft">How cinnamon is made</a>
-      </div>
-      <div class="person" data-reveal>%s
-        <p class="person-text">Curing vanilla takes months, and every bean is picked up, checked and sorted many times before it is sold, finally by length and quality into tied bundles.</p>
-        <a class="link" href="spices/vanilla.html#craft">How vanilla is cured</a>
-      </div>
-    </div>
-    %s
-  </div>
-</section>""" % (figure(sf, "", "(min-width: 900px) 60vw, 100vw", where="home"),
-                 figure(cf, "", "(min-width: 900px) 40vw, 100vw", where="home"),
-                 figure(vf, "", "(min-width: 900px) 46vw, 100vw", where="home"), arch))
-
-    st = (stories or {}).get("stories") or []
-    if st:
-        items = "".join("""<li data-reveal><a href="read/%s.html"><small>%s <span class="dot"></span> %s</small><b>%s</b><i>%s</i></a></li>""" % (
-            e(x["slug"]), e(x.get("kicker") or "Story"), e(x.get("reading_time") or ""), e(clean(x["title"])), e(clean(x.get("dek"))))
-            for x in st[:4])
-        b.append("""<section class="home-stories wrap" aria-labelledby="hs-title">
-  <header class="sec-head" data-reveal><h2 id="hs-title">Stories behind the spice</h2>
-  <p>Researched stories of trade, harvest, history, and the people who shaped the spice world.</p></header>
-  <ol class="reads">%s</ol>
-  <p class="more"><a class="link" href="stories.html">All the stories</a></p>
-</section>""" % items)
-
-    # 8. Appetite: the weekend table, then more dishes
-    wk = []
-    used = set()
-    for i, (slug, key, di) in enumerate(WEEKEND):
-        s = sp.get(slug)
-        r = g(s, "kitchen." + key) if s else None
-        dishes = (s or {}).get("dishes") or []
-        d = dishes[di] if len(dishes) > di else None
-        if not r or not d or not g(d, "image.url"):
-            continue
-        used.add((slug, di))
-        kind = (r.get("kind") or "traditional").lower()
-        spl = ", ".join('<a href="%s">%s</a>' % (e(by_slug[x]["url"]), e(by_slug[x]["name"].lower()))
-                        for x in recipe_spices(r, slug, by_slug))
-        wk.append("""<article class="weekend" data-week-item%s>
-  %s
-  <div class="weekend-text">
-    <p class="eyebrow"><span data-week-label="The weekend table">From the kitchen</span> <span data-week-date></span></p>
-    <h3>%s</h3>
-    <p class="weekend-meta"><span>%s</span><span>%s</span><span>%s</span><span>%s</span></p>
-    <p class="weekend-intro">%s</p>
-    <p class="weekend-spices"><span>The spices</span> %s</p>
-    <p class="weekend-go"><a class="btn" href="spices/%s.html#recipe-%s">The full recipe</a></p>
-  </div>
-</article>""" % ("" if not wk else " hidden", figure(d["image"], "weekend-fig", "(min-width: 900px) 58vw, 100vw", where="home"),
-                 e(clean(r.get("title"))), e(clean(r.get("origin"))),
-                 "Traditional" if kind == "traditional" else "An adaptation",
-                 e(serves_label(r.get("serves"))), e(clean(r.get("time"))),
-                 e(plain(d.get("background") or r.get("intro"))), spl, e(slug), e(key)))
-    more = []
-    want = ["Black pepper crab", "Nasi kuning", "Ada pradhaman", "Crème brûlée"]
-    pool = [(s, i, d) for s in spices for i, d in enumerate(s.get("dishes") or []) if g(d, "image.url") and (s["slug"], i) not in used]
-    pool.sort(key=lambda x: want.index(x[2]["name"]) if x[2]["name"] in want else 99)
-    for s, i, d in pool[:4]:
-        CREDITS.append(("home", d["image"]))
-        more.append("""<a class="dish-card" href="spices/%s.html#dish-%d" data-reveal>
-  <span class="dish-ph">%s</span>%s
-  <small>%s</small><b>%s</b><i>%s</i>
-</a>""" % (e(s["slug"]), i + 1, img_tag(d["image"], "(min-width: 900px) 24vw, 50vw"), credit_text(d["image"]), e(clean(d.get("region"))),
-           e(clean(d["name"])), e(first_sentence(d.get("background") or d.get("role") or ""))))
-    if wk:
-        b.append("""<section class="home-table" id="table" aria-labelledby="ht-title">
-  <div class="wrap">
-    <header class="sec-head light" data-reveal><p class="eyebrow">What can I make?</p><h2 id="ht-title">And then, the table</h2></header>
-    <div class="weekends" data-week-pick data-week-shift="0">%s</div>
-    <h3 class="table-sub">Also on the table</h3>
-    <div class="dish-row">%s</div>
-    <p class="more"><a class="btn" href="cook.html">Find something to cook</a></p>
-  </div>
-</section>""" % ("\n".join(wk), "".join(more)))
-
-    # 9. Inspiration: lesser known
-    by = {x["slug"]: x for x in lib.get("entries", [])}
-    less = [by[k] for k in lib.get("lesser_known", []) if k in by]
-    if less:
-        rows = "".join("""<a class="lesser" href="notes/%s.html" data-reveal><span class="lesser-n">%s</span>
-  <b>%s</b><i>%s</i><p>%s</p><small>%s</small></a>""" % (
-            e(x["slug"]), ["i", "ii", "iii", "iv", "v"][i], e(x["name"]), e(x.get("botanical")), t(x.get("hook") or ""),
-            e(plain(g(x, "origin.label", "")))) for i, x in enumerate(less[:4]))
-        b.append("""<section class="home-lesser wrap" aria-labelledby="hl-title">
-  <header class="sec-head" data-reveal><p class="eyebrow">From the library</p><h2 id="hl-title">Four you may not know</h2></header>
-  <div class="lesser-grid">%s</div>
-  <p class="more"><a class="link" href="library.html">All twenty in the library</a></p>
-</section>""" % rows)
-
-    # 10. Action: an invitation, and the passport
-    b.append("""<section class="closing" id="passport" aria-labelledby="cl-title">
-  <p class="eyebrow">An invitation</p>
-  <h2 id="cl-title">Open a jar. Smell it properly.<br>Then find out where it has been.</h2>
-  <p class="hero-actions"><a class="btn dark" href="map.html">Explore</a><a class="btn dark ghost" href="stories.html">Discover</a><a class="btn dark ghost" href="cook.html">Cook</a></p>
-  <div class="passport" data-passport hidden>
-    <h3>Your spice passport</h3>
-    <p class="passport-how" data-passport-empty>Press <b>Keep in my passport</b> on any spice, field note, story or recipe to gather it here.</p>
-    <ul class="passport-list" data-passport-list></ul>
-    <p class="passport-note">Kept on this device only, and cleared with your browser's site data. Nothing is sent anywhere.</p>
-  </div>
-</section>""")
     return shell(SITE, "Six spices told in full, from the hillsides where they grow to the kitchens where they become food.",
-                 "\n".join(b), page="index.html", og=hero.get("url"), scripts=MAP_SCRIPTS)
+                 "\n".join(b), page="index.html", og=hero.get("url"))
 
 
 def world_map_page():
@@ -1430,6 +1267,22 @@ def credits_page():
                  body, page="credits.html", hero=False)
 
 
+PASSPORT_BLOCK = """  <div class="passport" data-passport hidden>
+        <p class="passport-how" data-passport-empty>Press <b>Keep in my passport</b> on any spice, field note, story or recipe to gather it here.</p>
+    <ul class="passport-list" data-passport-list></ul>
+    <p class="passport-note">Kept on this device only, and cleared with your browser's site data. Nothing is sent anywhere.</p>
+  </div>
+"""
+
+
+def passport_page():
+    body = page_head("", "Your spice passport", "") + """<section class="wrap passport-page">
+%s
+  <noscript><p class="empty">The passport needs JavaScript, because it is kept in your own browser.</p></noscript>
+</section>""" % PASSPORT_BLOCK
+    return shell("Your spice passport", "The spices, stories and recipes you have kept, stored on this device only.", body, page="passport.html", hero=False)
+
+
 def notfound():
     body = """<section class="closing lost"><p class="eyebrow">Off the map</p><h2>This page is not part of The Spice.</h2>
 <p class="hero-actions"><a class="btn dark" href="/">Return home</a><a class="btn dark ghost" href="/library.html">Open the library</a></p></section>"""
@@ -1469,8 +1322,7 @@ def main():
                         ("flavor.html", "By character", "Sweet, earthy, warm, floral and more"),
                         ("flavor.html#pairing", "The pairing explorer", "What goes with what")] +
                        [("spices/%s.html#portrait" % s["slug"], "%s, a sensory portrait" % s["name"], "") for s in spices if g(s, "sensory.portrait.aroma")],
-        "cook.html": [("cook.html", "Everything to cook", "Dishes and recipes by spice and course"),
-                      ("index.html#table", "The weekend table", "One recipe, changing each Monday")] +
+        "cook.html": [("cook.html", "Everything to cook", "Dishes and recipes by spice and course")] +
                      [("cook.html#spice=%s" % s["slug"], "Cook with %s" % s["name"].lower(), "") for s in spices],
         "stories.html": [("read/%s.html" % x["slug"], clean(x["title"]), x.get("kicker") or "") for x in stories["stories"]] +
                         [("stories.html", "All the stories", "")],
@@ -1488,6 +1340,7 @@ def main():
     write("cook.html", cook_page())
     write("stories.html", stories_index(stories))
     write("credits.html", credits_page())
+    write("passport.html", passport_page())
     write("404.html", notfound())
     write("assets/data.js", "window.SPICE=" + json.dumps({"spices": data, "flavors": FLAVORS, "categories": CATEGORIES},
                                                          ensure_ascii=False, separators=(",", ":")) + ";\n")
