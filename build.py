@@ -275,7 +275,7 @@ def shell(title, desc, body, root="", page="", accent=None, og=None, scripts=(),
     <nav aria-label="Footer">
       <a href="%(root)sindex.html">Home</a>%(nav)s<a href="%(root)sindex.html#passport">Your passport</a><a href="%(root)scredits.html">Sources and credits</a>
     </nav>
-    <p class="foot-note">A spice is never just an ingredient. It is a plant, a landscape, a livelihood, a tradition, a history, an aroma and, in the end, a meal shared with others.</p>
+    <p class="foot-note">A spice is more than an ingredient. It carries the story of a place, the people who grow it, and the traditions that bring it to the table.</p>
   </div>
 </footer>
 <script src="%(root)sassets/spice.js?v=%(ver)s" defer></script>
@@ -407,8 +407,8 @@ def sense_block(s, where, home=False):
     <p class="sense-imp">%s</p>
     <div class="sense-q">
       <h2>%s</h2>
-      <div class="sense-words" role="group" aria-label="Aroma words. Choose one to see and read what it means.">%s</div>
-      <div class="sense-says" aria-live="polite"><p class="sense-hint">Choose a word. Each one is a way of noticing.</p>%s</div>
+      <div class="sense-words" role="group" aria-label="Aroma words. Choose one to see what it means.">%s</div>
+      <div class="sense-says" aria-live="polite"><p class="sense-hint">Choose a word.</p>%s</div>
     </div>
     %s
   </div>
@@ -432,7 +432,7 @@ def portrait_block(s, where):
       <div><dt>Taste</dt><dd>%s</dd></div>
       <div><dt>Texture</dt><dd>%s</dd></div>
     </dl>
-    <div class="assoc" data-reveal><p>It tends to remind people of</p><ul>%s</ul></div>
+    <div class="assoc" data-reveal><p>It recalls</p><ul>%s</ul></div>
     <p class="more" data-reveal><a class="link" href="#food">See what it becomes</a></p>
   </div>
 </section>""" % (figure(sn.get("texture") or sn.get("macro"), "portrait-img", "(min-width: 900px) 42vw, 100vw", where=where),
@@ -455,10 +455,10 @@ def life_block(s, where):
             e(clean(x["state"])), t(x.get("text"))))
     return """<div class="life" data-life>
   <h3 class="minor">The life of a spice</h3>
-  <p class="life-lede">%s is not one fixed flavor. What you do to it decides what it gives.</p>
+  <p class="life-lede">What you do to %s decides what it gives.</p>
   <ol class="life-tabs">%s</ol>
   <div class="life-panels" aria-live="polite">%s</div>
-</div>""" % (e(s["name"]), "".join(tabs), "".join(panels))
+</div>""" % (e(s["name"].lower()), "".join(tabs), "".join(panels))
 
 
 def aroma_landscape(spices, lib, data):
@@ -502,7 +502,7 @@ def aroma_landscape(spices, lib, data):
     return """<section class="aroma" id="aroma" aria-labelledby="aroma-title" data-aroma-root style="--a-bg:%s;--a-fg:%s;--a-hi:%s">
   <div class="wrap">
     <header class="sec-head"><p class="eyebrow">The aroma landscape</p><h2 id="aroma-title">See the flavor</h2>
-    <p>We see a colour, think of an ingredient, remember its smell and imagine its taste. Start from a feeling and see which spices live there.</p></header>
+    <p>Start from a feeling and see which spices live there.</p></header>
     <div class="aroma-tabs" role="group" aria-label="Aroma families">%s</div>
     <div class="aroma-panels" aria-live="polite">%s</div>
   </div>
@@ -735,7 +735,7 @@ def spice_page(s, spices, all_names):
   <div class="wrap">
     %s
     <div class="flavor-grid">
-      <div class="wheel-wrap" data-reveal>%s<p class="wheel-note">How strongly each quality shows when the spice is used as cooks normally use it, from none at the centre to dominant at the rim. Our editors' judgement from tasting notes and the sources below, not a laboratory measurement.</p></div>
+      <div class="wheel-wrap" data-reveal>%s<p class="wheel-note">How strongly each quality shows in ordinary cooking, from none at the centre to dominant at the rim. An editorial judgement from tasting notes and the sources below, not a laboratory measurement.</p></div>
       <div>
         <div class="prose">%s</div>
         <h3 class="minor">What you are smelling</h3>
@@ -899,9 +899,10 @@ def build_data(spices, lib):
 
 # ---------------------------------------------------------------- other pages
 
-def page_head(kicker, title, dek):
-    return ('<header class="page-head wrap"><p class="eyebrow">%s</p><h1>%s</h1><p class="dek">%s</p></header>'
-            % (e(kicker), e(title), e(clean(dek))))
+def page_head(kicker, title, dek=""):
+    return ('<header class="page-head wrap">%s<h1>%s</h1>%s</header>'
+            % ('<p class="eyebrow">%s</p>' % e(kicker) if kicker else "", e(title),
+               '<p class="dek">%s</p>' % e(clean(dek)) if dek else ""))
 
 
 # The six recipes written out in full that have an honest photograph of the dish beside them.
@@ -962,8 +963,7 @@ def home(spices, lib, stories, data):
     # 2. Curiosity: the premise, briefly
     b.append("""<section class="manifesto wrap" data-reveal>
   <h2 class="manifesto-h">Every spice has a&nbsp;story.</h2>
-  <p>A spice is a plant before it is a powder. It belongs to a hillside, a season and the people who know when to pick it. These pages follow six of them, slowly and completely, from the ground to the plate.</p>
-  <p class="triad"><span>See the flavor.</span><span>Imagine the aroma.</span><span>Discover the world.</span></p>
+  <p>A spice is a plant before it is a powder.</p>
 </section>""")
 
     b.append(aroma_landscape(spices, lib, data))
@@ -1002,7 +1002,7 @@ def home(spices, lib, stories, data):
         b.append("""<section class="journey" id="journey" aria-labelledby="jr-title">
   <div class="wrap jr-head" data-reveal>
     <header class="sec-head"><p class="eyebrow">From the ground to the plate</p><h2 id="jr-title">One berry, followed</h2>
-    <p>Each of the six spices here is told in the same order: the land, the plant, the harvest, the craft, the trade and the kitchen. Here is that order in miniature, through black pepper on the Malabar Coast of India.</p></header>
+    <p>Black pepper on India's Malabar Coast, in the same six stages as every spice here.</p></header>
     <p class="reel-nav" data-reel-nav hidden><button type="button" data-reel="-1" aria-label="Previous stage">&larr;</button><button type="button" data-reel="1" aria-label="Next stage">&rarr;</button></p>
   </div>
   <ol class="reel" data-reel-track tabindex="0" aria-label="Six stages of black pepper, from the land to the kitchen">%s</ol>
@@ -1022,7 +1022,7 @@ def home(spices, lib, stories, data):
     <p class="feature-bot"><i>%s</i> <span class="dot"></span> %s</p>
     <p>%s</p>
     <dl class="week-facts"><div><dt>Flavor</dt><dd>%s</dd></div><div><dt>In the kitchen</dt><dd>%s</dd></div></dl>
-    <p class="week-links"><a class="link" href="spices/%s.html">Follow %s from field to table</a><a href="spices/%s.html#flavor">Its flavor</a><a href="spices/%s.html#kitchen">Two recipes</a></p>
+    <p class="week-links"><a class="link" href="spices/%s.html">Read %s in full</a><a href="spices/%s.html#flavor">Its flavor</a><a href="spices/%s.html#kitchen">Two recipes</a></p>
   </div>
 </article>""" % (e(s.get("accent") or "#A9502F"), "" if i == 0 else " hidden",
                  figure(im, "", "(min-width: 900px) 58vw, 100vw", where="home"),
@@ -1032,7 +1032,6 @@ def home(spices, lib, stories, data):
     if weeks:
         b.append("""<section class="week" aria-label="Spice of the week" data-week-pick>
 %s
-<p class="week-note" data-week-note hidden>A different spice from the six leads here each Monday.</p>
 </section>""" % "\n".join(weeks))
 
     # 5. The six
@@ -1044,7 +1043,7 @@ def home(spices, lib, stories, data):
            credit_text(g(s, "sensory.macro") or s.get("hero") or {}), i + 1, e(s["name"]), e(s.get("botanical")), e(impression(s.get("sensory") or {}) or clean(s.get("regions_line") or ""))) for i, s in enumerate(spices))
     b.append("""<section class="collection wrap" id="collection" aria-labelledby="coll-title">
   <header class="sec-head" data-reveal><p class="eyebrow">The first collection</p><h2 id="coll-title">Six spices, told in full</h2>
-  <p>Each in nine chapters, with its sources: where it grows, how it is raised, picked and cured, how it travelled, how it tastes and what to cook with it.</p></header>
+  <p>Each in nine chapters, with sources.</p></header>
   <div class="plates">%s</div>
 </section>""" % cards)
 
@@ -1059,8 +1058,7 @@ def home(spices, lib, stories, data):
     b.append("""<section class="home-map" aria-labelledby="hm-title">
   <div class="wrap">
     <div class="hm-head" data-reveal>
-      <header class="sec-head"><p class="eyebrow">The World Spice Map</p><h2 id="hm-title">Where they began, and how they travelled</h2>
-      <p>Twenty spices plotted where they began and where they grow now, with the routes that carried them wherever a written record survives.</p></header>
+      <header class="sec-head"><p class="eyebrow">The World Spice Map</p><h2 id="hm-title">Where they began, and how they travelled</h2></header>
       <p class="map-legend"><span><i class="mk mk-origin"></i>Where a spice began</span><span><i class="mk-route"></i>A route on record</span></p>
     </div>
     <div class="map map-preview" data-map="preview" role="img" aria-label="World map showing where twenty spices originated and the documented routes that carried six of them."></div>
@@ -1093,15 +1091,15 @@ def home(spices, lib, stories, data):
     <div>
       <p class="eyebrow">From the record</p>
       <h3>Edmond Albius, Sainte-Suzanne, 1841</h3>
-      <p>Every vanilla flower on every plantation is still pollinated by hand, in a few seconds, with a splinter and a thumb. The method that made this possible at plantation scale was found by a twelve-year-old enslaved boy on the island of Bourbon, now Réunion. Freed in 1848, he was never paid for it.</p>
+      <p>Every vanilla flower on every plantation is still pollinated by hand, with a splinter and a thumb. The method that made plantations possible was found by a twelve-year-old enslaved boy on Bourbon, now Réunion. Freed in 1848, he was never paid for it.</p>
       <a class="link" href="read/%s.html">Read his story</a>
     </div>
   </aside>""" % (figure(im, "archive-fig", "(min-width: 900px) 22vw, 60vw", where="home"), e(x["slug"]))
         b.append("""<section class="people" aria-labelledby="pp-title">
   <div class="wrap">
     <div class="people-lead">
-      <header class="sec-head" data-reveal><p class="eyebrow">The people behind the spice</p><h2 id="pp-title">Every jar has passed through someone's hands</h2>
-      <p>Almost nothing in these pages is harvested by machine. These photographs were made where the work is done. Their captions on Wikimedia Commons do not name the people in them, so neither do we; the chapters linked below describe the work in full, with sources.</p></header>
+      <header class="sec-head" data-reveal><p class="eyebrow">The people</p><h2 id="pp-title">Every jar has passed through someone's hands</h2>
+      <p>Photographed where the work is done. Their Wikimedia Commons captions do not name the people in them, so neither do we.</p></header>
       <div class="people-big">%s
         <p class="person-text">By afternoon the morning's saffron flowers are heaped on a table at home, and the household sits down together to draw three red threads from each one. A kilogram takes roughly 150,000 flowers.</p>
         <a class="link" href="spices/saffron.html#craft">How saffron is made</a>
@@ -1129,8 +1127,8 @@ def home(spices, lib, stories, data):
             e(x["slug"]), e(x.get("kicker") or "Story"), e(x.get("reading_time") or ""), e(clean(x["title"])), e(clean(x.get("dek"))))
             for x in st[:4])
         b.append("""<section class="home-stories wrap" aria-labelledby="hs-title">
-  <header class="sec-head" data-reveal><p class="eyebrow">Spice Stories</p><h2 id="hs-title">The long read</h2>
-  <p>Researched essays on the trade, the harvests and the people behind them, with every source listed.</p></header>
+  <header class="sec-head" data-reveal><h2 id="hs-title">Stories behind the spice</h2>
+  <p>Researched stories of trade, harvest, history, and the people who shaped the spice world.</p></header>
   <ol class="reads">%s</ol>
   <p class="more"><a class="link" href="stories.html">All the stories</a></p>
 </section>""" % items)
@@ -1157,7 +1155,7 @@ def home(spices, lib, stories, data):
     <p class="weekend-meta"><span>%s</span><span>%s</span><span>%s</span><span>%s</span></p>
     <p class="weekend-intro">%s</p>
     <p class="weekend-spices"><span>The spices</span> %s</p>
-    <p class="weekend-go"><a class="btn" href="spices/%s.html#recipe-%s">Cook it: the full recipe</a></p>
+    <p class="weekend-go"><a class="btn" href="spices/%s.html#recipe-%s">The full recipe</a></p>
   </div>
 </article>""" % ("" if not wk else " hidden", figure(d["image"], "weekend-fig", "(min-width: 900px) 58vw, 100vw", where="home"),
                  e(clean(r.get("title"))), e(clean(r.get("origin"))),
@@ -1178,8 +1176,7 @@ def home(spices, lib, stories, data):
     if wk:
         b.append("""<section class="home-table" id="table" aria-labelledby="ht-title">
   <div class="wrap">
-    <header class="sec-head light" data-reveal><p class="eyebrow">What can I make?</p><h2 id="ht-title">And then, the table</h2>
-    <p>Every spice here ends in something you can cook tonight.</p></header>
+    <header class="sec-head light" data-reveal><p class="eyebrow">What can I make?</p><h2 id="ht-title">And then, the table</h2></header>
     <div class="weekends" data-week-pick data-week-shift="0">%s</div>
     <h3 class="table-sub">Also on the table</h3>
     <div class="dish-row">%s</div>
@@ -1198,7 +1195,7 @@ def home(spices, lib, stories, data):
         b.append("""<section class="home-lesser wrap" aria-labelledby="hl-title">
   <header class="sec-head" data-reveal><p class="eyebrow">From the library</p><h2 id="hl-title">Four you may not know</h2></header>
   <div class="lesser-grid">%s</div>
-  <p class="more"><a class="link" href="library.html">Browse all twenty in the Spice Library</a></p>
+  <p class="more"><a class="link" href="library.html">All twenty in the library</a></p>
 </section>""" % rows)
 
     # 10. Action: an invitation, and the passport
@@ -1208,18 +1205,18 @@ def home(spices, lib, stories, data):
   <p class="hero-actions"><a class="btn dark" href="map.html">Explore</a><a class="btn dark ghost" href="stories.html">Discover</a><a class="btn dark ghost" href="cook.html">Cook</a></p>
   <div class="passport" data-passport hidden>
     <h3>Your spice passport</h3>
-    <p class="passport-how" data-passport-empty>Wherever you see <b>Keep in my passport</b>, on a spice, a field note, a story or a recipe, press it and it will gather here.</p>
+    <p class="passport-how" data-passport-empty>Press <b>Keep in my passport</b> on any spice, field note, story or recipe to gather it here.</p>
     <ul class="passport-list" data-passport-list></ul>
-    <p class="passport-note">Kept in this browser, on this device only. Nothing is sent anywhere, and clearing your browser's site data clears it.</p>
+    <p class="passport-note">Kept on this device only, and cleared with your browser's site data. Nothing is sent anywhere.</p>
   </div>
 </section>""")
-    return shell(SITE, "Follow the world's spices from the hillsides where they grow, through the hands and harbours that carried them, to the kitchens where they become food.",
+    return shell(SITE, "Six spices told in full, from the hillsides where they grow to the kitchens where they become food.",
                  "\n".join(b), page="index.html", og=hero.get("url"), scripts=MAP_SCRIPTS)
 
 
 def world_map_page():
     body = page_head("The World Spice Map", "Where the world's spices come from",
-                     "Choose a spice, or select a country, to see where it began, where it grows now and how it travelled.") + """
+                     "Choose a spice or a country.") + """
 <section class="worldmap wrap" aria-label="Interactive world spice map">
   <div class="wm-bar">
     <div class="layers" role="group" aria-label="Map layers">
@@ -1246,7 +1243,7 @@ def world_map_page():
 def library_page(data):
     chips = "".join('<button type="button" data-cat="%s">%s</button>' % (e(c), e(c)) for c in CATEGORIES)
     body = page_head("The Spice Library", "Twenty spices, sorted by the part of the plant",
-                     "A reference shelf. Six entries open into full journeys. The others are field notes, with their own journeys in preparation.") + """
+                     "Six are told in full. The rest are field notes, with full chapters in preparation.") + """
 <section class="library wrap">
   <div class="lib-tools">
     <label class="search"><span>Search the library</span><input type="search" data-lib-search placeholder="Name, plant, place or flavor" autocomplete="off"></label>
@@ -1263,7 +1260,7 @@ def library_page(data):
 def flavor_page():
     chips = "".join('<button type="button" data-flavor="%s">%s</button>' % (f, f.title()) for f in FLAVORS)
     body = page_head("Flavor Discovery", "Start with what you like",
-                     "Pick a character you enjoy and see which spices carry it. Or pick a spice and see what it has always been cooked with.") + """
+                     "Find spices by character, or by what they are cooked with.") + """
 <section class="flavor-tool wrap">
   <h2 class="minor">By character</h2>
   <div class="chips big" role="group" aria-label="Choose a flavor" data-flavor-chips>%s</div>
@@ -1272,7 +1269,7 @@ def flavor_page():
 <section class="pairing-tool" id="pairing">
   <div class="wrap">
     <header class="sec-head"><p class="eyebrow">The pairing explorer</p><h2>What goes with what</h2>
-    <p>Pairings listed here come from established dishes and long kitchen practice in the regions that use each spice.</p></header>
+    <p>Drawn from established dishes and long kitchen practice where each spice is used.</p></header>
     <div class="pair-layout">
       <div>
         <label class="select"><span>Choose a spice</span><select data-pair-spice></select></label>
@@ -1288,7 +1285,7 @@ def flavor_page():
 
 def cook_page():
     body = page_head("What can I make?", "Cook with what you have discovered",
-                     "Every dish and recipe on the site, by spice and by course. Traditional preparations are marked apart from modern ones.") + """
+                     "Every dish and recipe on the site, by spice and by course.") + """
 <section class="cook wrap">
   <div class="cook-tools">
     <div><h2 class="minor">Cook with</h2><div class="chips" role="group" aria-label="Filter by spice" data-cook-spice></div></div>
@@ -1326,7 +1323,7 @@ def note_page(x, data_by):
     <h2 class="minor">Grown today in</h2><ul class="plain">%s</ul>
     <h2 class="minor">Keeps company with</h2><p class="prose-p">%s</p>
     <h2 class="minor">Find it in</h2><ul class="plain">%s</ul>
-    <p class="in-prep">This is a field note. The full nine chapter journey for %s is in preparation, and will be added only when it can be told as completely as the first six.</p>
+    <p class="in-prep">A field note. Full chapters on %s are in preparation, and will be added only when they can be told as completely as the first six.</p>
     <p class="more"><a class="link" href="../map.html#spice=%s">See %s on the map</a> <a class="link" href="../flavor.html#spice=%s">Explore its pairings</a></p>
     %s
   </div>
@@ -1350,10 +1347,10 @@ def stories_index(stories):
 </a>""" % (" lead" if i == 0 else "", e(x["slug"]), img_tag(x.get("hero"), "(min-width: 900px) 50vw, 100vw"),
            e(x.get("kicker") or "Story"), e(x.get("reading_time") or ""), e(clean(x["title"])), e(clean(x.get("dek"))))
         for i, x in enumerate(st))
-    body = page_head("The Spice Stories", "The long read",
-                     "Researched essays on the trade, the harvests and the people behind the spices, with sources.") + \
+    body = page_head("", "Stories behind the spice",
+                     "Researched stories of trade, harvest, history, and the people who shaped the spice world.") + \
         '<section class="wrap home-stories"><div class="story-grid">%s</div></section>' % items
-    return shell("The Spice Stories", "Long-form stories about the spice trade, saffron harvests, the history of cinnamon and the journey of vanilla.",
+    return shell("Stories", "Researched stories of trade, harvest, history, and the people who shaped the spice world.",
                  body, page="stories.html", hero=False)
 
 
@@ -1378,7 +1375,7 @@ def story_page(x, names):
             blocks.append(timeline(bl.get("items")))
         elif ty == "note":
             blocks.append('<aside class="aside-note" data-reveal><b>On the evidence</b><p>%s</p></aside>' % t(bl.get("text")))
-    rel = "".join('<a class="link" href="../spices/%s.html">The full journey of %s</a>' % (e(sl), e(names.get(sl, sl).lower()))
+    rel = "".join('<a class="link" href="../spices/%s.html">Read %s in full</a>' % (e(sl), e(names.get(sl, sl).lower()))
                   for sl in x.get("related_spices") or [] if sl in names)
     srcs = "".join('<li id="src-%s">%s%s</li>' % (e(q.get("id")), e(clean(q.get("cite"))),
                    ' <a href="%s" rel="noopener" target="_blank">Link</a>' % e(q["url"]) if q.get("url") else "")
@@ -1413,8 +1410,7 @@ def credits_page():
             e(clean(im.get("caption") or im.get("alt") or im.get("file") or "")), e(clean(im.get("credit") or "")),
             e(im.get("license") or ""),
             '<a href="%s" rel="noopener" target="_blank">Wikimedia Commons</a>' % e(im["source"]) if im.get("source") else ""))
-    body = page_head("Sources and credits", "How The Spice is made",
-                     "What we claim, how we mark what is uncertain, and who made every photograph.") + """
+    body = page_head("Sources and credits", "How The Spice is made") + """
 <section class="wrap credits">
   <div class="prose">
     <h2>Accuracy</h2>

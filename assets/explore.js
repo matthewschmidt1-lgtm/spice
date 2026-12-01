@@ -88,11 +88,11 @@
     selI.innerHTML = '<option value="">Any ingredient</option>' + Object.keys(ings).sort().map(function (k) { return '<option value="' + esc(k) + '">' + esc(ings[k].name) + '</option>'; }).join('');
     var showSpice = function (slug) {
       var s = bySlug(slug);
-      if (!s) { pout.innerHTML = '<p class="pair-hint">Choose a spice to see its long standing companions, or an ingredient to see which spices suit it.</p>'; return; }
+      if (!s) { pout.innerHTML = '<p class="pair-hint">Choose a spice or an ingredient.</p>'; return; }
       pout.innerHTML = '<div class="pr"><h3>' + esc(s.name) + '</h3><p class="sub">' + esc(s.regions) + '</p><ul class="pr-list">' +
         s.pairings.map(function (p) { return '<li><b>' + esc(p.name) + '</b><span>' + esc(p.why) + '</span></li>'; }).join('') + '</ul>' +
         (s.dishes.length ? '<h4>Where you can taste it</h4><p class="dl">' + s.dishes.map(function (d) { return '<a href="' + d.url + '">' + esc(d.name) + '</a>'; }).join('') + '</p>' : '') +
-        '<p class="more"><a class="link" href="' + s.url + '">' + (s.full ? 'The full journey of ' + esc(s.name.toLowerCase()) : 'Field note on ' + esc(s.name.toLowerCase())) + '</a></p></div>';
+        '<p class="more"><a class="link" href="' + s.url + '">' + (s.full ? 'Read ' + esc(s.name.toLowerCase()) + ' in full' : 'Field note on ' + esc(s.name.toLowerCase())) + '</a></p></div>';
     };
     var showIng = function (key) {
       var g = ings[key]; if (!g) return showSpice('');

@@ -266,7 +266,7 @@
         (rts ? '<h4>Routes on record</h4><ul>' + rts + '</ul>' : '') +
         (land ? '<h4>The homeland' + (s.place ? ': ' + esc(s.place) : '') + '</h4><dl class="detail-land">' + land + '</dl>' : '') +
         (dishes ? '<h4>On the table</h4><ul>' + dishes + '</ul>' : '') +
-        '<a class="link" href="' + s.url + '">' + (s.full ? 'The full journey' : 'Read the field note') + '</a></div>';
+        '<a class="link" href="' + s.url + '">' + (s.full ? 'Read in full' : 'Read the field note') + '</a></div>';
       history.replaceState(null, '', '#spice=' + slug);
     }
     function country(f) {
