@@ -34,6 +34,32 @@
     });
   }
 
+  // header menus: each heading opens a list of what is inside it
+  var navItems = document.querySelectorAll('.nav-item.has-drop');
+  function closeDrops(except) {
+    navItems.forEach(function (it) {
+      if (it === except) return;
+      it.classList.remove('open');
+      var b = it.querySelector('.nav-more'); if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+  navItems.forEach(function (it) {
+    var more = it.querySelector('.nav-more');
+    more.addEventListener('click', function (ev) {
+      ev.stopPropagation();
+      var open = !it.classList.contains('open');
+      closeDrops(it); it.classList.toggle('open', open); more.setAttribute('aria-expanded', open);
+    });
+    it.addEventListener('mouseenter', function () { closeDrops(it); });
+  });
+  document.addEventListener('click', function (ev) { if (!ev.target.closest('.nav-item')) closeDrops(null); });
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') closeDrops(null); });
+  // a menu link to a different choice on the page you are already on
+  window.addEventListener('hashchange', function () {
+    if (/^#(spice|flavor)=/.test(location.hash)) location.reload();
+    else if (document.body.classList.contains('nav-open') && btn) btn.click();
+  });
+
   // reveals
   var items = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window) {

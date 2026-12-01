@@ -203,14 +203,35 @@ def flavor_chart(profile, name):
 
 # ---------------------------------------------------------------- page shell
 
-NAV = [("map.html", "The Map"), ("library.html", "Library"), ("flavor.html", "Flavor"),
+NAV = [("index.html#collection", "Spices"), ("map.html", "The Map"), ("library.html", "Library"), ("flavor.html", "Flavor"),
        ("cook.html", "Cook"), ("stories.html", "Stories")]
+
+
+NAV_DROPS = {}  # filled in main(): {nav href: [(href, label, small note), ...]}
+
+
+def header_nav(root, page):
+    """The main menu. Each heading opens a list of what is inside that part of the site."""
+    out = []
+    for n, (href, label) in enumerate(NAV):
+        here = page == href or (href == "index.html#collection" and page.startswith("spices/"))
+        cur = ' aria-current="page"' if here else ""
+        drops = NAV_DROPS.get(href) or []
+        if not drops:
+            out.append('<div class="nav-item"><a class="nav-top" href="%s%s"%s>%s</a></div>' % (root, href, cur, label))
+            continue
+        links = "".join('<a href="%s%s"><b>%s</b>%s</a>' % (root, h, e(l), "<small>%s</small>" % e(nt) if nt else "")
+                        for h, l, nt in drops)
+        out.append('<div class="nav-item has-drop"><a class="nav-top" href="%s%s"%s>%s</a>'
+                   '<button type="button" class="nav-more" aria-expanded="false" aria-controls="drop-%d" aria-label="Show what is in %s"></button>'
+                   '<div class="nav-drop%s" id="drop-%d">%s</div></div>' % (root, href, cur, label, n, label, " wide" if len(drops) > 9 else "", n, links))
+    return "".join(out)
 
 
 def shell(title, desc, body, root="", page="", accent=None, og=None, scripts=(), hero=True, theme=None):
     full = title if title == SITE else "%s | %s" % (title, SITE)
-    nav = "".join('<a href="%s%s"%s>%s</a>' % (root, href, ' aria-current="page"' if page == href else "", label)
-                  for href, label in NAV)
+    nav = "".join('<a href="%s%s">%s</a>' % (root, href, label) for href, label in NAV)
+    hnav = header_nav(root, page)
     tv = theme_vars(theme)
     style = ' style="%s"' % e(tv) if tv else (' style="--accent:%s"' % e(accent) if accent else "")
     scr = "".join('<script src="%s" defer></script>' % (s if s.startswith("http") else root + s + "?v=" + VER) for s in scripts)
@@ -240,7 +261,7 @@ def shell(title, desc, body, root="", page="", accent=None, og=None, scripts=(),
 <header class="site-head" data-head>
   <a class="wordmark" href="%(root)sindex.html" aria-label="The Spice, home"><span>The</span> Spice</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-  <nav id="site-nav" class="site-nav" aria-label="Main">%(nav)s</nav>
+  <nav id="site-nav" class="site-nav" aria-label="Main">%(hnav)s</nav>
 </header>
 <main id="main">
 %(body)s
@@ -261,7 +282,7 @@ def shell(title, desc, body, root="", page="", accent=None, og=None, scripts=(),
 %(scr)s
 </body>
 </html>
-""" % dict(full=e(full), desc=e(plain(desc)), ogt=ogt, root=root, nav=nav, body=body, style=style,
+""" % dict(full=e(full), desc=e(plain(desc)), ogt=ogt, root=root, nav=nav, hnav=hnav, body=body, style=style,
            tagline=TAGLINE, scr=scr, ver=VER, bodycls=("has-hero " if hero else "no-hero ") + ("p-" + page.replace(".html", "").replace("/", "-") if page else ""))
 
 
@@ -1438,6 +1459,23 @@ def main():
                   "mustard": "notes/mustard-seed.html", "ceylon cinnamon": "spices/cinnamon.html"})
     names = {k: v for k, v in names.items() if v.split("/")[-1].replace(".html", "") in by}
 
+    six = [("spices/%s.html" % s["slug"], s["name"], impression(s.get("sensory") or {}) or clean(s.get("regions_line") or "")) for s in spices]
+    NAV_DROPS.update({
+        "index.html#collection": six + [("library.html", "All twenty spices", "The library")],
+        "map.html": [("map.html", "The whole world", "Origins, growing regions, routes")] +
+                    [("map.html#spice=%s" % s["slug"], s["name"], plain(g(s, "land.place", ""))) for s in spices],
+        "library.html": [("library.html", "The whole shelf", "Twenty spices, searchable")] +
+                        [("notes/%s.html" % x["slug"], x["name"], "") for x in lib.get("entries", [])],
+        "flavor.html": [("index.html#aroma", "The aroma landscape", "Five families of aroma"),
+                        ("flavor.html", "By character", "Sweet, earthy, warm, floral and more"),
+                        ("flavor.html#pairing", "The pairing explorer", "What goes with what")] +
+                       [("spices/%s.html#portrait" % s["slug"], "%s, a sensory portrait" % s["name"], "") for s in spices if g(s, "sensory.portrait.aroma")],
+        "cook.html": [("cook.html", "Everything to cook", "Dishes and recipes by spice and course"),
+                      ("index.html#table", "The weekend table", "One recipe, changing each Monday")] +
+                     [("cook.html#spice=%s" % s["slug"], "Cook with %s" % s["name"].lower(), "") for s in spices],
+        "stories.html": [("read/%s.html" % x["slug"], clean(x["title"]), x.get("kicker") or "") for x in stories["stories"]] +
+                        [("stories.html", "All the stories", "")],
+    })
     for s in spices:
         write("spices/%s.html" % s["slug"], spice_page(s, spices, names))
     for x in lib.get("entries", []):
