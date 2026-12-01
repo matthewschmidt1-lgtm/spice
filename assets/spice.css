@@ -903,3 +903,20 @@ html:not(.js) .aroma-panel { display: grid; background: var(--a-bg); color: var(
   .nav-drop b { font-size: 21px; font-weight: 400; }
   .nav-drop small { color: inherit; opacity: .6; }
 }
+
+/* aroma family buttons: five tiles, each carrying its own colour */
+.aroma-pick { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; color: var(--a-hi); margin: 0 0 12px; transition: color .9s ease; }
+.aroma-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; padding-top: 0; border-top: 0; }
+.aroma-tabs button { position: relative; display: grid; gap: 4px; align-content: start; text-align: left; padding: 0 16px 16px; opacity: 1; font-style: normal; font-size: inherit; cursor: pointer; border: 1px solid color-mix(in srgb, var(--a-fg) 38%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--a-fg) 38%, transparent); background: color-mix(in srgb, var(--a-fg) 5%, transparent); transition: background-color .3s, border-color .3s, transform .3s; }
+.aroma-tabs .sw { display: block; height: 46px; margin: 0 -16px 12px; background: var(--sw); border-bottom: 3px solid var(--sw-hi); transition: height .3s; }
+.aroma-tabs b { font-family: var(--serif); font-weight: 500; font-size: clamp(20px, 1.75vw, 26px); line-height: 1.12; }
+.aroma-tabs small { font-family: var(--sans); font-size: 11px; letter-spacing: .13em; text-transform: uppercase; opacity: .75; }
+.aroma-tabs small::after { content: "  \2192"; display: inline-block; margin-left: .5em; transition: transform .3s; }
+.aroma-tabs button:hover { background: color-mix(in srgb, var(--a-fg) 13%, transparent); border-color: var(--a-fg); transform: translateY(-3px); }
+.aroma-tabs button:hover small::after { transform: translateX(4px); }
+.aroma-tabs button[aria-pressed="true"] { background: var(--a-fg); color: var(--a-bg); border-color: var(--a-fg); }
+.aroma-tabs button[aria-pressed="true"] .sw { height: 58px; }
+.aroma-tabs button[aria-pressed="true"] small::after { content: "  \2193"; }
+.aroma-tabs button[aria-pressed="true"]:hover { transform: none; }
+@media (max-width: 900px) { .aroma-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .aroma-tabs button:first-child { grid-column: 1 / -1; } }
+@media (prefers-reduced-motion: reduce) { .aroma-tabs button, .aroma-tabs .sw { transition: none; } .aroma-tabs button:hover { transform: none; } }

@@ -483,7 +483,9 @@ def aroma_landscape(spices, lib, data):
                     dishes.append('<a href="%s">%s</a>' % (e(q["url"]), e(q["name"])))
         if not rows:
             continue
-        tabs.append('<button type="button" data-aroma="%s" aria-pressed="%s">%s</button>' % (f["key"], "true" if n == 0 else "false", e(f["name"])))
+        tabs.append('<button type="button" data-aroma="%s" aria-pressed="%s" style="--sw:%s;--sw-hi:%s">'
+                    '<span class="sw" aria-hidden="true"></span><b>%s</b><small>%d spices</small></button>' % (
+                        f["key"], "true" if n == 0 else "false", f["bg"], f["hi"], e(f["name"]), len(rows)))
         panels.append("""<article class="aroma-panel%s" data-aroma-panel="%s" data-bg="%s" data-fg="%s" data-hi="%s" style="--a-bg:%s;--a-fg:%s;--a-hi:%s">
   %s
   <div class="aroma-text">
@@ -503,6 +505,7 @@ def aroma_landscape(spices, lib, data):
   <div class="wrap">
     <header class="sec-head"><p class="eyebrow">The aroma landscape</p><h2 id="aroma-title">See the flavor</h2>
     <p>Start from a feeling and see which spices live there.</p></header>
+    <p class="aroma-pick">Choose a family</p>
     <div class="aroma-tabs" role="group" aria-label="Aroma families">%s</div>
     <div class="aroma-panels" aria-live="polite">%s</div>
   </div>
