@@ -1,0 +1,180 @@
+{
+ "macro": {
+  "file": "Saffron-IMG 6603-3-2.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Saffron-IMG_6603-3-2.jpg/1920px-Saffron-IMG_6603-3-2.jpg",
+  "w": 1920,
+  "h": 1280,
+  "alt": "Extreme close-up of dried saffron threads, deep red and matte, each one widening into a frilled, trumpet-shaped tip",
+  "caption": "Dried saffron stigmas from Torbat-e Heydarieh, Razavi Khorasan, close enough to see the flared, frilled tip of each thread.",
+  "credit": "Safa Daneshvar",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saffron-IMG_6603-3-2.jpg"
+ },
+ "texture": {
+  "file": "Safran-Weinviertel Niederreiter 2 Gramm 8285.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg/1920px-Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+  "w": 1920,
+  "h": 1285,
+  "alt": "A loose heap of dark red saffron threads on a white surface, every thread distinct, some tipped with orange",
+  "caption": "Two grams of saffron threads from the Weinviertel in Lower Austria, photographed at a Vienna market stall in 2015.",
+  "credit": "Hubertl",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg"
+ },
+ "impression": [
+  "Delicate",
+  "Floral",
+  "Warm",
+  "Intensely aromatic"
+ ],
+ "question": "What does saffron smell like?",
+ "aroma_words": [
+  {
+   "word": "Honeyed",
+   "explain": "Open a tin of saffron and the first thing you notice is a smell like warm honey. It is sweet to the nose only: on the tongue saffron is gently bitter, not sugary.",
+   "tone": "#B8791F",
+   "image": {
+    "file": "Honeycomb 15 03 2012.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Honeycomb_15_03_2012.jpg/1920px-Honeycomb_15_03_2012.jpg",
+    "w": 1920,
+    "h": 1186,
+    "alt": "Close-up of a piece of honeycomb, its six-sided wax cells glowing amber and gold",
+    "caption": "Honeycomb: rows of wax cells the colour of the honey they held.",
+    "credit": "Joydeep",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Honeycomb_15_03_2012.jpg"
+   }
+  },
+  {
+   "word": "Floral",
+   "explain": "Saffron is part of a flower, and it still smells like one. The note is soft and a little sweet, more like dried petals than fresh perfume.",
+   "tone": "#8E5AA8",
+   "image": {
+    "file": "860808-Saffronfarm-09-IMG 8077-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/860808-Saffronfarm-09-IMG_8077-2.jpg/1920px-860808-Saffronfarm-09-IMG_8077-2.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "A dense heap of freshly picked lilac saffron crocus flowers with red stigmas and yellow stamens showing",
+    "caption": "The morning's pick of saffron flowers at a farm in Torbat-e Heydarieh, Razavi Khorasan, at the end of October 2007.",
+    "credit": "Safa Daneshvar",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:860808-Saffronfarm-09-IMG_8077-2.jpg"
+   }
+  },
+  {
+   "word": "Hay-like",
+   "explain": "Think of dry grass in a barn on a warm day. This smell comes from safranal, which forms as the threads dry, much as cut grass only smells of hay once it has dried.",
+   "tone": "#B59B5A",
+   "image": {
+    "file": "Hay roll close up.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hay_roll_close_up.jpg/1920px-Hay_roll_close_up.jpg",
+    "w": 1920,
+    "h": 1440,
+    "alt": "Close-up of the side of a round bale, tightly wound pale gold dry stalks filling the frame",
+    "caption": "The wound surface of a round hay bale, dry and pale gold.",
+    "credit": "Titus Tscharntke",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hay_roll_close_up.jpg"
+   }
+  },
+  {
+   "word": "Earthy",
+   "explain": "Under the sweetness there is a deeper smell, like dry soil or a clay pot. It keeps saffron from seeming sugary and helps it sit well with rice, broth and meat.",
+   "tone": "#7A5234",
+   "image": {
+    "file": "Saffron blossom from village Ladhoo.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Saffron_blossom_from_village_Ladhoo.jpg/1920px-Saffron_blossom_from_village_Ladhoo.jpg",
+    "w": 1920,
+    "h": 1079,
+    "alt": "Lilac saffron crocuses with red stigmas flowering straight out of bare, cracked brown clay soil",
+    "caption": "Saffron flowers push through the bare clay of the karewas at Ladhoo, in the Pampore saffron belt of Kashmir.",
+    "credit": "Yasir Yousuf Ahanger",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saffron_blossom_from_village_Ladhoo.jpg"
+   }
+  },
+  {
+   "word": "Metallic",
+   "explain": "Right at the end comes a faint, clean edge that many tasters compare to metal. It is slight in good saffron, and it is part of why the spice never smells simply sweet.",
+   "tone": "#9A8548",
+   "image": {
+    "file": "Saffron-IMG 6681-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Saffron-IMG_6681-2.jpg/1920px-Saffron-IMG_6681-2.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Dark red saffron threads lying in front of a glittering, brassy lump of pyrite",
+    "caption": "Saffron threads from Torbat-e Heydarieh photographed beside a piece of pyrite, a metallic iron mineral, from the Muteh mine in Iran.",
+    "credit": "Safa Daneshvar",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saffron-IMG_6681-2.jpg"
+   }
+  }
+ ],
+ "portrait": {
+  "aroma": "Dry hay and warm honey come first, with a soft floral note behind them. Underneath sit dry earth and a faint, clean metallic edge.",
+  "taste": "Saffron smells sweet but tastes gently bitter, with no heat and very little pungency. In the right small amount the bitterness is pleasant; too much makes a dish harsh.",
+  "texture": "Whole threads are dry, light and brittle, and they snap between the fingers when they are fresh. In warm liquid they soften and swell, stay red themselves, and turn the liquid gold.",
+  "character": "A quiet spice that works in the background, giving colour and scent to mild foods such as rice, milk and broth.",
+  "associations": [
+   "Steamed rice",
+   "Warm milk",
+   "Honey",
+   "Dry hay",
+   "Almonds",
+   "Rose water"
+  ]
+ },
+ "life": [
+  {
+   "state": "Whole",
+   "how": "Threads kept dry in a closed tin",
+   "text": "Dry threads smell of hay and honey as soon as the tin is opened, but they give little to food until they meet moisture. Kept whole, they hold their scent far longer than powder.",
+   "image": {
+    "file": "Saffron-IMG 6634-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Saffron-IMG_6634-2.jpg/1920px-Saffron-IMG_6634-2.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "A low heap of whole dried saffron threads, bright red, on a dark surface",
+    "caption": "Whole dried threads from Torbat-e Heydarieh, Razavi Khorasan.",
+    "credit": "Safa Daneshvar",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saffron-IMG_6634-2.jpg"
+   }
+  },
+  {
+   "state": "Ground",
+   "how": "Crushed in a mortar with a pinch of sugar or salt",
+   "text": "Grinding breaks the threads open, so the smell is suddenly stronger and the colour comes out faster and more evenly. Ground saffron fades quickly, so cooks grind only what they need.",
+   "image": null
+  },
+  {
+   "state": "Steeped",
+   "how": "Soaked in a little warm water, milk or stock for 15 to 30 minutes",
+   "text": "This is how most saffron is used. The warm liquid turns deep gold and carries the honey and hay scent through the whole dish, with the bitterness spread thin and gentle.",
+   "image": {
+    "file": "Saffron soak.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Saffron_soak.jpg/1920px-Saffron_soak.jpg",
+    "w": 1920,
+    "h": 785,
+    "alt": "A small white bowl of orange-gold liquid with red saffron threads floating in it",
+    "caption": "Saffron threads steeping: the liquid turns gold while the threads stay red.",
+    "credit": "THOR",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saffron_soak.jpg"
+   }
+  },
+  {
+   "state": "Toasted",
+   "how": "Warmed very briefly over low heat before grinding, as many Spanish cooks do",
+   "text": "A few seconds of gentle heat dry the threads so they crumble easily, and the hay note becomes stronger and warmer. They scorch fast, and burnt saffron is simply bitter.",
+   "image": null
+  },
+  {
+   "state": "Bloomed on ice",
+   "how": "Ground threads left under a melting ice cube, an Iranian method",
+   "text": "The slow, cold steep draws out a very deep colour. Nothing is driven off by heat, so the scent stays fresh and floral.",
+   "image": null
+  }
+ ],
+ "family": "floral-delicate"
+}

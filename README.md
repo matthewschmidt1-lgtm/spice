@@ -1,6 +1,6 @@
-# The Spice Atlas
+# The Spice
 
-Explore the origin. Discover the story. Experience the flavor.
+See the flavor. Imagine the aroma. Discover the world.
 
 A static editorial site: six spices told in nine chapters each, a world map, a twenty-spice
 library, flavor discovery, a cooking index and four long-form stories.
@@ -12,6 +12,11 @@ library, flavor discovery, a cooking index and four long-form stories.
   verified Wikimedia Commons images only).
 - `build.py` (Python 3, no installs) turns that content into the HTML pages in this folder.
 - `assets/` holds the one stylesheet and three scripts (page behaviour, maps, search and filters).
+- The homepage's Spice of the Week and Weekend Table are all built into the page; `assets/spice.js`
+  shows one of each by week number, changing on Mondays. The recipes in the rotation are listed in
+  `WEEKEND` in `build.py` (only recipes with an honest photograph of the dish).
+- The Spice Passport ("Keep in my passport" on spices, field notes, stories and recipes) lives in the
+  visitor's own browser storage. Nothing is sent anywhere; without storage the buttons stay hidden.
 
 To change anything: edit the JSON, then run
 

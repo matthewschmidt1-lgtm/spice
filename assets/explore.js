@@ -1,6 +1,6 @@
-/* The Spice Atlas: the library, flavor discovery and cooking pages. */
+/* The Spice: the library, flavor discovery and cooking pages. */
 (function () {
-  var A = window.ATLAS;
+  var A = window.SPICE;
   if (!A) return;
   function $(s, r) { return (r || document).querySelector(s); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }

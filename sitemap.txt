@@ -1,5 +1,5 @@
 /
-/atlas.html
+/map.html
 /library.html
 /flavor.html
 /cook.html

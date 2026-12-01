@@ -1,0 +1,184 @@
+{
+ "macro": {
+  "file": "Pile of cinnamon sticks.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pile_of_cinnamon_sticks.jpg/1920px-Pile_of_cinnamon_sticks.jpg",
+  "w": 1920,
+  "h": 1265,
+  "alt": "Three tan cinnamon sticks on a scored wooden board against a dark background, one turned so its cut end shows a tight coil of thin bark layers",
+  "caption": "The cut end of a cinnamon quill: thin sheets of bark rolled one inside another, the build that marks a Ceylon stick.",
+  "credit": "Gnu-Bricoleur",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pile_of_cinnamon_sticks.jpg"
+ },
+ "texture": {
+  "file": "Cinnamomum verum spices.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/1920px-Cinnamomum_verum_spices.jpg",
+  "w": 1920,
+  "h": 1100,
+  "alt": "Two long, pale brown cinnamon quills with frayed, layered ends, beside a small heap of ground cinnamon and a few dried buds on a white surface",
+  "caption": "Ceylon cinnamon quills from Sri Lanka with ground cinnamon and dried cinnamon flower buds; the frayed end shows the papery layers.",
+  "credit": "Simon A. Eugster",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg"
+ },
+ "impression": [
+  "Warm",
+  "Sweet",
+  "Woody",
+  "Comforting"
+ ],
+ "question": "What does cinnamon smell like?",
+ "aroma_words": [
+  {
+   "word": "Sweet",
+   "explain": "Cinnamon smells sweet before any sugar is added. That comes from cinnamaldehyde, the main aroma molecule in the bark, which your nose reads as sweet.",
+   "tone": "#C98A2B",
+   "image": {
+    "file": "Demerara sugar crystals.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Demerara_sugar_crystals.jpg/1920px-Demerara_sugar_crystals.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "A close view of golden brown sugar crystals filling the frame",
+    "caption": "Golden crystals of demerara, a raw cane sugar.",
+    "credit": "Ervins Strauhmanis",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Demerara_sugar_crystals.jpg"
+   }
+  },
+  {
+   "word": "Warm",
+   "explain": "Breathe in and there is a gentle glow, like a hot drink on a cold day. Cinnamaldehyde gives that light tingle too, soft in Ceylon cinnamon and much stronger in cassia.",
+   "tone": "#A5532A",
+   "image": {
+    "file": "Hot Chocolate with Cinnamon (40792838441).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Hot_Chocolate_with_Cinnamon_%2840792838441%29.jpg/1920px-Hot_Chocolate_with_Cinnamon_%2840792838441%29.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "A glass of pale, frothy hot drink dusted with ground cinnamon, with a rolled cinnamon stick resting across the rim, on brown hessian cloth",
+    "caption": "A hot milky drink dusted with ground cinnamon, with a cinnamon stick resting on the glass.",
+    "credit": "Theo Crazzolara",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_Chocolate_with_Cinnamon_(40792838441).jpg"
+   }
+  },
+  {
+   "word": "Woody",
+   "explain": "Cinnamon is the bark of a tree, and it smells like it: dry and clean, a little like fresh pencil shavings. Long simmering brings this note forward.",
+   "tone": "#B08D5B",
+   "image": {
+    "file": "Germany Plane-with-wood-shavings-01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Germany_Plane-with-wood-shavings-01.jpg/1920px-Germany_Plane-with-wood-shavings-01.jpg",
+    "w": 1920,
+    "h": 1371,
+    "alt": "An old wooden hand plane with pale curls of freshly cut wood shavings on and beside it",
+    "caption": "A wooden hand plane with fresh curls of wood shavings.",
+    "credit": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Germany_Plane-with-wood-shavings-01.jpg"
+   }
+  },
+  {
+   "word": "Clove-like",
+   "explain": "Behind the sweetness sits a soft hint of clove. Ceylon bark holds a little eugenol, the same molecule that gives cloves their smell.",
+   "tone": "#5A3422",
+   "image": {
+    "file": "2023 Goździki.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2023_Go%C5%BAdziki.jpg/1920px-2023_Go%C5%BAdziki.jpg",
+    "w": 1920,
+    "h": 1331,
+    "alt": "About twenty dark brown dried cloves scattered on a white surface",
+    "caption": "Dried cloves, the flower buds of the clove tree.",
+    "credit": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Go%C5%BAdziki.jpg"
+   }
+  },
+  {
+   "word": "Floral",
+   "explain": "True cinnamon has a light, flowery lift with a touch of citrus, a little like blossom on a lemon tree. It comes from linalool, and it is one reason Ceylon bark smells lighter than cassia.",
+   "tone": "#C9A3B4",
+   "image": {
+    "file": "Citrus flower 2019-06-13 09-54-06 (C)-PSD.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Citrus_flower_2019-06-13_09-54-06_%28C%29-PSD.jpg/1920px-Citrus_flower_2019-06-13_09-54-06_%28C%29-PSD.jpg",
+    "w": 1920,
+    "h": 1440,
+    "alt": "A white lemon flower with yellow-tipped stamens and a pink closed bud, between bright green leaves",
+    "caption": "An open flower and a closed bud on a lemon tree.",
+    "credit": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citrus_flower_2019-06-13_09-54-06_(C)-PSD.jpg"
+   }
+  }
+ ],
+ "portrait": {
+  "aroma": "Sweet and warm at first sniff, with dry wood underneath. True cinnamon adds a soft clove note and a light floral, citrus lift, which makes it smell gentler than cassia.",
+  "taste": "Gently sweet and woody, with mild warmth and almost no bitterness. Cassia is the bolder cousin: hotter, with a firmer, drying bite.",
+  "texture": "A Ceylon quill is a roll of many papery layers, light and brittle enough to crumble between your fingers. In simmering liquid it softens and loosens, and in a mortar it grinds easily to a fine tan powder.",
+  "character": "A soft, warming spice that makes sweet things smell sweeter and gives savoury pots a quiet, woody depth.",
+  "associations": [
+   "Cinnamon buns",
+   "Apple pie",
+   "Rice pudding",
+   "Hot chocolate",
+   "Mulled wine",
+   "Cinnamon toast"
+  ]
+ },
+ "life": [
+  {
+   "state": "Infused whole",
+   "how": "A stick simmered in milk, syrup, coffee or broth, then lifted out",
+   "text": "The stick gives up its flavour slowly, so the liquid turns sweet smelling and softly woody. The longer it boils, the stronger the woody edge becomes.",
+   "image": {
+    "file": "Arroz con leche in a pot.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Arroz_con_leche_in_a_pot.JPG/1920px-Arroz_con_leche_in_a_pot.JPG",
+    "w": 1920,
+    "h": 1440,
+    "alt": "A metal pot of creamy rice pudding with raisins, a strip of orange peel and a dark stick of cinnamon, stirred with a wooden spoon",
+    "caption": "Arroz con leche made the Peruvian way, cooking in the pot with a cinnamon stick, orange peel and raisins.",
+    "credit": "Dtarazona",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Arroz_con_leche_in_a_pot.JPG"
+   }
+  },
+  {
+   "state": "Fried whole",
+   "how": "A piece of quill sizzled in hot oil at the start of a curry",
+   "text": "Cinnamon's aroma dissolves more readily in fat than in water, so half a minute in hot oil carries it through the whole dish. In Sri Lankan kitchens it goes in with curry leaves and pandan before any liquid.",
+   "image": null
+  },
+  {
+   "state": "Freshly ground",
+   "how": "A quill crushed in a mortar or spice mill just before use",
+   "text": "Grinding opens every layer at once, so this is cinnamon at its fullest: sweet, warm and floral together. The lightest notes fade fast, which is why it is best ground in small amounts.",
+   "image": {
+    "file": "Ground Cinnamon Powder and a Cinnamon Stick.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg/1920px-Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "A wooden spoon heaped with ground cinnamon, more powder spilled on a white marble surface, and four short rolled cinnamon sticks beside it",
+    "caption": "Ground cinnamon on a wooden spoon beside short lengths of rolled bark.",
+    "credit": "formulatehealth",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ground_Cinnamon_Powder_and_a_Cinnamon_Stick.jpg"
+   }
+  },
+  {
+   "state": "Baked",
+   "how": "Ground, mixed with butter and sugar, and rolled into a dough",
+   "text": "Inside the dough the powder is sheltered from bare heat, so it does not scorch. The floral notes soften and the sweet, warm smell of a cinnamon bun takes over.",
+   "image": {
+    "file": "Cinnamon roll in Stockholm.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cinnamon_roll_in_Stockholm.jpg/1920px-Cinnamon_roll_in_Stockholm.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "A knotted, golden brown cinnamon bun sprinkled with white pearl sugar on a white plate",
+    "caption": "A knotted cinnamon bun topped with pearl sugar, served in Stockholm.",
+    "credit": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg"
+   }
+  }
+ ],
+ "family": "warm-sweet"
+}

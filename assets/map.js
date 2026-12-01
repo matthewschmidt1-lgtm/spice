@@ -1,6 +1,6 @@
-/* The Spice Atlas: maps. Drawn with d3 from Natural Earth outlines, styled as an old chart. */
+/* The Spice: maps. Drawn with d3 from Natural Earth outlines, styled as an old chart. */
 (function () {
-  var A = window.ATLAS;
+  var A = window.SPICE;
   var ROOT = document.currentScript ? document.currentScript.src.replace(/assets\/map\.js.*$/, '') : '';
   var cache = {};
   var KIND = { origin: 'Origin', historic: 'Historic centre', modern: 'Grown today' };
@@ -90,6 +90,7 @@
       });
     });
     var stops = labels.filter(function (l) { return !l.sea; });
+    if (opt.routeLabels === false) labels = [];
     gRoutes.selectAll('circle').data(stops).enter().append('circle').attr('class', 'stop')
       .attr('cx', function (d) { return d.x; }).attr('cy', function (d) { return d.y; }).attr('r', 3)
       .attr('fill', '#F6F0E1').attr('stroke', '#A9502F').attr('stroke-width', 1.4).attr('vector-effect', 'non-scaling-stroke');
@@ -214,17 +215,19 @@
     } else if (kind === 'journey' && s) {
       create(el, { routes: s.routes.map(function (r) { return Object.assign({ spice: s.slug }, r); }) });
     } else if (kind === 'preview') {
-      var pm = create(el, { points: allPoints(['origin']), world: true, res: '110m', fixed: true, labels: true,
-        onPoint: function (d) { location.href = ROOT + 'atlas.html#spice=' + d.spice; } });
+      var pr = [];
+      A.spices.forEach(function (s) { s.routes.forEach(function (r) { pr.push(Object.assign({ spice: s.slug }, r)); }); });
+      var pm = create(el, { points: allPoints(['origin']), routes: pr, routeLabels: false, world: true, res: '110m', fixed: true, labels: true,
+        onPoint: function (d) { location.href = ROOT + 'map.html#spice=' + d.spice; } });
       d3.select(el).selectAll('text.lbl').text(function (d) { var p = pm.points[d.pt]; return p ? p.spiceName : d.text; });
-    } else if (kind === 'atlas') {
-      atlas(el);
+    } else if (kind === 'world') {
+      worldMap(el);
     }
   }
 
-  function atlas(el) {
-    var detail = document.querySelector('[data-atlas-detail]');
-    var listEl = document.querySelector('[data-atlas-list]');
+  function worldMap(el) {
+    var detail = document.querySelector('[data-wm-detail]');
+    var listEl = document.querySelector('[data-wm-list]');
     var layers = { origin: true, modern: true, routes: true };
     var chosen = null;
     var routes = [];
@@ -254,11 +257,14 @@
       var places = s.points.map(function (p) { return '<li><b>' + esc(p.name) + (p.country ? ', ' + esc(p.country) : '') + '</b> ' + esc(KIND[p.kind]) + '</li>'; }).join('');
       var dishes = s.dishes.slice(0, 4).map(function (d) { return '<li><b>' + esc(d.name) + '</b> ' + esc(d.region) + '</li>'; }).join('');
       var rts = s.routes.map(function (r) { return '<li><b>' + esc(r.name) + '</b> ' + esc(r.era) + '</li>'; }).join('');
-      detail.innerHTML = '<div class="detail"><button type="button" class="close" data-close>Clear</button><h3>' + esc(s.name) + '</h3><p class="bot">' + esc(s.botanical) + '</p>' +
+      var ph = s.photo && s.photo.src ? '<figure class="detail-fig"><img src="' + esc(s.photo.src) + '" alt="' + esc(s.photo.alt) + '" loading="lazy" decoding="async"><figcaption><span>' + esc(s.photo.caption) + '</span> <a class="credit" href="' + esc(s.photo.source) + '" rel="noopener" target="_blank">Photo: ' + esc(s.photo.credit) + '</a></figcaption></figure>' : '';
+      var land = (s.land || []).map(function (f) { return '<div><dt>' + esc(f.label) + '</dt><dd>' + esc(f.value) + '</dd></div>'; }).join('');
+      detail.innerHTML = '<div class="detail"><button type="button" class="close" data-close>Clear</button><h3>' + esc(s.name) + '</h3><p class="bot">' + esc(s.botanical) + '</p>' + ph +
         '<h4>Origin' + (s.origin.certainty === 'debated' ? ', debated' : '') + '</h4><p>' + esc(s.origin.label) + '</p>' +
         (pt ? '<h4>' + esc(KIND[pt.kind]) + '</h4><p><b>' + esc(pt.name) + '.</b> ' + esc(pt.note) + '</p>' : '') +
         '<h4>On the map</h4><ul>' + places + '</ul>' +
         (rts ? '<h4>Routes on record</h4><ul>' + rts + '</ul>' : '') +
+        (land ? '<h4>The homeland' + (s.place ? ': ' + esc(s.place) : '') + '</h4><dl class="detail-land">' + land + '</dl>' : '') +
         (dishes ? '<h4>On the table</h4><ul>' + dishes + '</ul>' : '') +
         '<a class="link" href="' + s.url + '">' + (s.full ? 'The full journey' : 'Read the field note') + '</a></div>';
       history.replaceState(null, '', '#spice=' + slug);
@@ -285,7 +291,7 @@
     document.querySelectorAll('[data-layer]').forEach(function (cb) {
       cb.addEventListener('change', function () { layers[cb.getAttribute('data-layer')] = cb.checked; apply(); });
     });
-    var reset = document.querySelector('[data-atlas-reset]');
+    var reset = document.querySelector('[data-wm-reset]');
     if (reset) reset.addEventListener('click', function () { choose(null); });
     apply();
     var first = hashValue('spice');
