@@ -1007,6 +1007,11 @@ def home(spices, lib, stories, data):
   <div class="plates">%s</div>
 </section>""" % cards)
     b.append(aroma_landscape(spices, lib, data))
+    b.append("""<nav class="folds onward" aria-label="Where to go next">
+  <a class="fold-link" href="cook.html"><span class="fold-n">I</span><b>Cook</b><span class="fold-t">Find something to make.</span><span class="fold-go" aria-hidden="true">&rarr;</span></a>
+  <a class="fold-link" href="map.html"><span class="fold-n">II</span><b>The Map</b><span class="fold-t">See where they began.</span><span class="fold-go" aria-hidden="true">&rarr;</span></a>
+  <a class="fold-link" href="stories.html"><span class="fold-n">III</span><b>Stories</b><span class="fold-t">Read the long history.</span><span class="fold-go" aria-hidden="true">&rarr;</span></a>
+</nav>""")
 
     return shell(SITE, "Six spices told in full, from the hillsides where they grow to the kitchens where they become food.",
                  "\n".join(b), page="index.html", og=hero.get("url"))

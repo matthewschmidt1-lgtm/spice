@@ -936,3 +936,19 @@ html:not(.js) .aroma-panel { display: grid; background: var(--a-bg); color: var(
   .fold-t { grid-column: 2; grid-row: 2; font-size: 17px; }
   .fold-x { grid-column: 3; grid-row: 1; width: 20px; height: 20px; }
 }
+
+/* onward links at the foot of the homepage: the same rows as the spice chapters */
+.folds.onward { margin-top: 0; border-top: 0; }
+.fold-link { display: block; text-decoration: none; border-bottom: 1px solid var(--espresso); }
+.fold-link:last-child { border-bottom: 0; }
+.fold-link { display: grid; grid-template-columns: 56px minmax(0, 5fr) minmax(0, 6fr) 34px; gap: 4px 24px; align-items: baseline; padding: clamp(20px, 2.6vw, 36px) max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))); }
+.fold-link b { font-family: var(--serif); font-weight: 400; font-size: clamp(38px, 5.6vw, 86px); line-height: 1; letter-spacing: -.01em; color: var(--espresso); transition: color .25s; }
+.fold-go { font-size: 26px; justify-self: end; align-self: center; transition: transform .3s; }
+.fold-link:hover b { color: var(--accent); }
+.fold-link:hover .fold-go { transform: translateX(6px); }
+@media (max-width: 800px) {
+  .fold-link { grid-template-columns: 30px minmax(0, 1fr) 26px; gap: 2px 12px; }
+  .fold-link .fold-t { grid-column: 2; grid-row: 2; }
+  .fold-link .fold-go { grid-column: 3; grid-row: 1; font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .fold-go { transition: none; } }
