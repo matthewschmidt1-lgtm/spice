@@ -16,7 +16,7 @@
   var results = $('[data-lib-results]');
   if (results) {
     var input = $('[data-lib-search]'), cats = $('[data-lib-cats]'), count = $('[data-lib-count]'), empty = $('[data-lib-empty]');
-    var cat = '';
+    var cat = '', flav = hash('flavor') || '', flavs = $('[data-lib-flavors]');
     A.spices.forEach(function (s) {
       s.hay = [s.name, s.botanical, s.category, s.part, s.origin.label, s.regions, s.summary, tags(s).join(' '),
         s.points.map(function (p) { return p.name + ' ' + p.country + ' ' + p.note; }).join(' '),
@@ -26,7 +26,7 @@
     var draw = function () {
       var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
       var hits = A.spices.filter(function (s) {
-        return (!cat || s.category === cat) && words.every(function (w) { return s.hay.indexOf(w) >= 0; });
+        return (!cat || s.category === cat) && (!flav || s.profile[flav] >= 3) && words.every(function (w) { return s.hay.indexOf(w) >= 0; });
       });
       var html = '';
       A.categories.forEach(function (c) {
@@ -52,31 +52,23 @@
       draw();
     });
     press(cats.querySelectorAll('button'), function (x) { return x.getAttribute('data-cat') === ''; });
+    if (flavs) {
+      flavs.addEventListener('click', function (ev) {
+        var b = ev.target.closest('button'); if (!b) return;
+        flav = b.getAttribute('data-flavor');
+        press(flavs.querySelectorAll('button'), function (x) { return x === b; });
+        setHash(flav ? 'flavor=' + flav : '');
+        draw();
+      });
+      press(flavs.querySelectorAll('button'), function (x) { return x.getAttribute('data-flavor') === flav; });
+    }
     draw();
   }
 
-  /* ---------- flavor discovery ---------- */
-  var chips = $('[data-flavor-chips]');
-  if (chips) {
-    var out = $('[data-flavor-results]');
-    var showFlavor = function (f) {
-      press(chips.querySelectorAll('button'), function (b) { return b.getAttribute('data-flavor') === f; });
-      if (!f) { out.innerHTML = '<p class="hint">Choose a character above to begin.</p>'; return; }
-      var hits = A.spices.filter(function (s) { return s.profile[f] >= 2; }).sort(function (a, b) { return b.profile[f] - a.profile[f] || (b.full - a.full); });
-      if (!hits.length) { out.innerHTML = '<p class="hint">No spice in the library leads with this yet.</p>'; return; }
-      out.innerHTML = hits.map(function (s) {
-        var v = s.profile[f], bars = '';
-        for (var i = 1; i <= 5; i++) bars += '<i class="' + (i <= v ? 'f' : '') + '"></i>';
-        var dishes = s.dishes.slice(0, 3).map(function (d) { return '<a href="' + d.url + '">' + esc(d.name) + '</a>'; }).join(', ');
-        return '<div class="fr-row"><a class="name" href="' + s.url + '">' + esc(s.name) + '</a>' +
-          '<span class="meter" role="img" aria-label="' + f + ' ' + v + ' of 5">' + bars + '</span>' +
-          '<p>' + esc(s.summary.split('. ')[0]) + '.' + (dishes ? ' <b>Taste it in</b> ' + dishes + '.' : '') + '</p></div>';
-      }).join('');
-      setHash('flavor=' + f);
-    };
-    chips.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (b) showFlavor(b.getAttribute('data-flavor')); });
-
-    var selS = $('[data-pair-spice]'), selI = $('[data-pair-ing]'), pout = $('[data-pair-results]');
+  /* ---------- pairing explorer (on the cook page) ---------- */
+  var selS = $('[data-pair-spice]');
+  if (selS) {
+    var selI = $('[data-pair-ing]'), pout = $('[data-pair-results]');
     var ings = {};
     A.spices.forEach(function (s) {
       s.pairings.forEach(function (p) {
@@ -89,21 +81,18 @@
     var showSpice = function (slug) {
       var s = bySlug(slug);
       if (!s) { pout.innerHTML = '<p class="pair-hint">Choose a spice or an ingredient.</p>'; return; }
-      pout.innerHTML = '<div class="pr"><h3>' + esc(s.name) + '</h3><p class="sub">' + esc(s.regions) + '</p><ul class="pr-list">' +
+      pout.innerHTML = '<div class="pr"><h3>' + esc(s.name) + '</h3><ul class="pr-list">' +
         s.pairings.map(function (p) { return '<li><b>' + esc(p.name) + '</b><span>' + esc(p.why) + '</span></li>'; }).join('') + '</ul>' +
-        (s.dishes.length ? '<h4>Where you can taste it</h4><p class="dl">' + s.dishes.map(function (d) { return '<a href="' + d.url + '">' + esc(d.name) + '</a>'; }).join('') + '</p>' : '') +
         '<p class="more"><a class="link" href="' + s.url + '">' + (s.full ? 'Read ' + esc(s.name.toLowerCase()) + ' in full' : 'Field note on ' + esc(s.name.toLowerCase())) + '</a></p></div>';
     };
     var showIng = function (key) {
       var g = ings[key]; if (!g) return showSpice('');
-      pout.innerHTML = '<div class="pr"><h3>' + esc(g.name) + '</h3><p class="sub">Spices with a tradition of meeting it</p><ul class="pr-list">' +
+      pout.innerHTML = '<div class="pr"><h3>' + esc(g.name) + '</h3><ul class="pr-list">' +
         g.with.map(function (w) { return '<li><b><a href="' + w.s.url + '">' + esc(w.s.name) + '</a></b><span>' + esc(w.why) + '</span></li>'; }).join('') + '</ul></div>';
     };
-    selS.addEventListener('change', function () { selI.value = ''; showSpice(selS.value); if (selS.value) setHash('spice=' + selS.value); });
+    selS.addEventListener('change', function () { selI.value = ''; showSpice(selS.value); });
     selI.addEventListener('change', function () { selS.value = ''; showIng(selI.value); });
-    showFlavor(hash('flavor'));
-    var pre = hash('spice');
-    if (pre && bySlug(pre)) { selS.value = pre; showSpice(pre); setTimeout(function () { $('#pairing').scrollIntoView(); }, 60); } else showSpice('');
+    showSpice('');
   }
 
   /* ---------- cook ---------- */

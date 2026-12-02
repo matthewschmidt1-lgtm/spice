@@ -60,6 +60,19 @@
     else if (document.body.classList.contains('nav-open') && btn) btn.click();
   });
 
+  // folded chapters: a link to something inside a closed chapter opens it first
+  function openTo(hash) {
+    if (!hash || hash.length < 2 || hash.indexOf('=') >= 0) return;
+    var el;
+    try { el = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (err) { el = null; }
+    if (!el) return;
+    var hit = false;
+    for (var n = el; n; n = n.parentElement) if (n.tagName === 'DETAILS' && !n.open) { n.open = true; hit = true; }
+    if (hit || el.tagName === 'DETAILS') setTimeout(function () { el.scrollIntoView(); }, 60);
+  }
+  openTo(location.hash);
+  window.addEventListener('hashchange', function () { openTo(location.hash); });
+
   // reveals
   var items = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window) {

@@ -1,7 +1,6 @@
 /
 /map.html
 /library.html
-/flavor.html
 /cook.html
 /stories.html
 /credits.html

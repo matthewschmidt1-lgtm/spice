@@ -2,7 +2,7 @@
 
 See the flavor. Imagine the aroma. Discover the world.
 
-A static editorial site: six spices told in nine chapters each, a world map, a twenty-spice
+A static editorial site: six spices, each in five chapters that open on request, a world map, a twenty-spice
 library, flavor discovery, a cooking index and four long-form stories.
 
 ## How it is put together

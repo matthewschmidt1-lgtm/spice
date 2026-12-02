@@ -197,8 +197,7 @@ def flavor_chart(profile, name):
 
 # ---------------------------------------------------------------- page shell
 
-NAV = [("index.html#collection", "Spices"), ("map.html", "The Map"), ("library.html", "Library"), ("flavor.html", "Flavor"),
-       ("cook.html", "Cook"), ("stories.html", "Stories")]
+NAV = [("library.html", "Spices"), ("map.html", "The Map"), ("cook.html", "Cook"), ("stories.html", "Stories")]
 
 
 NAV_DROPS = {}  # filled in main(): {nav href: [(href, label, small note), ...]}
@@ -208,7 +207,7 @@ def header_nav(root, page):
     """The main menu. Each heading opens a list of what is inside that part of the site."""
     out = []
     for n, (href, label) in enumerate(NAV):
-        here = page == href or (href == "index.html#collection" and page.startswith("spices/"))
+        here = page == href or (href == "library.html" and page.startswith(("spices/", "notes/")))
         cur = ' aria-current="page"' if here else ""
         drops = NAV_DROPS.get(href) or []
         if not drops:
@@ -536,14 +535,63 @@ def recipe_html(r, rid, label):
 
 
 def character_dl(s):
-    if g(s, "sensory.portrait.aroma"):
-        return '<p class="in-kitchen" data-reveal><span>In the kitchen</span> %s</p>' % t(g(s, "character.culinary", ""))
+    """Under the introduction: how it smells, tastes and feels, and what it recalls."""
+    p = g(s, "sensory.portrait") or {}
+    if p.get("aroma"):
+        assoc = "".join("<li>%s</li>" % e(clean(a)) for a in p.get("associations") or [])
+        return """<dl class="portrait-dl" id="portrait" data-reveal>
+      <div><dt>Aroma</dt><dd>%s</dd></div>
+      <div><dt>Taste</dt><dd>%s</dd></div>
+      <div><dt>Texture</dt><dd>%s</dd></div>
+    </dl>
+    <div class="assoc" data-reveal><p>It recalls</p><ul>%s</ul></div>""" % (t(p.get("aroma")), t(p.get("taste")), t(p.get("texture")), assoc)
     char = s.get("character") or {}
     return """<dl class="character" data-reveal>
       <div><dt>Aroma</dt><dd>%s</dd></div>
       <div><dt>Flavor</dt><dd>%s</dd></div>
       <div><dt>In the kitchen</dt><dd>%s</dd></div>
     </dl>""" % (t(char.get("aroma")), t(char.get("flavor")), t(char.get("culinary")))
+
+
+def fold_chapters(b, s):
+    """Nine chapters become five that open on request: land, harvest, trade, flavor, kitchen."""
+    sec, rest = {}, []
+    for h in b:
+        m = re.match(r'\s*<section class="chapter [^"]*" id="([a-z]+)"', h or "")
+        if m:
+            sec[m.group(1)] = h
+        elif h:
+            rest.append(h)
+
+    def inner(cid, sub):
+        h = sec.get(cid, "")
+        h = re.sub(r'<p class="ch-num"><span>Chapter \d\d</span></p>', "", h)
+        if sub:
+            h = re.sub(r'<h2 id="%s-title">(.*?)</h2>' % cid, r'<h3 id="%s-title">\1</h3>' % cid, h)
+        else:
+            h = re.sub(r'<h2 id="%s-title">.*?</h2>' % cid, "", h)
+            h = h.replace(' aria-labelledby="%s-title"' % cid, "")
+        return h
+
+    num = g(s, "craft.by_the_numbers") or {}
+    routes = g(s, "journey.routes") or []
+    folds = [
+        ("land", "I", "The land", plain(g(s, "land.place", "")), [("land", False)]),
+        ("harvest", "II", "The harvest", plain("%s %s" % (num.get("figure", ""), num.get("text", ""))).strip(), [("cultivation", True), ("craft", True)]),
+        ("trade", "III", "The trade", clean(routes[0].get("name")) if routes else "", [("journey", True), ("preservation", True)]),
+        ("taste", "IV", "The flavor", impression(s.get("sensory") or {}), [("flavor", False)]),
+        ("table", "V", "The kitchen", "%s dishes, two recipes" % {4: "Four", 5: "Five", 6: "Six"}.get(len(s.get("dishes") or []), str(len(s.get("dishes") or []))), [("food", True), ("kitchen", True)]),
+    ]
+    out = []
+    for fid, n, title, teaser, parts in folds:
+        body = "".join(inner(cid, sub) for cid, sub in parts)
+        if not body:
+            continue
+        out.append("""<details class="fold" id="fold-%s">
+  <summary><span class="fold-n">%s</span><h2>%s</h2><span class="fold-t">%s</span><span class="fold-x" aria-hidden="true"></span></summary>
+  <div class="fold-body">%s</div>
+</details>""" % (fid, n, title, e(teaser), body))
+    return rest[:-1] + ['<div class="folds">%s' % "\n".join(out)] + rest[-1:]
 
 
 def spice_page(s, spices, all_names):
@@ -575,7 +623,6 @@ def spice_page(s, spices, all_names):
 </section>""" % (img_tag(hero, "100vw", lazy=False), e(name), e(s.get("botanical")),
                  e(clean(s.get("regions_line") or s.get("tagline") or "")), credit_line(hero) if hero.get("url") else "")]
 
-    b.append('<nav class="chapters" aria-label="Chapters of this spice" data-chapters><ol>%s</ol></nav>' % chapnav)
     if opening:
         b.append(figure(hero, "bleed first-view", "100vw", where=w))
 
@@ -600,17 +647,6 @@ def spice_page(s, spices, all_names):
                  "documented" if cert == "established" else "interpretation",
                  "Historically established" if cert == "established" else "Debated",
                  t(origin.get("label")), t(origin.get("note"))))
-
-    b.append(portrait_block(s, w))
-
-    # the five stage strip
-    b.append("""<nav class="stages wrap" aria-label="The journey of %s" data-reveal>
-  <a href="#land"><span>I</span><b>The land</b></a>
-  <a href="#cultivation"><span>II</span><b>The harvest</b></a>
-  <a href="#craft"><span>III</span><b>The craft</b></a>
-  <a href="#journey"><span>IV</span><b>The trade</b></a>
-  <a href="#food"><span>V</span><b>The kitchen</b></a>
-</nav>""" % e(name))
 
     # 02 land
     limgs = [i for i in (land.get("images") or []) if i]
@@ -744,10 +780,9 @@ def spice_page(s, spices, all_names):
     <h3 class="minor">It keeps good company with</h3>
     <ul class="pairings">%s</ul>
     <p class="cuisines"><span>At home in these kitchens</span> %s</p>
-    <p class="more"><a class="link" href="../flavor.html#spice=%s">Explore pairings in Flavor Discovery</a></p>
   </div>
 </section>""" % (chapter_head(7, "flavor", "The Flavor"), flavor_chart(flav.get("profile") or {}, name),
-                 paras(flav.get("paragraphs")), comps, t(flav.get("in_the_pan")), life_block(s, w), pairs, cuis, e(slug)))
+                 paras(flav.get("paragraphs")), comps, t(flav.get("in_the_pan")), life_block(s, w), pairs, cuis))
 
     # 08 food
     dishes = []
@@ -809,16 +844,20 @@ def spice_page(s, spices, all_names):
     nh = g(nxt, "sensory.macro") or nxt.get("hero") or {}
     nth = theme_for(nxt["slug"]) or {}
     nimp = impression(nxt.get("sensory") or {}) or clean(nxt.get("regions_line") or "")
-    b.append("""<section class="sources wrap" aria-labelledby="sources-title">
-  <h2 id="sources-title">Sources</h2>
+    b.append("""<details class="fold fold-src" id="fold-sources">
+  <summary><span class="fold-n"></span><h2 id="sources-title">Sources</h2><span class="fold-t">%d works cited</span><span class="fold-x" aria-hidden="true"></span></summary>
+<section class="sources wrap">
   <ol>%s</ol>
   <p class="src-note">Entries marked Documented rest on written or archaeological record. Interpretation marks a reading scholars still argue over. Legend marks a story told about the spice, kept here because it is part of its history, not because it happened.</p>
 </section>
+</details>
+</div>
 <a class="next-spice" href="%s.html" style="--next:%s">
   %s
   <span><small>Leave %s. Enter</small><b>%s</b><i>%s</i></span>
-</a>""" % (srcs, e(nxt["slug"]), e(nth.get("espresso", "#2A1D15")), img_tag(nh, "100vw"), e(name.lower()), e(nxt["name"]), e(nimp)))
+</a>""" % (len(s.get("sources") or []), srcs, e(nxt["slug"]), e(nth.get("espresso", "#2A1D15")), img_tag(nh, "100vw"), e(name.lower()), e(nxt["name"]), e(nimp)))
 
+    b = fold_chapters(b, s)
     desc = (s.get("intro") or [s.get("tagline") or name])[0]
     return shell(name, desc, "\n".join(b), root="../", page="spices/" + slug, accent=s.get("accent"), theme=theme_for(slug),
                  og=hero.get("url"), scripts=MAP_SCRIPTS)
@@ -954,79 +993,6 @@ def home(spices, lib, stories, data):
 </section>""" % (img_tag(hero, "100vw", lazy=False), e(clean(hero.get("caption") or "")),
                  credit_line(hero) if hero.get("url") else "")]
 
-    # 2. Curiosity: the premise, briefly
-    b.append("""<section class="manifesto wrap" data-reveal>
-  <h2 class="manifesto-h">Every spice has a&nbsp;story.</h2>
-  <p>A spice is a plant before it is a powder.</p>
-</section>""")
-
-    b.append(aroma_landscape(spices, lib, data))
-
-    # 3. Discovery: one spice followed through the six stages, all on one coast
-    pep = sp.get("black-pepper")
-    if pep:
-        W = "spices/black-pepper"
-        stages = [
-            ("The land", g(pep, "land.images", [None])[0], "Wayanad, Western Ghats, Kerala",
-             "Pepper is native to the rain forests of the Western Ghats. The monsoon breaks against these hills in June and leaves some 3,000 millimetres of rain a year.", "land"),
-            ("The plant", pep.get("botanical_plate"), "Piper nigrum, from Köhler's Medizinal-Pflanzen",
-             "A woody vine that grips a living tree with short roots at every node, and hangs its fruit on spikes about a finger long.", "cultivation"),
-            ("The harvest", (g(pep, "craft.images", [None]) or [None])[0], "Beside Periyar National Park, Kerala",
-             "When one or two berries on a spike turn red, pickers climb a single-pole bamboo ladder and snap the spikes off whole.", "craft"),
-            ("The craft", (g(pep, "craft.images", [None, None]) + [None])[1], "A rooftop in the Munnar hills, Idukki",
-             "Days in the sun turn the green skin black and wrinkled around the pale seed. That is all black pepper is.", "craft"),
-            ("The trade", (g(pep, "land.images", [None, None, None]) + [None, None, None])[2], "Bazaar Street, Mattancherry, Kochi",
-             "The harvest runs downhill to Kochi. Roman ships sailed on the monsoon for Muziris, just to the north; these warehouses still grade and bag pepper for export.", "journey"),
-            ("The kitchen", g(pep, "dishes", [{}])[0].get("image"), "Erachi ularthiyathu, central Kerala",
-             "Pepper was the heat of Malabar cooking long before chillies came from the Americas. Here it goes in twice: in the masala, and crushed at the end.", "food"),
-        ]
-        items = []
-        for n, (stage, im, place, text, ch) in enumerate([x for x in stages if x[1] and x[1].get("url")]):
-            CREDITS.append(("home", im))
-            ratio = (float(im.get("w") or 4) / float(im.get("h") or 3)) if im.get("h") else 1.33
-            items.append("""<li class="reel-item%s" style="--r:%.3f">
-  <figure class="reel-fig">%s<figcaption class="credit-only">%s</figcaption></figure>
-  <p class="reel-stage"><span>%s</span>%s</p>
-  <p class="reel-place">%s</p>
-  <p class="reel-text">%s</p>
-  <a class="reel-link" href="%s.html#%s">In the chapter</a>
-</li>""" % (" is-plate" if stage == "The plant" else "", ratio,
-            img_tag(im, "(min-width: 900px) 40vw, 80vw"), credit_line(im),
-            ["I", "II", "III", "IV", "V", "VI"][n], e(stage), e(place), e(text), W, ch))
-        b.append("""<section class="journey" id="journey" aria-labelledby="jr-title">
-  <div class="wrap jr-head" data-reveal>
-    <header class="sec-head"><p class="eyebrow">From the ground to the plate</p><h2 id="jr-title">One berry, followed</h2>
-    <p>Black pepper on India's Malabar Coast, in the same six stages as every spice here.</p></header>
-    <p class="reel-nav" data-reel-nav hidden><button type="button" data-reel="-1" aria-label="Previous stage">&larr;</button><button type="button" data-reel="1" aria-label="Next stage">&rarr;</button></p>
-  </div>
-  <ol class="reel" data-reel-track tabindex="0" aria-label="Six stages of black pepper, from the land to the kitchen">%s</ol>
-  <p class="wrap more"><a class="link" href="spices/black-pepper.html">Read black pepper in full</a></p>
-</section>""" % "".join(items))
-
-    # 4. Discovery: the spice of the week, rotating through the six in the browser
-    weeks = []
-    for i, s in enumerate(spices):
-        im = g(s, "land.images", [None])[0] or s.get("hero")
-        char = s.get("character") or {}
-        weeks.append("""<article class="feature" data-week-item style="--accent:%s"%s>
-  <div class="feature-img">%s</div>
-  <div class="feature-text">
-    <p class="eyebrow"><span data-week-label="Spice of the week">The featured spice</span> <span data-week-date></span></p>
-    <h2>%s</h2>
-    <p class="feature-bot"><i>%s</i> <span class="dot"></span> %s</p>
-    <p>%s</p>
-    <dl class="week-facts"><div><dt>Flavor</dt><dd>%s</dd></div><div><dt>In the kitchen</dt><dd>%s</dd></div></dl>
-    <p class="week-links"><a class="link" href="spices/%s.html">Read %s in full</a><a href="spices/%s.html#flavor">Its flavor</a><a href="spices/%s.html#kitchen">Two recipes</a></p>
-  </div>
-</article>""" % (e(s.get("accent") or "#A9502F"), "" if i == 0 else " hidden",
-                 figure(im, "", "(min-width: 900px) 58vw, 100vw", where="home"),
-                 e(s["name"]), e(s.get("botanical")), e(clean(s.get("regions_line") or "")),
-                 e(plain((s.get("intro") or [""])[0])), e(plain(char.get("flavor"))), e(plain(char.get("culinary"))),
-                 e(s["slug"]), e(s["name"].lower()), e(s["slug"]), e(s["slug"])))
-    if weeks:
-        b.append("""<section class="week" aria-label="Spice of the week" data-week-pick>
-%s
-</section>""" % "\n".join(weeks))
 
     # 5. The six
     cards = "".join("""<a class="plate-link" href="spices/%s.html" style="--accent:%s" data-reveal>
@@ -1036,10 +1002,11 @@ def home(spices, lib, stories, data):
 </a>""" % (e(s["slug"]), e((theme_for(s["slug"]) or {}).get("accent") or "#A9502F"), img_tag(g(s, "sensory.macro") or s.get("hero"), "(min-width: 900px) 30vw, 90vw"),
            credit_text(g(s, "sensory.macro") or s.get("hero") or {}), i + 1, e(s["name"]), e(s.get("botanical")), e(impression(s.get("sensory") or {}) or clean(s.get("regions_line") or ""))) for i, s in enumerate(spices))
     b.append("""<section class="collection wrap" id="collection" aria-labelledby="coll-title">
-  <header class="sec-head" data-reveal><p class="eyebrow">The first collection</p><h2 id="coll-title">Six spices, told in full</h2>
-  <p>Each in nine chapters, with sources.</p></header>
+  <header class="sec-head" data-reveal><h2 id="coll-title">Every spice has a&nbsp;story.</h2>
+  <p>Six of them, told in full.</p></header>
   <div class="plates">%s</div>
 </section>""" % cards)
+    b.append(aroma_landscape(spices, lib, data))
 
     return shell(SITE, "Six spices told in full, from the hillsides where they grow to the kitchens where they become food.",
                  "\n".join(b), page="index.html", og=hero.get("url"))
@@ -1073,45 +1040,20 @@ def world_map_page():
 
 def library_page(data):
     chips = "".join('<button type="button" data-cat="%s">%s</button>' % (e(c), e(c)) for c in CATEGORIES)
-    body = page_head("The Spice Library", "Twenty spices, sorted by the part of the plant",
-                     "Six are told in full. The rest are field notes, with full chapters in preparation.") + """
+    fl = "".join('<button type="button" data-flavor="%s">%s</button>' % (f, f.title()) for f in FLAVORS)
+    body = page_head("", "Twenty spices", "Six are told in full. The rest are field notes.") + """
 <section class="library wrap">
   <div class="lib-tools">
-    <label class="search"><span>Search the library</span><input type="search" data-lib-search placeholder="Name, plant, place or flavor" autocomplete="off"></label>
+    <label class="search"><span>Search</span><input type="search" data-lib-search placeholder="Name, plant, place or flavor" autocomplete="off"></label>
     <div class="chips" role="group" aria-label="Filter by part of the plant" data-lib-cats><button type="button" class="on" data-cat="">All</button>%s</div>
+    <div class="chips" role="group" aria-label="Filter by character" data-lib-flavors><button type="button" class="on" data-flavor="">Any character</button>%s</div>
   </div>
   <p class="lib-count" data-lib-count aria-live="polite"></p>
   <div data-lib-results><noscript>%s</noscript></div>
-  <p class="empty" data-lib-empty hidden>Nothing on the shelf matches that. Try a place, such as Kerala, or a flavor, such as floral.</p>
-</section>""" % (chips, "".join('<p><a href="%s">%s</a>, <i>%s</i></p>' % (e(d["url"]), e(d["name"]), e(d["botanical"])) for d in data))
-    return shell("The Spice Library", "A searchable reference of twenty spices, organised by seeds, bark, roots, fruits, flowers, pods and resins.",
+  <p class="empty" data-lib-empty hidden>Nothing matches that. Try a place, such as Kerala, or clear a filter.</p>
+</section>""" % (chips, fl, "".join('<p><a href="%s">%s</a>, <i>%s</i></p>' % (e(d["url"]), e(d["name"]), e(d["botanical"])) for d in data))
+    return shell("Spices", "Twenty spices, searchable by name, place, part of the plant and character.",
                  body, page="library.html", scripts=("assets/data.js", "assets/explore.js"), hero=False)
-
-
-def flavor_page():
-    chips = "".join('<button type="button" data-flavor="%s">%s</button>' % (f, f.title()) for f in FLAVORS)
-    body = page_head("Flavor Discovery", "Start with what you like",
-                     "Find spices by character, or by what they are cooked with.") + """
-<section class="flavor-tool wrap">
-  <h2 class="minor">By character</h2>
-  <div class="chips big" role="group" aria-label="Choose a flavor" data-flavor-chips>%s</div>
-  <div data-flavor-results class="flavor-results" aria-live="polite"></div>
-</section>
-<section class="pairing-tool" id="pairing">
-  <div class="wrap">
-    <header class="sec-head"><p class="eyebrow">The pairing explorer</p><h2>What goes with what</h2>
-    <p>Drawn from established dishes and long kitchen practice where each spice is used.</p></header>
-    <div class="pair-layout">
-      <div>
-        <label class="select"><span>Choose a spice</span><select data-pair-spice></select></label>
-        <label class="select"><span>Or an ingredient</span><select data-pair-ing><option value="">Any ingredient</option></select></label>
-      </div>
-      <div data-pair-results aria-live="polite"></div>
-    </div>
-  </div>
-</section>""" % chips
-    return shell("Flavor Discovery", "Discover spices by flavor: sweet, earthy, warm, floral, smoky, citrusy, peppery, pungent, bitter or hot, and explore traditional pairings.",
-                 body, page="flavor.html", scripts=("assets/data.js", "assets/explore.js"), hero=False)
 
 
 def cook_page():
@@ -1127,6 +1069,18 @@ def cook_page():
   <h2 class="minor">Dishes to know</h2>
   <div class="cook-dishes" data-cook-dishes aria-live="polite"></div>
   <p class="empty" data-cook-empty hidden>No dishes match both choices yet. Clear one of them to see more.</p>
+  <div class="folds inset">
+  <details class="fold" id="pairing">
+    <summary><span class="fold-n"></span><h2>What goes with what</h2><span class="fold-t">Pairings from established dishes</span><span class="fold-x" aria-hidden="true"></span></summary>
+    <div class="fold-body"><div class="pair-layout">
+      <div>
+        <label class="select"><span>Choose a spice</span><select data-pair-spice></select></label>
+        <label class="select"><span>Or an ingredient</span><select data-pair-ing><option value="">Any ingredient</option></select></label>
+      </div>
+      <div data-pair-results aria-live="polite"></div>
+    </div></div>
+  </details>
+  </div>
 </section>"""
     return shell("What can I make?", "Traditional recipes, desserts, savory dishes, drinks and modern interpretations for every spice on the site.",
                  body, page="cook.html", scripts=("assets/data.js", "assets/explore.js"), hero=False)
@@ -1155,7 +1109,7 @@ def note_page(x, data_by):
     <h2 class="minor">Keeps company with</h2><p class="prose-p">%s</p>
     <h2 class="minor">Find it in</h2><ul class="plain">%s</ul>
     <p class="in-prep">A field note. Full chapters on %s are in preparation, and will be added only when they can be told as completely as the first six.</p>
-    <p class="more"><a class="link" href="../map.html#spice=%s">See %s on the map</a> <a class="link" href="../flavor.html#spice=%s">Explore its pairings</a></p>
+    <p class="more"><a class="link" href="../map.html#spice=%s">See %s on the map</a></p>
   </div>
 </article>""" % (figure(x.get("image"), "plate", "(min-width: 900px) 36vw, 90vw", where="notes/" + x["slug"]),
                  e(x.get("category")), e(x["name"]), e(x.get("botanical")), t(x.get("summary")), e(x.get("family")),
@@ -1164,7 +1118,7 @@ def note_page(x, data_by):
                  e(", ".join(f.title() for f in x.get("flavors") or [])), prods,
                  e(clean(", ".join(x.get("pairings") or []))),
                  "".join("<li><b>%s</b>, %s</li>" % (e(clean(q.get("name"))), e(clean(q.get("region")))) for q in x.get("dishes") or []),
-                 e(x["name"].lower()), e(x["slug"]), e(x["name"].lower()), e(x["slug"]))
+                 e(x["name"].lower()), e(x["slug"]), e(x["name"].lower()))
     return shell(x["name"], x.get("summary") or x["name"], body, root="../", page="notes/" + x["slug"], hero=False, theme=theme_for(x["slug"]))
 
 
@@ -1284,21 +1238,7 @@ def main():
     names = {k: v for k, v in names.items() if v.split("/")[-1].replace(".html", "") in by}
 
     six = [("spices/%s.html" % s["slug"], s["name"], impression(s.get("sensory") or {}) or clean(s.get("regions_line") or "")) for s in spices]
-    NAV_DROPS.update({
-        "index.html#collection": six + [("library.html", "All twenty spices", "The library")],
-        "map.html": [("map.html", "The whole world", "Origins, growing regions, routes")] +
-                    [("map.html#spice=%s" % s["slug"], s["name"], plain(g(s, "land.place", ""))) for s in spices],
-        "library.html": [("library.html", "The whole shelf", "Twenty spices, searchable")] +
-                        [("notes/%s.html" % x["slug"], x["name"], "") for x in lib.get("entries", [])],
-        "flavor.html": [("index.html#aroma", "The aroma landscape", "Five families of aroma"),
-                        ("flavor.html", "By character", "Sweet, earthy, warm, floral and more"),
-                        ("flavor.html#pairing", "The pairing explorer", "What goes with what")] +
-                       [("spices/%s.html#portrait" % s["slug"], "%s, a sensory portrait" % s["name"], "") for s in spices if g(s, "sensory.portrait.aroma")],
-        "cook.html": [("cook.html", "Everything to cook", "Dishes and recipes by spice and course")] +
-                     [("cook.html#spice=%s" % s["slug"], "Cook with %s" % s["name"].lower(), "") for s in spices],
-        "stories.html": [("read/%s.html" % x["slug"], clean(x["title"]), x.get("kicker") or "") for x in stories["stories"]] +
-                        [("stories.html", "All the stories", "")],
-    })
+    NAV_DROPS.update({"library.html": six + [("library.html", "All twenty spices", "")]})
     for s in spices:
         write("spices/%s.html" % s["slug"], spice_page(s, spices, names))
     for x in lib.get("entries", []):
@@ -1308,14 +1248,13 @@ def main():
     write("index.html", home(spices, lib, stories, data))
     write("map.html", world_map_page())
     write("library.html", library_page(data))
-    write("flavor.html", flavor_page())
     write("cook.html", cook_page())
     write("stories.html", stories_index(stories))
     write("credits.html", credits_page())
     write("404.html", notfound())
     write("assets/data.js", "window.SPICE=" + json.dumps({"spices": data, "flavors": FLAVORS, "categories": CATEGORIES},
                                                          ensure_ascii=False, separators=(",", ":")) + ";\n")
-    pages = ["", "map.html", "library.html", "flavor.html", "cook.html", "stories.html", "credits.html"] + \
+    pages = ["", "map.html", "library.html", "cook.html", "stories.html", "credits.html"] + \
             ["spices/%s.html" % s["slug"] for s in spices] + ["notes/%s.html" % x["slug"] for x in lib.get("entries", [])] + \
             ["read/%s.html" % x["slug"] for x in stories["stories"]]
     write("sitemap.txt", "\n".join("/" + p for p in pages) + "\n")

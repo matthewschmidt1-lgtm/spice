@@ -896,3 +896,43 @@ html:not(.js) .aroma-panel { display: grid; background: var(--a-bg); color: var(
 @media (prefers-reduced-motion: reduce) { .aroma-tabs button { transition: none; } }
 @media (max-width: 760px) { .aroma-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--pad)); padding-right: var(--pad); } .aroma-tabs::-webkit-scrollbar { display: none; } .aroma-tabs button { flex: none; } }
 @media (min-width: 901px) { .craft-imgs .fig:first-child:not(:last-child) figcaption { max-width: 35%; flex-direction: column; gap: 4px; } .craft-imgs .fig:first-child:not(:last-child) .credit { max-width: 100%; text-align: left; white-space: normal; } }
+
+/* ================= folded chapters ================= */
+.folds { border-top: 1px solid var(--espresso); margin-top: clamp(30px, 5vw, 70px); }
+.fold { border-bottom: 1px solid var(--espresso); }
+.fold > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 56px minmax(0, 5fr) minmax(0, 6fr) 34px; gap: 4px 24px; align-items: baseline; max-width: var(--max); margin: 0 auto; padding: clamp(20px, 2.6vw, 36px) var(--pad); transition: color .25s; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold-n { font-family: var(--serif); font-style: italic; color: var(--accent); font-size: 22px; }
+.fold > summary h2 { font-size: clamp(38px, 5.6vw, 86px); font-weight: 400; line-height: 1; letter-spacing: -.01em; transition: color .25s; }
+.fold-t { font-family: var(--serif); font-style: italic; font-size: clamp(18px, 1.7vw, 23px); line-height: 1.3; color: var(--charcoal); }
+.fold-x { position: relative; width: 26px; height: 26px; align-self: center; justify-self: end; }
+.fold-x::before, .fold-x::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--espresso); transition: transform .3s; }
+.fold-x::after { transform: rotate(90deg); }
+.fold[open] > summary .fold-x::after { transform: rotate(0); }
+.fold > summary:hover h2 { color: var(--accent); }
+.fold > summary:focus-visible { outline-offset: -4px; }
+.fold[open] > summary { border-bottom: 1px solid var(--rule); }
+.fold-body > .chapter:first-child { padding-top: 1px; }
+.fold .chapter { padding-bottom: clamp(50px, 7vw, 100px); }
+.fold .ch-head { margin: clamp(30px, 4vw, 54px) 0 clamp(22px, 3vw, 36px); }
+.fold .ch-head:empty { display: none; }
+.fold .ch-head h3 { font-size: clamp(32px, 4vw, 58px); font-weight: 400; line-height: 1.05; }
+.fold .ch-kicker { margin-top: 0; }
+.fold .split { padding-top: clamp(30px, 4vw, 60px); }
+.fold .split .ch-head { margin-top: 0; }
+.fold .dark .ch-head h3 { color: var(--parchment); }
+.fold .fig.bleed img { height: min(70vh, 52vw); }
+.fold-src > summary h2 { font-size: clamp(26px, 3vw, 40px); }
+.fold-src .sources { border-top: 0; padding-top: 30px; }
+.folds.inset { margin-top: 70px; }
+.folds.inset .fold > summary { padding-left: 0; padding-right: 0; }
+.folds.inset .fold > summary h2 { font-size: clamp(30px, 3.6vw, 52px); }
+.folds.inset .fold-body { padding: 30px 0 50px; }
+.intro .portrait-dl { margin-top: 40px; border-top: 1px solid var(--espresso); }
+.intro .portrait-dl > div:first-child { border-top: 0; }
+.intro { padding-bottom: clamp(30px, 4vw, 60px); }
+@media (max-width: 800px) {
+  .fold > summary { grid-template-columns: 30px minmax(0, 1fr) 26px; gap: 2px 12px; }
+  .fold-t { grid-column: 2; grid-row: 2; font-size: 17px; }
+  .fold-x { grid-column: 3; grid-row: 1; width: 20px; height: 20px; }
+}
