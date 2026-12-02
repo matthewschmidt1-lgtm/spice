@@ -15,8 +15,6 @@ library, flavor discovery, a cooking index and four long-form stories.
 - The homepage's Spice of the Week and Weekend Table are all built into the page; `assets/spice.js`
   shows one of each by week number, changing on Mondays. The recipes in the rotation are listed in
   `WEEKEND` in `build.py` (only recipes with an honest photograph of the dish).
-- The Spice Passport ("Keep in my passport" on spices, field notes, stories and recipes) lives in the
-  visitor's own browser storage. Nothing is sent anywhere; without storage the buttons stay hidden.
 
 To change anything: edit the JSON, then run
 

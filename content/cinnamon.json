@@ -9,18 +9,18 @@
  "origin": {
   "label": "Wet zone of Sri Lanka",
   "certainty": "established",
-  "note": "Cinnamomum verum is native to Sri Lanka, where it still grows wild in the wet-zone forests; some botanists also count the hills of south-western India in its natural range. The cassias are separate species native to southern China and mainland and island South East Asia [1][2]."
+  "note": "Cinnamomum verum is native to Sri Lanka's wet-zone forests, where it still grows wild; some botanists also include south-western India in its range. The cassias are separate species from southern China and South East Asia [1][2]."
  },
  "tagline": "Paper-thin bark, rolled by hand in Sri Lanka",
  "accent": "#8A4A1E",
  "intro": [
-  "Two different things are sold under one name. True cinnamon is the inner bark of Cinnamomum verum, a laurel native to Sri Lanka, peeled so thin that the finished stick is a roll of many papery layers, tan in colour and soft enough to crumble between the fingers. Cassia is the bark of related trees grown in southern China, Sumatra and northern Vietnam: thicker, darker, harder and stronger in taste. Most ground cinnamon sold in supermarkets worldwide is cassia [1][2].",
-  "This page follows the first kind to its home, the rain-fed south-west of Sri Lanka between Negombo and Matara. There the tree is kept as a coppiced bush, cut twice a year after the rains, and peeled the same day by craftsmen who sit on the floor with a brass rod and a small knife. The work has changed little since the Dutch East India Company guarded it as a monopoly, and the island still supplies most of the world's true cinnamon [2][7]."
+  "Two different things are sold under one name. True cinnamon is the inner bark of Cinnamomum verum, a laurel native to Sri Lanka, peeled so thin that the finished stick is a roll of papery layers. Cassia, the bark of related trees grown in southern China, Sumatra and northern Vietnam, is thicker, harder and stronger, and most ground cinnamon sold in supermarkets worldwide is cassia [1][2].",
+  "True cinnamon is still cut and peeled by hand in the rain-fed south-west of Sri Lanka, much as it was when the Dutch East India Company held it as a monopoly, and the island supplies most of the world's true cinnamon [2][7]."
  ],
  "character": {
   "aroma": "Warm and sweet with a floral, slightly citrus lift and a faint note of clove, lighter and more complex than the blunt heat of cassia.",
   "flavor": "Gently sweet and woody with mild warmth and almost no bitterness or bite.",
-  "culinary": "Used whole to scent curries, rice, stocks and syrups in Sri Lankan and Mexican kitchens, and ground into baking, fruit and chocolate wherever a delicate cinnamon is wanted."
+  "culinary": "Used whole to scent curries, rice, stocks and syrups in Sri Lankan and Mexican kitchens, and ground into baking, fruit and chocolate."
  },
  "hero": {
   "file": "Cinnamon farmers.jpg",
@@ -28,45 +28,32 @@
   "w": 1920,
   "h": 1269,
   "alt": "Two men sit on the floor of a peeling shed, each working a knife along a long green cinnamon stem",
-  "caption": "Peelers work freshly cut cinnamon stems on the floor of a peeling shed in Sri Lanka.",
+  "caption": "Peelers at work on the floor of a peeling shed, Sri Lanka.",
   "credit": "Salix Oculus",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_farmers.jpg"
  },
  "botanical_plate": {
-  "file": "Cinnamomum verum - Köhler–s Medizinal-Pflanzen-182.jpg",
+  "file": "Cinnamomum verum - K\u00f6hler\u2013s Medizinal-Pflanzen-182.jpg",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Cinnamomum_verum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-182.jpg/1920px-Cinnamomum_verum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-182.jpg",
   "w": 1920,
   "h": 2460,
   "alt": "Botanical plate of a flowering cinnamon branch with three-veined leaves and details of flower, fruit and seed",
-  "caption": "Ceylon cinnamon, Cinnamomum verum, from Köhler's Medizinal-Pflanzen, 1897.",
-  "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen (1897)",
+  "caption": "Ceylon cinnamon, Cinnamomum verum, from K\u00f6hler's Medizinal-Pflanzen, 1897.",
+  "credit": "Franz Eugen K\u00f6hler, K\u00f6hler's Medizinal-Pflanzen (1897)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-182.jpg"
  },
  "land": {
   "place": "The south-western wet zone of Sri Lanka, from Negombo to Galle and Matara",
   "paragraphs": [
-   "The cinnamon country is a strip of low, green coast and the hills just behind it. Two monsoons water it: the south-west monsoon from May, and a second wet spell around October and November. Short rivers such as the Gin, the Nilwala, the Bentota and the Madu run down from the rainforest ridges into lagoons and mangrove estuaries. Inland, the red lateritic soil carries a patchwork of smallholdings: cinnamon beside low-grown tea, rubber, coconut and pepper, with rice paddies on the valley floors [2].",
-   "The towns face the sea. Galle grew around a natural harbour on the route between Arabia and the Malay world, and its fort, begun by the Portuguese in the sixteenth century and rebuilt by the Dutch in the seventeenth and eighteenth, is a UNESCO World Heritage Site: granite and coral ramparts enclosing a grid of streets, deep verandas on timber or masonry columns, and roofs of half-round clay tiles [12]. Village houses in the cinnamon districts were long built of earth and timber under woven coconut-leaf thatch, known as cadjan, and peeling sheds are often still roofed that way.",
-   "Negombo, north of Colombo, is a lagoon town of fishing families and a noisy beach fish market; the sandy soils behind it were long reputed to give the palest, finest bark [1]. In Galle District the trade gathers in small inland towns such as Karandeniya and Elpitiya, where growers sell bundled quills to dealers. The cooking of this coast is built on rice, coconut milk and sea fish, and a piece of cinnamon goes into the pot with curry leaves and pandan almost by reflex."
+   "The cinnamon country is a strip of low, green coast and the hills just behind it, watered by the south-west monsoon from May and a second wet spell around October and November. On the red lateritic soil inland, cinnamon grows on smallholdings beside low-grown tea, rubber, coconut and pepper, with rice paddies on the valley floors [2].",
+   "Galle Fort, begun by the Portuguese and rebuilt by the Dutch, is a UNESCO World Heritage Site of granite and coral ramparts, deep verandas and half-round clay tiles [12]. The sandy soils behind Negombo, a lagoon town of fishing families north of Colombo, were long reputed to give the palest, finest bark [1]. In Galle District, growers sell bundled quills to dealers in inland towns such as Karandeniya and Elpitiya."
   ],
   "facts": [
    {
-    "label": "Terrain",
-    "value": "Coastal plain, lagoons and mangrove estuaries, rising to low lateritic hills"
-   },
-   {
-    "label": "Climate",
-    "value": "Humid tropical, two rainy seasons, warm all year with no dry winter"
-   },
-   {
-    "label": "Elevation",
-    "value": "Sea level to a few hundred metres"
-   },
-   {
     "label": "Architecture",
-    "value": "Dutch-period fort towns with verandas and clay tile roofs; village sheds thatched with woven coconut leaf"
+    "value": "Dutch-period fort towns with verandas and clay tile roofs; village sheds thatched with cadjan"
    },
    {
     "label": "At the market",
@@ -84,7 +71,7 @@
     "lat": 6.05,
     "lon": 80.22,
     "kind": "origin",
-    "note": "The largest growing district today, with peeling villages inland from Ambalangoda, Balapitiya and Galle."
+    "note": "The largest growing district today."
    },
    {
     "name": "Matara District",
@@ -92,7 +79,7 @@
     "lat": 5.95,
     "lon": 80.54,
     "kind": "origin",
-    "note": "The southern end of the cinnamon belt, in the valley of the Nilwala river."
+    "note": "The southern end of the cinnamon belt, on the Nilwala river."
    },
    {
     "name": "Negombo",
@@ -100,7 +87,7 @@
     "lat": 7.21,
     "lon": 79.84,
     "kind": "historic",
-    "note": "Sandy coastal gardens that the Dutch and British trade prized for fine, pale bark."
+    "note": "Sandy coastal gardens prized for fine, pale bark."
    },
    {
     "name": "Cinnamon Gardens, Colombo",
@@ -108,7 +95,7 @@
     "lat": 6.91,
     "lon": 79.865,
     "kind": "historic",
-    "note": "A city district that takes its name from the plantations laid out here in the Dutch period."
+    "note": "Named for the plantations laid out here in the Dutch period."
    },
    {
     "name": "Mahe",
@@ -116,7 +103,7 @@
     "lat": -4.68,
     "lon": 55.48,
     "kind": "historic",
-    "note": "True cinnamon was introduced in the 1770s and spread through the island's hills, later supplying bark and leaf oil."
+    "note": "True cinnamon arrived in the 1770s and spread through the hills."
    },
    {
     "name": "Eastern Madagascar",
@@ -132,7 +119,7 @@
     "lat": 23.4,
     "lon": 111.3,
     "kind": "modern",
-    "note": "Home of Chinese cassia, Cinnamomum cassia, grown in the hills of the Xi river basin."
+    "note": "Home of Chinese cassia, Cinnamomum cassia."
    },
    {
     "name": "Kerinci, Sumatra",
@@ -140,7 +127,7 @@
     "lat": -2.08,
     "lon": 101.4,
     "kind": "modern",
-    "note": "Highland centre of Indonesian cassia, Cinnamomum burmannii, sold as Korintje."
+    "note": "Centre of Indonesian cassia, Cinnamomum burmannii, sold as Korintje."
    },
    {
     "name": "Quang Nam and Quang Ngai",
@@ -148,7 +135,7 @@
     "lat": 15.3,
     "lon": 108.3,
     "kind": "modern",
-    "note": "Hill districts of central Vietnam known for Cinnamomum loureiroi, sold as Saigon cinnamon; northern provinces such as Yen Bai grow cassia on a larger scale."
+    "note": "Known for Cinnamomum loureiroi, sold as Saigon cinnamon."
    }
   ],
   "images": [
@@ -158,7 +145,7 @@
     "w": 1920,
     "h": 1280,
     "alt": "A small wooded island with palms and red-roofed buildings in a wide grey lagoon under heavy cloud",
-    "caption": "Kothduwa island in the Madu Ganga lagoon at Balapitiya, Galle District, where cinnamon is still peeled on the neighbouring islands.",
+    "caption": "Kothduwa island in the Madu Ganga lagoon, Balapitiya, Galle District.",
     "credit": "Knthabrew",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kothduwa_Island_in_Madu_Ganga.jpg"
@@ -169,7 +156,7 @@
     "w": 1920,
     "h": 1440,
     "alt": "A quiet street of ochre and white houses with arcaded verandas and clay tile roofs",
-    "caption": "Dutch-period buildings with arcaded verandas and clay tile roofs inside Galle Fort.",
+    "caption": "Dutch-period verandas inside Galle Fort.",
     "credit": "shankar s.",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dutch_buildings_in_Galle_Fort_(7567626330).jpg"
@@ -180,7 +167,7 @@
     "w": 1920,
     "h": 1440,
     "alt": "Long bands of small silver fish spread to dry on a sandy beach, with sheds in the distance",
-    "caption": "Fish laid out to dry on the sand beside the fish market at Negombo.",
+    "caption": "Fish drying on the sand at Negombo.",
     "credit": "BlackNose",
     "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Fish_Market,_Negombo_-_panoramio.jpg"
@@ -189,8 +176,7 @@
  },
  "cultivation": {
   "paragraphs": [
-   "Left alone, Cinnamomum verum becomes a forest tree of ten metres or more. In cultivation it is never allowed to. Seedlings are raised in nursery bags, several to a bag, and planted out at the start of the rains. After two to three years the young stems are cut back close to the ground, and the stump answers with a cluster of straight shoots. From then on the plant is managed as a coppice stool, and a well-kept stool can be cropped for decades [1][2].",
-   "Shoots are ready when the bark has turned from green to brown and the stem is about as thick as a broom handle. The moment of cutting is set by the rains: after each monsoon the new leaf flush hardens from red to green, sap runs freely between bark and wood, and the bark lifts cleanly. Peelers test a stem with the knife before a field is cut. There are normally two harvests a year [2]."
+   "Left alone, Cinnamomum verum becomes a forest tree of ten metres or more, but in cultivation its young stems are cut back near the ground after two to three years, and the stump answers with a cluster of straight shoots that can be cropped for decades [1][2]. Shoots are cut when the bark has browned, the stem is about as thick as a broom handle, and the rains have set the sap running [2]."
   ],
   "facts": [
    {
@@ -198,34 +184,14 @@
     "value": "Evergreen laurel with glossy three-veined leaves, red when young; kept as a coppiced bush two to three metres high"
    },
    {
-    "label": "Part used",
-    "value": "Inner bark of shoots about two years old; leaves and bark offcuts are distilled for oil"
-   },
-   {
     "label": "Soil",
     "value": "Free-draining sandy or lateritic loams; waterlogging is not tolerated"
-   },
-   {
-    "label": "Climate",
-    "value": "Warm, humid lowland tropics with well-spread rain"
-   },
-   {
-    "label": "Propagation",
-    "value": "Mostly from seed; also rooted cuttings of selected lines"
-   },
-   {
-    "label": "Time to first harvest",
-    "value": "About three years from planting, then twice a year"
    }
   ],
   "timeline": [
    {
     "when": "Start of the rains",
-    "what": "Nursery seedlings are planted out in clumps on cleared, weeded land."
-   },
-   {
-    "when": "Years 2 to 3",
-    "what": "Young stems are cut back near ground level to force a stool of straight shoots."
+    "what": "Seedlings are planted out in clumps on cleared land."
    },
    {
     "when": "May to June",
@@ -234,10 +200,6 @@
    {
     "when": "October to December",
     "what": "Second harvest after the later rains; fields are then weeded, pruned and manured."
-   },
-   {
-    "when": "Every season after",
-    "what": "Mature shoots are taken and younger ones left, so each stool is cropped in rotation for decades."
    }
   ],
   "image": {
@@ -246,7 +208,7 @@
    "w": 1920,
    "h": 1342,
    "alt": "An elderly man in a red sarong holds a broad cutting knife in front of a stack of cut cinnamon shoots, with rows of cinnamon bushes behind",
-   "caption": "A harvester stands before a stack of freshly cut shoots among coppiced cinnamon bushes in Sri Lanka.",
+   "caption": "Freshly cut shoots among coppiced cinnamon bushes, Sri Lanka.",
    "credit": "Curved.kiwix",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Worker_on_a_cinnamon_plantation.jpg"
@@ -254,33 +216,24 @@
  },
  "craft": {
   "paragraphs": [
-   "Cinnamon is made, not just picked. A stem left overnight will no longer peel, so shoots cut at first light are carried to the peeling shed and worked the same day. The peelers sit on the floor with a stem braced against a foot. Their tools are few: a curved scraper, a brass rod, and a small pointed knife called a kokaththa. The skill passes within families, and under Portuguese and Dutch rule it was an obligation laid on one community, the Salagama, who owed the state a quota of bark [2][8].",
-   "What sets the Sri Lankan product apart is the quill. Instead of drying as one thick curl, like cassia, the thin sheets of inner bark are fitted one inside another and packed with smaller pieces until they form a single straight pipe of standard length. Dried slowly in the shade, it turns from cream to pale tan. Quills are then sorted by diameter and finish into grades named for old markets: Alba, the finest, then Continental, Mexican and Hamburg [6][7]."
+   "A stem left overnight will no longer peel, so shoots cut at first light are worked the same day by peelers sitting on the floor with a curved scraper, a brass rod and a small pointed knife called a kokaththa. The skill passes within families, and under Portuguese and Dutch rule it was an obligation laid on one community, the Salagama, who owed the state a quota of bark [2][8]. The finished quill, thin sheets of bark nested into one straight pipe, is graded by diameter and finish: Alba, the finest, then Continental, Mexican and Hamburg [6][7]."
   ],
   "steps": [
    {
-    "title": "Cutting",
-    "text": "Mature shoots are cut near the base early in the morning, and side branches and leaves are trimmed off in the field. The leaves go to the oil still."
-   },
-   {
     "title": "Scraping",
-    "text": "The rough outer skin is scraped away with a curved blade, leaving the pale inner bark on the stick."
+    "text": "The rough outer skin is scraped away with a curved blade, leaving the pale inner bark."
    },
    {
     "title": "Rubbing",
-    "text": "The scraped stem is rubbed firmly along its length with a brass rod. This bruises the bark, loosens it from the wood and gives an even surface."
+    "text": "A brass rod is rubbed firmly along the stem to bruise the bark, loosen it from the wood and even its surface."
    },
    {
     "title": "Peeling",
-    "text": "Cuts are run round the stem and along it on two opposite sides, and the knife is worked under the bark to lift it off in long half-pipes without tearing."
+    "text": "Cuts are run round the stem and along two opposite sides, and the knife lifts the bark off in long half-pipes without tearing."
    },
    {
     "title": "Forming the quill",
-    "text": "The best sheets are overlapped end to end and filled with smaller pieces, then rolled by hand into a tight pipe and trimmed to length."
-   },
-   {
-    "title": "Drying and grading",
-    "text": "Quills rest on coir rope racks under the shed roof for several days, rolled again as they shrink, then are sorted by diameter and colour and bundled into bales."
+    "text": "The best sheets are overlapped, filled with smaller pieces and rolled by hand into a tight pipe, then dried for several days on coir rope racks under the shed roof, turning from cream to pale tan."
    }
   ],
   "by_the_numbers": {
@@ -294,8 +247,8 @@
     "w": 1920,
     "h": 2833,
     "alt": "A woman kneeling on a woven mat rubs a rod along an upright scraped cinnamon stem, with a peeling knife and bark scrapings beside her",
-    "caption": "Rubbing a scraped stem to loosen the bark before peeling, on Galman Duwa island in the Madu Ganga, Balapitiya.",
-    "credit": "Jakub Hałun",
+    "caption": "Rubbing a scraped stem before peeling, Galman Duwa island, Madu Ganga.",
+    "credit": "Jakub Ha\u0142un",
     "license": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Traditional_preparation_of_cinnamon_bark_in_Balapitiya,_Sri_Lanka,_20260207_0852_9188.jpg"
    },
@@ -305,7 +258,7 @@
     "w": 1920,
     "h": 1280,
     "alt": "Rows of pale cinnamon quills lying across coir ropes strung beneath a woven palm-leaf roof",
-    "caption": "Filled quills dry in the shade on coir rope racks under a woven coconut-leaf roof, Sri Lanka.",
+    "caption": "Quills drying on coir rope racks, Sri Lanka.",
     "credit": "Peyman Zehtab Fard",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Cinnamon_(16036779583).jpg"
@@ -314,62 +267,31 @@
  },
  "journey": {
   "paragraphs": [
-   "Cinnamon and cassia reached the Mediterranean long before anyone there knew where they grew. Greek and Roman writers placed them in Arabia or the Horn of Africa, which were in fact only the markets where they changed hands, and the sellers had every reason to keep the source vague. Whether the bark of antiquity was Sri Lankan cinnamon, a cassia from further east, or both, cannot be settled from the texts [3].",
-   "Sri Lanka enters the written record as the home of cinnamon in the Middle Ages, and from 1505 the spice shaped the island's history. Portugal, the Dutch East India Company and then Britain each took the south-western coast in turn and ran the bark as a state monopoly. For most of that time it was gathered from wild trees. Planting in gardens began only in the late Dutch period [8]."
+   "Greek and Roman writers placed cinnamon in Arabia or the Horn of Africa, which were only the markets where it changed hands, and whether the bark of antiquity was Sri Lankan cinnamon, a cassia from further east, or both, cannot be settled from the texts [3]. Sri Lanka enters the record as its home in the Middle Ages, and from 1505 three colonial powers in turn ran the bark as a state monopoly [8]."
   ],
   "timeline": [
    {
     "date": "c. 430 BCE",
     "title": "The cinnamon bird",
-    "text": "Herodotus repeats a tale told of Arabia: great birds build nests of cinnamon sticks on cliffs, and gatherers lure them with chunks of meat so heavy that the nests break and fall [4].",
+    "text": "Herodotus repeats a tale told of Arabia: great birds build nests of cinnamon sticks on cliffs, and gatherers lure them with chunks of meat so heavy that the nests fall [4].",
     "status": "legend"
-   },
-   {
-    "date": "1st millennium BCE",
-    "title": "Cinnamon in Hebrew scripture",
-    "text": "The Book of Exodus names two aromatics, traditionally translated as cinnamon and cassia, among the ingredients of the holy anointing oil. The Greek word kinnamomon comes from the same Semitic root, but which plants the ancient names covered is uncertain [3].",
-    "status": "interpretation"
    },
    {
     "date": "1st century CE",
     "title": "Pliny doubts the stories",
-    "text": "In his Natural History Pliny dismisses the bird tales as inventions meant to raise the price, and reports instead that the bark is carried across the sea on rafts to the ports of the southern Red Sea [5].",
+    "text": "Pliny's Natural History dismisses the bird tales as inventions to raise the price: the bark, he says, comes by raft across the sea to the ports of the southern Red Sea [5].",
     "status": "documented"
-   },
-   {
-    "date": "Antiquity",
-    "title": "A route from the far east?",
-    "text": "Some historians have proposed that Indonesian sailors carried cassia across the Indian Ocean to East Africa. No direct evidence confirms the idea and it remains disputed [3].",
-    "status": "interpretation"
    },
    {
     "date": "1344",
     "title": "Ibn Battuta lands at Puttalam",
-    "text": "The Moroccan traveller describes the shore of north-western Sri Lanka heaped with cinnamon wood brought down by the rivers, and merchants from the Indian coast carrying it away [10].",
-    "status": "documented"
-   },
-   {
-    "date": "1505 to 1518",
-    "title": "Portugal arrives",
-    "text": "A Portuguese fleet reaches the island in 1505. By 1518 Portugal has a fort at Colombo and an agreement with the king of Kotte for a yearly delivery of cinnamon [8].",
-    "status": "documented"
-   },
-   {
-    "date": "1640 to 1658",
-    "title": "The Dutch East India Company takes the coast",
-    "text": "The Company captures Galle in 1640 and Colombo in 1656, and expels the Portuguese by 1658. Cinnamon, sold only through Company hands, is its chief Sri Lankan export [8].",
-    "status": "documented"
-   },
-   {
-    "date": "Late 1760s",
-    "title": "From forest to garden",
-    "text": "Under Governor Iman Willem Falck the Dutch begin to plant cinnamon systematically, at Colombo and along the south-west coast, ending the dependence on wild trees [8].",
+    "text": "The Moroccan traveller finds the shore of north-western Sri Lanka heaped with cinnamon wood brought down by the rivers, and merchants from the Indian coast carrying it away [10].",
     "status": "documented"
    },
    {
     "date": "1796 to 1833",
     "title": "British rule and the end of the monopoly",
-    "text": "Britain takes the Dutch territories in 1796 and keeps the cinnamon monopoly until 1833, when it is abolished and the trade opens to private growers and merchants [8].",
+    "text": "Britain takes the Dutch territories in 1796 and keeps the monopoly until 1833, when the trade opens to private growers and merchants [8].",
     "status": "documented"
    },
    {
@@ -463,12 +385,11 @@
     ]
    }
   ],
-  "today": "FAO statistics for 2023 record 238,403 tonnes of cinnamon and cassia bark worldwide. China grew 91,892 tonnes, Vietnam 65,341 and Indonesia 55,213, essentially all cassia, and Sri Lanka 22,410 tonnes; together the four accounted for about 98 percent of the total [9]. Sri Lanka, where the crop comes largely from smallholdings, supplies around nine tenths of the true cinnamon on the world market. Its main buyers are Mexico and the United States, followed by Colombia, Peru and other Latin American countries [2][7]. The bark leaves Colombo by container as bales of full quills, cut sticks, chips or powder."
+  "today": "FAO statistics for 2023 record 238,403 tonnes of cinnamon and cassia bark worldwide; China, Vietnam and Indonesia, growing essentially all cassia, produced most of it, and Sri Lanka 22,410 tonnes [9]. Sri Lanka supplies around nine tenths of the true cinnamon on the world market, mainly to Mexico and the United States [2][7]."
  },
  "preservation": {
   "paragraphs": [
-   "In the peeling sheds, finished quills are kept off the ground and out of the sun, laid on rope racks or stacked under the roof until a dealer collects them. For the journey they have long been tied into tight cylindrical bales and wrapped in matting or cloth, which protects the brittle pipes from crushing as much as from damp. The full-length quill is still the unit of the wholesale trade [2][6].",
-   "Exporters now cut quills into short sticks, usually a few inches long, and pack them in lined cartons or sealed pouches. The same rules apply at home. The aroma lives in a volatile oil that fades with air, light and warmth, and far faster once the bark is ground. Whole Ceylon quills are soft enough to crush in a mortar or run through a spice grinder, so there is little reason to buy powder in quantity."
+   "Quills have long travelled in tight cylindrical bales wrapped in matting or cloth, which guard the brittle pipes against crushing as much as damp, and the full-length quill is still the unit of the wholesale trade [2][6]. The aroma fades with air, light and warmth, and far faster once ground, so there is little reason to buy powder in quantity."
   ],
   "facts": [
    {
@@ -477,15 +398,7 @@
    },
    {
     "label": "Ground",
-    "value": "Best within six months; grind small amounts as needed"
-   },
-   {
-    "label": "Enemies",
-    "value": "Air, light, heat and kitchen steam"
-   },
-   {
-    "label": "Best container",
-    "value": "Airtight glass or tin, tall enough to hold sticks unbroken, kept in a dark cupboard"
+    "value": "Best within six months"
    },
    {
     "label": "Signs of age",
@@ -498,7 +411,7 @@
    "w": 1920,
    "h": 1280,
    "alt": "Cinnamon quills of several thicknesses resting on coir ropes below a woven palm-leaf ceiling",
-   "caption": "Quills of different thicknesses kept off the ground on rope racks under the shed roof, Sri Lanka.",
+   "caption": "Quills of different thicknesses, Sri Lanka.",
    "credit": "Peyman Zehtab Fard",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Cinnamon_(16034368614).jpg"
@@ -506,8 +419,7 @@
  },
  "flavor": {
   "paragraphs": [
-   "The taste of all cinnamons rests on one molecule, cinnamaldehyde, which carries the familiar sweet heat. Ceylon bark has less of it than cassia and surrounds it with lighter, floral and clove-like compounds, so it reads as fragrant rather than fiery. Cassia has more cinnamaldehyde, more tannin and a firmer bite. Neither is a poor version of the other: Chinese red braises and Vietnamese broths are built for cassia, and a Mexican cafe de olla for true cinnamon [1][2].",
-   "The two also differ in coumarin, a natural aromatic compound. Cassia barks contain substantial amounts, while Ceylon cinnamon has only traces, and European food law limits how much coumarin a cinnamon-flavoured food may contain [2]. In the shop, shape is the surest guide. A Ceylon stick is a tan roll of many thin layers that crumbles under the thumb. A cassia stick is a single thick, reddish-brown scroll, hard as wood."
+   "The taste of all cinnamons rests on cinnamaldehyde, but Ceylon bark has less of it than cassia and lighter floral and clove-like compounds around it, so it reads as fragrant rather than fiery. Neither is a poor version of the other: Chinese red braises and Vietnamese broths are built for cassia, and a Mexican cafe de olla for true cinnamon [1][2]. Cassia also holds substantial coumarin where Ceylon has only traces, and European food law limits how much a cinnamon-flavoured food may contain [2]."
   ],
   "profile": {
    "sweet": 4,
@@ -524,62 +436,42 @@
   "compounds": [
    {
     "name": "Cinnamaldehyde",
-    "note": "The main component of bark oil and the source of the sweet, warm cinnamon note; higher in cassia."
+    "note": "The main component of bark oil, behind the sweet, warm cinnamon note."
    },
    {
     "name": "Eugenol",
-    "note": "The clove-scented compound that dominates cinnamon leaf oil and adds a soft clove edge to Ceylon bark."
-   },
-   {
-    "name": "Linalool",
-    "note": "A floral, faintly citrus terpene alcohol that helps give true cinnamon its lighter top note."
+    "note": "Dominates cinnamon leaf oil."
    },
    {
     "name": "Coumarin",
-    "note": "A sweet, hay-scented compound abundant in cassia and present only in traces in Ceylon cinnamon."
+    "note": "Sweet and hay-scented."
    }
   ],
-  "in_the_pan": "A whole stick gives up its flavour slowly to simmering liquid and more quickly to hot fat, so in Sri Lankan cooking it is fried briefly in oil with curry leaves before the liquid goes in. Long boiling extracts tannin and a woody edge, which suits a braise but can dull a custard. Ground cinnamon loses its top notes in a dry pan and scorches easily, so add it to batters, doughs and syrups rather than to bare heat.",
+  "in_the_pan": "Long boiling draws out tannin, which suits a braise but can dull a custard.",
   "pairings": [
    {
     "name": "Coconut milk",
-    "why": "The base of Sri Lankan curries, where its sweetness carries the bark's perfume."
+    "why": "The base of Sri Lankan curries."
    },
    {
     "name": "Cardamom",
-    "why": "Partners cinnamon in Sri Lankan yellow rice and in Swedish buns alike."
+    "why": "Its partner in Sri Lankan yellow rice and Swedish buns."
    },
    {
     "name": "Clove",
-    "why": "Shares eugenol with cinnamon; the two are fried together at the start of many South Asian dishes."
-   },
-   {
-    "name": "Rice",
-    "why": "Pilafs and festive rice from Sri Lanka to Iran are scented with a whole stick."
-   },
-   {
-    "name": "Chicken",
-    "why": "Slow-cooked with cinnamon in Sri Lankan curry and in Moroccan pastilla."
-   },
-   {
-    "name": "Apple",
-    "why": "The classic pairing of northern European and American baking."
+    "why": "Fried with it at the start of many South Asian dishes."
    },
    {
     "name": "Chocolate",
-    "why": "Mexican drinking chocolate is traditionally ground with cinnamon."
+    "why": "Ground with it for Mexican drinking chocolate."
    },
    {
     "name": "Coffee",
-    "why": "Simmered with cinnamon and raw sugar in Mexican cafe de olla."
+    "why": "Simmered with it in Mexican cafe de olla."
    },
    {
     "name": "Star anise",
-    "why": "Joined with cassia in Chinese five-spice and in the broth for Vietnamese pho."
-   },
-   {
-    "name": "Orange",
-    "why": "Citrus peel and cinnamon share spiced syrups, mulled wine and Moroccan orange salad."
+    "why": "Joins cassia in five-spice and pho broth."
    }
   ],
   "cuisines": [
@@ -598,7 +490,7 @@
    "region": "Sri Lanka",
    "course": "Savory",
    "kind": "traditional",
-   "background": "Chicken curry anchors a Sri Lankan rice-and-curry meal for guests and on Sundays. Each household roasts its own dark curry powder.",
+   "background": "Chicken curry anchors a Sri Lankan rice-and-curry meal for guests and on Sundays, and each household roasts its own dark curry powder.",
    "role": "A piece of quill is fried in the oil with curry leaves and pandan, and more is ground into the curry powder.",
    "ingredients": [
     "chicken on the bone",
@@ -608,7 +500,7 @@
     "pandan leaf",
     "coconut milk"
    ],
-   "technique": "The meat is marinated in spices, fried with onion and aromatics, simmered until tender, and finished with thick coconut milk.",
+   "technique": "The meat is marinated in spices, fried with onion and aromatics, simmered until tender and finished with thick coconut milk.",
    "image": {
     "file": "Sri lankan chicken curry.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sri_lankan_chicken_curry.jpg/1920px-Sri_lankan_chicken_curry.jpg",
@@ -627,7 +519,7 @@
    "region": "West Sumatra, Indonesia",
    "course": "Savory",
    "kind": "traditional",
-   "background": "A ceremonial dish of the Minangkabau people of highland West Sumatra, close to the cassia forests of Kerinci. Beef cooks in coconut milk for hours until the liquid is gone.",
+   "background": "A ceremonial dish of the Minangkabau people of highland West Sumatra, close to the cassia forests of Kerinci.",
    "role": "Many cooks add a piece of Sumatran cassia, whose dark sweetness stands up to chilli and galangal.",
    "ingredients": [
     "beef",
@@ -637,7 +529,7 @@
     "lemongrass",
     "cassia bark"
    ],
-   "technique": "Meat and spice paste simmer uncovered in coconut milk, stirred often, until the sauce reduces to a dark, dry coating.",
+   "technique": "Beef and spice paste simmer uncovered in coconut milk for hours, stirred often, until the liquid is gone and the sauce is a dark, dry coating.",
    "image": {
     "file": "Rendang daging sapi asli Padang.JPG",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Rendang_daging_sapi_asli_Padang.JPG/1920px-Rendang_daging_sapi_asli_Padang.JPG",
@@ -655,7 +547,7 @@
    "region": "Northern Vietnam",
    "course": "Savory",
    "kind": "traditional",
-   "background": "The beef noodle soup of Hanoi and Nam Dinh, known since the early twentieth century and judged by the fragrance of its clear broth.",
+   "background": "The beef noodle soup of Hanoi and Nam Dinh, judged by the fragrance of its clear broth.",
    "role": "Vietnamese cassia, toasted and simmered with star anise and black cardamom, gives the broth its warm backbone.",
    "ingredients": [
     "beef bones",
@@ -667,7 +559,7 @@
    ],
    "technique": "Blanched bones simmer for hours with charred aromatics and toasted spices; the strained broth is poured boiling over noodles and sliced beef.",
    "image": {
-    "file": "Phở bò, Cầu Giấy, Hà Nội.jpg",
+    "file": "Ph\u1edf b\u00f2, C\u1ea7u Gi\u1ea5y, H\u00e0 N\u1ed9i.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ph%E1%BB%9F_b%C3%B2%2C_C%E1%BA%A7u_Gi%E1%BA%A5y%2C_H%C3%A0_N%E1%BB%99i.jpg/1920px-Ph%E1%BB%9F_b%C3%B2%2C_C%E1%BA%A7u_Gi%E1%BA%A5y%2C_H%C3%A0_N%E1%BB%99i.jpg",
     "w": 1920,
     "h": 1280,
@@ -683,7 +575,7 @@
    "region": "Hunan and Shanghai, China",
    "course": "Savory",
    "kind": "traditional",
-   "background": "Red-braised pork belly is home cooking across central and eastern China, with a well-known version in Hunan and a sweeter one in Shanghai.",
+   "background": "Red-braised pork belly is home cooking across central and eastern China, with a well-known Hunan version and a sweeter one in Shanghai.",
    "role": "A piece of Chinese cassia goes into the pot with star anise and ginger to cut the richness of the pork.",
    "ingredients": [
     "pork belly",
@@ -719,7 +611,7 @@
     "piloncillo",
     "water"
    ],
-   "technique": "Water, cinnamon and piloncillo are simmered until the sugar dissolves; coffee is stirred in off the heat, steeped for a few minutes and strained.",
+   "technique": "Water, cinnamon and piloncillo simmer until the sugar dissolves, then the coffee steeps off the heat and is strained.",
    "image": {
     "file": "6oGastronomica19.JPG",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/6oGastronomica19.JPG/1920px-6oGastronomica19.JPG",
@@ -737,8 +629,8 @@
    "region": "United States",
    "course": "Dessert and baking",
    "kind": "contemporary",
-   "background": "A descendant of northern European cinnamon buns such as the Swedish kanelbulle, which has its own day on 4 October. The large, soft, heavily iced American form spread through shopping-mall bakeries from the 1980s.",
-   "role": "Ground cinnamon, usually cassia for its strength, is mixed with butter and brown sugar and rolled into the dough in a spiral.",
+   "background": "A descendant of northern European buns such as the Swedish kanelbulle; the large, heavily iced American form spread through shopping-mall bakeries from the 1980s.",
+   "role": "Ground cinnamon, usually cassia for its strength, is mixed with butter and brown sugar and rolled through the dough.",
    "ingredients": [
     "enriched yeast dough",
     "butter",
@@ -766,7 +658,7 @@
    "title": "Kaha bath, Sri Lankan yellow rice",
    "origin": "Sri Lanka",
    "kind": "traditional",
-   "intro": "Rice cooked in coconut milk with turmeric and whole spices, made for birthdays, weddings and Sunday lunch. It shows how a single stick of true cinnamon perfumes a whole pot.",
+   "intro": "Rice cooked in coconut milk with turmeric and whole spices, made for birthdays, weddings and Sunday lunch.",
    "serves": "4 to 6",
    "time": "35 minutes",
    "ingredients": [
@@ -790,14 +682,13 @@
     "Add the cinnamon, cardamom, cloves and peppercorns and stir for 30 seconds. Add the rice and turmeric and stir for 2 minutes, until every grain is coated.",
     "Pour in the coconut milk and water, add the salt and bring to the boil. Stir once, cover tightly, and cook on the lowest heat for 15 minutes without lifting the lid.",
     "Take the pan off the heat and leave it covered for 10 minutes. Fluff with a fork and lift out the whole spices before serving, or warn the table."
-   ],
-   "note": "Traditional accompaniments are a chicken or cashew curry, fried aubergine pickle and a hard-boiled egg."
+   ]
   },
   "adventurous": {
    "title": "Kukul mas curry with home-roasted curry powder",
    "origin": "Sri Lanka",
    "kind": "traditional",
-   "intro": "Sri Lankan chicken curry starts with a spice blend roasted until deep brown, which gives the gravy its colour and its smoky edge. Cinnamon appears twice, ground into the powder and whole in the pot.",
+   "intro": "The spice blend is roasted until deep brown, which gives the gravy its colour and its smoky edge.",
    "serves": "4",
    "time": "1 hour 15 minutes, plus 30 minutes marinating",
    "ingredients": [
@@ -824,21 +715,17 @@
     "Heat the coconut oil in a wide, heavy pan over medium heat. Add the cinnamon stick, curry leaves, pandan and lemongrass and fry for 30 seconds. Add the onion, garlic, ginger and green chillies and cook for 6 to 8 minutes until soft and golden.",
     "Add the chicken and turn it in the pan for 5 minutes until it loses its raw colour. Stir in the tomato and the water, bring to a simmer, cover and cook gently for 30 minutes, turning the pieces once or twice.",
     "Pour in the coconut milk and simmer uncovered for 10 minutes more, until the chicken is tender and the gravy lightly coats a spoon. Taste for salt and lime. Rest for 10 minutes before serving with rice."
-   ],
-   "note": "The leftover curry powder keeps in a sealed jar for a month and suits any meat or fish curry."
+   ]
   },
   "tips": [
-   "Check the stick before you buy: many thin, crumbly layers in a tan roll means Ceylon cinnamon; one thick, hard, dark scroll means cassia.",
-   "Break a Ceylon quill with your fingers and grind it in a mortar or spice mill. Cassia is much harder: break it up first.",
-   "For custards, rice puddings and poached fruit, infuse a whole stick in the warm liquid and remove it, rather than stirring in powder.",
-   "In curries, fry the stick in oil for half a minute before adding liquid. The aroma compounds dissolve in fat more readily than in water."
+   "Cassia sticks are much harder than Ceylon quills: break them up before grinding.",
+   "Infuse a whole stick in custards, rice puddings and poached fruit, then lift it out, rather than stirring in powder.",
+   "In curries, fry the stick in oil for half a minute first: its aroma dissolves more readily in fat than in water."
   ],
   "substitutions": [
-   "Cassia can replace Ceylon cinnamon in baking and braises, but it is stronger and less floral: use about two thirds of the quantity.",
-   "Ceylon cinnamon can stand in for cassia in pho or red-braised dishes, though the result is gentler; add a little more and simmer a little longer.",
-   "Allspice or a mix of nutmeg and clove gives warmth in baking if no cinnamon is at hand, but nothing reproduces the flavour itself."
+   "Cassia can replace Ceylon cinnamon in baking and braises, but it is stronger and less floral: use about two thirds as much."
   ],
-  "storage": "Keep whole quills in an airtight jar away from light and heat, and grind only what a recipe needs. Replace ground cinnamon once its scent has faded, usually within six months.",
+  "storage": "Keep whole quills airtight, away from light and heat, and replace ground cinnamon once its scent fades.",
   "related": [
    "Cardamom",
    "Clove",

@@ -5,7 +5,7 @@
   "w": 1920,
   "h": 1173,
   "alt": "Close view of black, deeply wrinkled, glossy cured vanilla beans laid side by side on coarse jute cloth, one bean lying across the others",
-  "caption": "Cured Bourbon vanilla beans from Madagascar, 21 to 25 centimetres long, their oily skin wrinkled by months of drying.",
+  "caption": "Cured Bourbon vanilla beans from Madagascar, wrinkled by months of drying.",
   "credit": "Alphaomega1010",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Vanille_de_Madagascar_-Black_Gold_21-25cm_bourbon.JPG"
@@ -16,7 +16,7 @@
   "w": 1920,
   "h": 1280,
   "alt": "A small dark clump of thousands of tiny vanilla seeds on a pale green surface, with single seeds scattered around it",
-  "caption": "The seeds scraped from a Bourbon vanilla bean from Madagascar: thousands of black grains held together by a sticky, fragrant pulp.",
+  "caption": "The seeds scraped from a Bourbon vanilla bean from Madagascar.",
   "credit": "Le Comptoir de Toamasina",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Graine_de_vanille_Bourbon_de_Madagascar_.jpg"
@@ -31,7 +31,7 @@
  "aroma_words": [
   {
    "word": "Creamy",
-   "explain": "This is the soft, sweet smell of custard and ice cream, the one most people simply call vanilla. It comes mostly from vanillin, which forms inside the bean while it cures.",
+   "explain": "The soft, sweet smell of custard that most people simply call vanilla, mostly vanillin formed as the bean cures.",
    "tone": "#D9C58A",
    "image": {
     "file": "Creme anglaise p1050164.jpg",
@@ -39,7 +39,7 @@
     "w": 1920,
     "h": 1612,
     "alt": "Pale yellow custard flecked with black vanilla seeds being poured into a white bowl",
-    "caption": "Crème anglaise made with milk, egg yolks, sugar and a vanilla bean, poured into a bowl.",
+    "caption": "Crème anglaise made with a vanilla bean.",
     "credit": "David Monniaux",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Creme_anglaise_p1050164.jpg"
@@ -47,7 +47,7 @@
   },
   {
    "word": "Caramel",
-   "explain": "Behind the creaminess sits something darker and toastier, like sugar melted until it turns golden brown. Tasters often use this word for well cured Bourbon beans.",
+   "explain": "Something darker and toastier behind the creaminess, like sugar melted until golden brown, often noted in well cured Bourbon beans.",
    "tone": "#B5651D",
    "image": {
     "file": "Crème au caramel 1.jpg",
@@ -63,7 +63,7 @@
   },
   {
    "word": "Raisin",
-   "explain": "Sniff a good bean and you may catch dried fruit: raisins, prunes, sometimes a hint of rum. Like a raisin, the bean is a fruit that has been dried slowly until its smell turns deep and sweet.",
+   "explain": "Like a raisin, the bean is a fruit dried slowly until its smell turns deep and sweet: raisins, prunes, even rum.",
    "tone": "#5A2A2E",
    "image": {
     "file": "2023 Rodzynki (2).jpg",
@@ -71,7 +71,7 @@
     "w": 1920,
     "h": 1263,
     "alt": "Close view of a heap of wrinkled raisins in shades of amber, brown and near black",
-    "caption": "Raisins, seen close: the dried fruit note that tasters find in cured vanilla.",
+    "caption": "Raisins, seen close.",
     "credit": "Jacek Halicki",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:2023_Rodzynki_(2).jpg"
@@ -79,7 +79,7 @@
   },
   {
    "word": "Woody",
-   "explain": "There is a dry note like fresh wood shavings or the inside of a wooden box. It keeps vanilla from smelling only of sugar, and tasters find it most often in Mexican beans.",
+   "explain": "A dry note like fresh wood shavings that keeps vanilla from smelling only of sugar, most often found in Mexican beans.",
    "tone": "#8A6238",
    "image": {
     "file": "Germany Plane-with-wood-shavings-01.jpg",
@@ -87,7 +87,7 @@
     "w": 1920,
     "h": 1371,
     "alt": "An old wooden hand plane on a pale background with curls of fresh wood shavings on and around it",
-    "caption": "A wooden hand plane with fresh shavings, photographed in Germany.",
+    "caption": "A hand plane with fresh shavings.",
     "credit": "CEphoto, Uwe Aranas",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Germany_Plane-with-wood-shavings-01.jpg"
@@ -95,7 +95,7 @@
   },
   {
    "word": "Smoky",
-   "explain": "Right at the edge of the smell is a wisp of smoke, with something of leather or tobacco. A trace compound called guaiacol, also found in wood smoke, puts it there.",
+   "explain": "A wisp of smoke, leather or tobacco at the edge of the smell, from guaiacol, a trace compound also found in wood smoke.",
    "tone": "#5E6268",
    "image": {
     "file": "Starting the charcoal.jpg",
@@ -111,15 +111,13 @@
   }
  ],
  "portrait": {
-  "aroma": "Sweet and creamy first, then darker: caramel, raisin, a little wood and a thread of smoke. Vanillin is the loudest part, but more than 200 other aroma compounds stand behind it.",
-  "taste": "On its own a cured bean is not sweet at all, and chewed plain it is mildly bitter. The sweetness people taste is really a smell, which is why vanilla makes custard or cake seem sweeter than the sugar alone would.",
-  "texture": "A good bean is soft, oily and bendy, a little like a strip of dried fruit, and it can be wound around a finger without cracking. Split open, it gives a sticky black paste of tiny seeds that scatter through cream as fine dark specks.",
+  "aroma": "Sweet and creamy first, then darker.",
+  "taste": "A cured bean is not sweet, and mildly bitter chewed plain: the sweetness people taste in vanilla is really a smell.",
+  "texture": "A good bean is soft, oily and bendy, and splits to a sticky black paste of tiny seeds that scatter through cream as fine dark specks.",
   "character": "Quiet and generous, vanilla rarely leads a dish but makes dairy, egg, chocolate and fruit taste rounder and longer.",
   "associations": [
    "Custard",
-   "Vanilla ice cream",
    "Warm milk",
-   "Sponge cake",
    "Caramel",
    "Rum and raisin"
   ]
@@ -128,36 +126,30 @@
   {
    "state": "Whole bean",
    "how": "Kept supple in a closed glass tube",
-   "text": "A whole cured bean smells rich and dark, with raisin, wood and a touch of smoke beside the sweetness. The oily skin holds much of the aroma, so the whole pod is worth using, not only the seeds.",
+   "text": "The oily skin holds much of the aroma, so the whole pod is worth using, not only the seeds.",
    "image": {
     "file": "Vanilla Bean (4108643738).jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vanilla_Bean_%284108643738%29.jpg/1920px-Vanilla_Bean_%284108643738%29.jpg",
     "w": 1920,
     "h": 1280,
     "alt": "A single dark brown, wrinkled vanilla bean lying across a white plate",
-    "caption": "One whole cured vanilla bean, dark and wrinkled, ready to be split.",
+    "caption": "One whole cured bean, ready to be split.",
     "credit": "Veganbaking.net from USA",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Vanilla_Bean_(4108643738).jpg"
    }
   },
   {
-   "state": "Split and scraped",
-   "how": "Cut lengthwise, seeds scraped out with the back of a knife",
-   "text": "Opening the bean lets its smell out all at once, at its strongest and creamiest. The sticky seeds carry aroma into a batter or custard and leave the black specks that show real vanilla was used.",
-   "image": null
-  },
-  {
    "state": "Infused",
-   "how": "Seeds and pod steeped in warm milk or cream, just below a simmer",
-   "text": "Warm milk or cream draws the aroma out over 15 to 30 minutes, and the fat holds on to it. The result smells soft, round and custardy, with the smoky and woody edges tucked away.",
+   "how": "Steeped in warm milk or cream",
+   "text": "Over 15 to 30 minutes the aroma moves into the milk or cream, soft, round and custardy, the smoky and woody edges tucked away.",
    "image": {
     "file": "Creme anglaise p1050159.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Creme_anglaise_p1050159.jpg/1920px-Creme_anglaise_p1050159.jpg",
     "w": 1920,
     "h": 1767,
     "alt": "A white bowl of pale yellow pouring custard dotted with black vanilla seeds",
-    "caption": "A bowl of crème anglaise, made by infusing milk with a vanilla bean; the dark specks are its seeds.",
+    "caption": "Crème anglaise; the dark specks are vanilla seeds.",
     "credit": "David Monniaux",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Creme_anglaise_p1050159.jpg"
@@ -165,25 +157,19 @@
   },
   {
    "state": "Extract",
-   "how": "Beans soaked in alcohol for weeks, then added by the spoonful",
-   "text": "Alcohol dissolves vanilla's aroma and keeps it for years, giving a brown liquid that smells strong, sweet and a little like rum. It is stirred in off the heat or late in cooking, because the aroma boils away with the alcohol.",
+   "how": "Beans soaked in alcohol for weeks",
+   "text": "Alcohol dissolves the aroma and keeps it for years: a brown liquid, strong, sweet and a little like rum.",
    "image": {
     "file": "Homemade Vanilla Extract (4107750384).jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Homemade_Vanilla_Extract_%284107750384%29.jpg/1920px-Homemade_Vanilla_Extract_%284107750384%29.jpg",
     "w": 1920,
     "h": 2880,
     "alt": "A small clear glass bottle with a white cap, half full of amber brown liquid, on a plain pale background",
-    "caption": "Homemade vanilla extract: beans steeped in alcohol until the liquid turns amber.",
+    "caption": "Homemade vanilla extract, turned amber.",
     "credit": "Veganbaking.net from USA",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Homemade_Vanilla_Extract_(4107750384).jpg"
    }
-  },
-  {
-   "state": "Vanilla sugar",
-   "how": "A used pod, rinsed and dried, buried in a jar of sugar",
-   "text": "Even after a pod has given its best to a custard, enough aroma is left to scent a jar of sugar within about two weeks. The smell is light, sweet and clean, good for dusting biscuits and fruit.",
-   "image": null
   }
  ],
  "family": "warm-sweet"

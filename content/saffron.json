@@ -14,8 +14,8 @@
  "tagline": "Three red threads from an autumn crocus",
  "accent": "#A3320B",
  "intro": [
-  "Saffron is the dried stigma of an autumn crocus: three red threads to a flower, each one picked and parted by hand. Nothing about the work can be hurried, and very little of it has been mechanised, which is why saffron has long been the costliest spice by weight. A pinch stains a pot of rice gold and gives it a scent of hay, honey and something faintly metallic that no other ingredient supplies.",
-  "This page is built around the Pampore plateau in the Kashmir valley, where the flower has been grown on high clay terraces for at least nine centuries. Kashmir is a homeland of the craft, not of the plant. The crocus is a sterile cultivar with no wild populations, and the best current evidence places its beginnings in the Bronze Age Aegean. Khorasan in north-eastern Iran now grows most of the world's crop, and La Mancha in Spain toasts its own."
+  "Saffron is the dried stigma of an autumn crocus: three red threads to a flower, each one picked and parted by hand. Very little of the work has been mechanised, which is why saffron has long been the costliest spice by weight.",
+  "The Pampore plateau in Kashmir has grown the flower for at least nine centuries, though the plant most likely began in the Bronze Age Aegean. Khorasan in Iran now grows most of the world's crop, and La Mancha in Spain toasts its own."
  ],
  "character": {
   "aroma": "Dry hay and warm honey with a clean, faintly metallic edge.",
@@ -39,7 +39,7 @@
   "w": 1280,
   "h": 1902,
   "alt": "Botanical plate of Crocus sativus showing the whole plant with corm, lilac flowers, red stigmas and dissected details",
-  "caption": "Crocus sativus from Köhler's Medizinal-Pflanzen, the German book of medicinal plant illustrations of the late nineteenth century, with the stigma drawn at right.",
+  "caption": "Crocus sativus from Köhler's Medizinal-Pflanzen, late nineteenth century, with the stigma drawn at right.",
   "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_164)_(8231748099).jpg"
@@ -47,34 +47,25 @@
  "land": {
   "place": "The Pampore plateau, Kashmir",
   "paragraphs": [
-   "Pampore lies about 14 kilometres southeast of Srinagar on the Jhelum river, in Pulwama district. Around the town the ground steps up onto karewas: flat-topped terraces of old lake-bed clay and loam, standing above the rice fields of the valley floor [3]. At roughly 1,600 metres, open and unirrigated, they look bare for most of the year. For about three weeks from late October the beds turn violet, with the Zabarwan hills close behind and the Pir Panjal range across the valley, often already under snow.",
-   "The saffron country is a belt of villages along the Srinagar to Jammu highway, among them Lethpora, Chandhara, Dussu, Konibal and Ladhoo. FAO, which listed the system as agricultural heritage in 2011, counts more than 17,000 farm families in it [4]. Winters bring snow, summers are warm and fairly dry, and the crop has traditionally depended on rain arriving in September. Older houses are built in the valley's manner, in brick and timber under steep roofs that shed snow, most of them now covered in metal sheet.",
-   "In flowering season the highway becomes the market. Growers and traders sell from roadside shops at Lethpora and Pampore, weighing threads by the gram into small boxes beside sacks of almonds and walnuts. Since 2020 Kashmir saffron has carried a geographical indication, registered by India as application 635 [5]. At home the spice goes into kahwa, the valley's green tea with cardamom, cinnamon and almonds, and into the wazwan, the many-course feast that professional cooks called wazas prepare for weddings. In Kashmiri the spice is kong, and the flower kong posh."
+   "Pampore lies about 14 kilometres southeast of Srinagar, in Pulwama district, where the ground steps up onto karewas: flat-topped terraces of old lake-bed clay and loam above the rice fields of the valley floor [3]. The beds are bare most of the year; for about three weeks from late October they turn violet, with the Pir Panjal range across the valley often already under snow.",
+   "The saffron belt runs along the Srinagar to Jammu highway through villages such as Lethpora, Chandhara and Ladhoo, and FAO counts more than 17,000 farm families in it [4]. In flowering season growers sell from roadside shops, weighing threads by the gram beside sacks of almonds and walnuts. In Kashmiri the spice is kong, and the flower kong posh."
   ],
   "facts": [
-   {
-    "label": "Terrain",
-    "value": "Karewas: flat terraces of old lake-bed clay and loam above the Jhelum flood plain"
-   },
-   {
-    "label": "Climate",
-    "value": "Temperate, with snow in winter, warm dry summers and decisive rain in September"
-   },
    {
     "label": "Elevation",
     "value": "About 1,600 m"
    },
    {
     "label": "Architecture",
-    "value": "Brick and timber houses under steep metal-sheet roofs"
+    "value": "Brick and timber houses under steep roofs that shed snow, most now clad in metal sheet"
    },
    {
     "label": "At the market",
-    "value": "Roadside saffron shops along the highway at Lethpora and Pampore, threads sold by the gram"
+    "value": "Roadside shops at Lethpora and Pampore, threads sold by the gram"
    },
    {
     "label": "On the table",
-    "value": "Kahwa from the samovar, saffron in wazwan dishes and in sweet modur pulao"
+    "value": "Kahwa, wazwan dishes and sweet modur pulao"
    }
   ],
   "regions": [
@@ -158,7 +149,7 @@
     "w": 1920,
     "h": 1080,
     "alt": "Green orchard slopes and poplars in front of a stretch of water, with bare mountain ridges and snow peaks behind",
-    "caption": "Pampore in late May, with orchard trees in leaf and the mountains that ring the Kashmir valley.",
+    "caption": "Pampore in late May.",
     "credit": "Ashfaq ahanger",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Pampore,_Jammu_and_Kashmir.jpg"
@@ -169,7 +160,7 @@
     "w": 1920,
     "h": 1079,
     "alt": "Rows of low raised beds under snow, with a line of bare poplars and a conical hill behind",
-    "caption": "Raised saffron beds under January snow at Ladhoo, a village of the Pampore saffron belt.",
+    "caption": "Raised saffron beds under January snow at Ladhoo.",
     "credit": "Yasir Yousuf Ahanger",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Snow_clad_Saffron_beds.jpg"
@@ -180,7 +171,7 @@
     "w": 1920,
     "h": 1277,
     "alt": "Clusters of purple saffron crocuses with red stigmas flowering low in bare brown earth",
-    "caption": "Saffron in flower in the fields of Pampore in late October.",
+    "caption": "Saffron in flower at Pampore.",
     "credit": "Umarsami",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Saffron_From_Pampore.jpg"
@@ -189,8 +180,7 @@
  },
  "cultivation": {
   "paragraphs": [
-   "Crocus sativus sets no viable seed. Every plant is a clone, raised from a corm, a rounded underground stem about the size of a small shallot that replaces itself each year with daughter corms [2]. The plant keeps a reversed calendar. It lies dormant through summer, flowers in autumn, grows its narrow leaves through winter and spring, then dies back by May. It wants cold winters, dry summers and soil that never stays wet, because corms rot in standing water.",
-   "On the Pampore karewas corms are planted in late summer in small raised beds divided by drainage channels, a layout that moves water off the heavy soil [3][4]. The ground is hoed to break the crust before the flowers push through. Traditionally a Kashmiri planting stayed in the ground for ten years or more [3]; the La Mancha rules require corms to be lifted at least every seven [7]. In Gonabad, in arid Khorasan, the fields were historically watered from qanats, tunnels that bring groundwater from the foothills [6]."
+   "Crocus sativus sets no seed: every plant is a clone, raised from a corm that replaces itself each year with daughter corms [2]. On the Pampore karewas corms go into small raised beds divided by drainage channels [3][4], since they rot in standing water. A Kashmiri planting traditionally stayed in the ground ten years or more [3]."
   ],
   "facts": [
    {
@@ -198,20 +188,8 @@
     "value": "Autumn-flowering crocus, a sterile triploid, 10 to 30 cm tall"
    },
    {
-    "label": "Part used",
-    "value": "The three red stigmas of each flower"
-   },
-   {
-    "label": "Soil",
-    "value": "Free-draining loam or clay loam; no tolerance for waterlogging"
-   },
-   {
     "label": "Climate",
     "value": "Cold winters, hot dry summers, rain or irrigation in early autumn"
-   },
-   {
-    "label": "Propagation",
-    "value": "Daughter corms only; the plant sets no seed"
    },
    {
     "label": "Time to first harvest",
@@ -221,7 +199,7 @@
   "timeline": [
    {
     "when": "June to August",
-    "what": "Corms lie dormant underground. Old plantings are lifted and the corms sorted for replanting."
+    "what": "Old plantings are lifted and the dormant corms sorted for replanting."
    },
    {
     "when": "August to September",
@@ -229,15 +207,11 @@
    },
    {
     "when": "Late October to mid November",
-    "what": "Flowering. Each morning's blooms are picked by hand for about three weeks."
+    "what": "Flowering and picking, for about three weeks."
    },
    {
-    "when": "November to April",
-    "what": "Grass-like leaves grow through the cold months and feed the new daughter corms."
-   },
-   {
-    "when": "May",
-    "what": "The leaves yellow and die back, and the plant returns to dormancy."
+    "when": "November to May",
+    "what": "Grass-like leaves feed the new daughter corms, then yellow and die back."
    }
   ],
   "image": {
@@ -246,7 +220,7 @@
    "w": 1920,
    "h": 1280,
    "alt": "A picker in white clothes and a straw hat crouches among purple saffron flowers beside a woven basket in low sun",
-   "caption": "Flowers open close to the ground on a saffron farm at Torbat-e Heydarieh, Razavi Khorasan, Iran, at picking time in late October.",
+   "caption": "Flowers open close to the ground at Torbat-e Heydarieh, Razavi Khorasan, Iran.",
    "credit": "Safa.daneshvar",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:860800-Torbat-SaffronFarm-IMG_7811.jpg"
@@ -254,33 +228,24 @@
  },
  "craft": {
   "paragraphs": [
-   "The harvest is a race against the day. A saffron flower is at its best on the morning it opens and wilts in strong sun, so pickers go out early and work stooped along the beds, nipping each bloom into a basket. By afternoon the flowers are heaped on a table or a cloth at home and the household sits down to the slower job: opening each one and drawing out the three red threads, leaving the petals and yellow stamens behind.",
-   "Drying is where the regions part ways. In Kashmir the threads are dried in the open air, in shade or mild sun, over several days [3]. In La Mancha they are toasted over a low fire, a step the protected designation requires and credits for the colour and aroma of its saffron [7]. Iranian packers sort by cut: sargol and negin are all-red stigma, pushal keeps some of the pale style, and dasteh is the whole thread tied in a bunch [2]. Kashmir's trade names are mongra for the red tips and lacha for threads with the style attached."
+   "The harvest is a race against the day: a flower is best on the morning it opens and wilts in strong sun, so pickers go out early and work stooped along the beds, and by afternoon the household sits down to draw the three red threads from each bloom. Drying is where the regions part ways. Kashmir dries the threads in the open air over several days [3]; La Mancha toasts them over a low fire, a step its protected designation requires [7]."
   ],
   "steps": [
    {
-    "title": "Picking",
-    "text": "Flowers are picked by hand in the morning, one at a time, on every day of the bloom."
-   },
-   {
     "title": "Parting",
-    "text": "The three stigmas are pulled from each flower by hand, usually the same day. In La Mancha the job is called la monda."
+    "text": "The stigmas are pulled from each flower the same day. In La Mancha the job is called la monda."
    },
    {
     "title": "Drying",
-    "text": "Threads lose about four fifths of their fresh weight, air dried in Kashmir or toasted over low heat in La Mancha."
+    "text": "Threads lose about four fifths of their fresh weight."
    },
    {
     "title": "Sorting",
-    "text": "Dried threads are graded by how much pale style remains. All-red lots fetch the highest price."
+    "text": "Iranian grades run from all-red sargol and negin to pushal, which keeps some pale style [2]. In Kashmir, mongra is the red tips and lacha keeps the style attached."
    },
    {
     "title": "Testing",
     "text": "Laboratories measure colour, bitterness and aroma by light absorbance under ISO 3632, the international standard [8]."
-   },
-   {
-    "title": "Packing",
-    "text": "Finished saffron is sealed in small tins, jars or boxes, usually a few grams at a time."
    }
   ],
   "by_the_numbers": {
@@ -294,7 +259,7 @@
     "w": 1920,
     "h": 1275,
     "alt": "Men, women and children sit around a table heaped with purple saffron flowers, pulling out the red stigmas by hand",
-    "caption": "A household in Kashmir parts the day's flowers, piling red stigmas beside the spent petals.",
+    "caption": "Parting the day's flowers in a Kashmiri household.",
     "credit": "Salix Oculus",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Zupfen_der_Safranf%C3%A4den.jpg"
@@ -305,7 +270,7 @@
     "w": 1920,
     "h": 1280,
     "alt": "Two people stoop with wicker baskets to pick saffron flowers from red earth, with a low hill and wind turbines behind",
-    "caption": "Picking the saffron rose at Madridejos, Toledo, in the La Mancha growing area, November 2017.",
+    "caption": "Picking the saffron rose at Madridejos, La Mancha, November 2017.",
     "credit": "Gobierno de Castilla-La Mancha",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Recogida_de_la_rosa_del_azafr%C3%A1n_en_Madridejos_(24285586528).jpg"
@@ -314,38 +279,25 @@
  },
  "journey": {
   "paragraphs": [
-   "The oldest clear pictures of saffron gathering are Aegean. Wall paintings at Akrotiri on Thera, buried by a volcanic eruption in the Late Bronze Age, show women picking crocus flowers on a rocky hillside and emptying their baskets before a seated goddess [9]. Genetic work agrees with the frescoes: the cultivated crocus is a triploid form of Crocus cartwrightianus, a wild species of Attica and the islands [1]. How and when it reached Iran and then Kashmir is not documented. Persian tradition and Kashmiri legend both claim it, and neither claim can be dated.",
-   "Written history is firmer. Greek and Roman authors knew saffron as a dye, perfume and seasoning, and praised the crop of Corycus in Cilicia [10][12]. Kalhana's Sanskrit chronicle of Kashmir, finished in 1148 to 1149, counts saffron among the valley's distinctions [11]. Tenth-century geographers recorded it growing at Isfahan and Derbent, and a calendar of 961 lists it as a crop of Muslim Spain [12]. The trade invited fraud. Pliny had already complained that nothing was so often adulterated, and from 1441 the German city of Nuremberg ran a formal saffron inspection that punished offenders with death [12]."
+   "Genetic work places the cultivated crocus's beginnings in the Aegean [1], but how and when it reached Iran and then Kashmir is not documented; Persian tradition and Kashmiri legend both claim it. Greek and Roman authors knew saffron as a dye, perfume and seasoning [10][12], and the trade invited fraud. Pliny complained that nothing was so often adulterated, and from 1441 Nuremberg ran a formal saffron inspection that punished offenders with death [12]."
   ],
   "timeline": [
    {
     "date": "c. 1600 BCE",
     "title": "The saffron gatherers of Akrotiri",
-    "text": "Frescoes in the building known as Xeste 3 at Akrotiri, Thera, show women and girls picking crocus and offering the harvest to a seated goddess. The eruption that buried them is not securely dated [9].",
+    "text": "Frescoes at Akrotiri on Thera show women and girls offering the crocus harvest to a seated goddess. The eruption that buried them is not securely dated [9].",
     "status": "documented"
-   },
-   {
-    "date": "Bronze Age, undated",
-    "title": "A sterile crocus is kept alive",
-    "text": "Two genetic studies conclude that Crocus sativus arose as a triploid of wild Crocus cartwrightianus, probably in Attica, and has been multiplied by dividing corms ever since [1].",
-    "status": "interpretation"
    },
    {
     "date": "1st century CE",
     "title": "Pliny and the Red Sea trade",
-    "text": "Pliny the Elder discusses saffron in his Natural History and singles out Corycus in Cilicia. The Periplus of the Erythraean Sea, a Greek merchant's guide of the same century, lists saffron among goods shipped from Egypt to southern Arabia [10][12].",
-    "status": "documented"
-   },
-   {
-    "date": "10th century",
-    "title": "Fields from Isfahan to Cordoba",
-    "text": "The geographer al-Istakhri records saffron growing at Isfahan and Derbent, and the Calendar of Cordoba of 961 lists it among the crops of Muslim Spain [12].",
+    "text": "Pliny the Elder singles out the saffron of Corycus in Cilicia, and the Periplus of the Erythraean Sea lists saffron among goods shipped from Egypt to southern Arabia [10][12].",
     "status": "documented"
    },
    {
     "date": "Undated",
     "title": "Kashmir's founding stories",
-    "text": "One Kashmiri tradition says a naga, a serpent spirit, gave the first corm to a physician who had cured him near Pampore. Another credits two wandering Sufi holy men of the twelfth century. Neither story has a contemporary record.",
+    "text": "One Kashmiri tradition says a naga, a serpent spirit, gave the first corm to a physician who had cured him near Pampore; another credits two wandering Sufi holy men of the twelfth century. Neither story has a contemporary record.",
     "status": "legend"
    },
    {
@@ -357,25 +309,13 @@
    {
     "date": "1444",
     "title": "Burned with his saffron",
-    "text": "Nuremberg, which ran a formal saffron inspection, burned Jobst Findeker at the stake together with his adulterated stock [12].",
+    "text": "Jobst Findeker is burned at the stake in Nuremberg together with his adulterated saffron [12].",
     "status": "documented"
    },
    {
     "date": "c. 1595",
     "title": "The Mughal record of Pampore",
     "text": "Abu'l-Fazl's Ain-i-Akbari, the survey of Akbar's empire, records about twelve thousand bighas under saffron at Pampore [4].",
-    "status": "documented"
-   },
-   {
-    "date": "1594 to 1768",
-    "title": "Saffron Walden's crop",
-    "text": "The saffron fields around the Essex town of Walden were in full activity when the surveyor John Norden described them in 1594. Cultivation there had ceased by 1768 [12].",
-    "status": "documented"
-   },
-   {
-    "date": "2001 to 2020",
-    "title": "Protected names",
-    "text": "Azafrán de La Mancha is registered as a European protected designation of origin in 2001. FAO lists the Saffron Heritage of Kashmir in 2011 and Gonabad's qanat-fed fields in 2018, and India registers Kashmir Saffron as a geographical indication in 2020 [4][5][6][7].",
     "status": "documented"
    }
   ],
@@ -407,29 +347,20 @@
     ]
    }
   ],
-  "today": "Iran grows more than nine tenths of the world's saffron, most of it in Razavi and South Khorasan, on more than 100,000 hectares; Iranian officials reported a harvest of about 400 tonnes for 2018 to 2019 [2][6]. Afghanistan's Herat province, Kozani in Greece, Taliouine in Morocco, La Mancha and Kashmir supply much of the rest in far smaller amounts. Kashmir's saffron area fell from about 5,700 hectares in the mid 1990s to about 3,700 by 2010, which prompted India's National Saffron Mission that year [3]. The spice travels by air in sealed tins and pouches, and much Iranian saffron is repacked and re-exported by traders abroad."
+  "today": "Iran grows more than nine tenths of the world's saffron, most of it in Razavi and South Khorasan, and Iranian officials reported a harvest of about 400 tonnes for 2018 to 2019 [2][6]. Kashmir's saffron area fell from about 5,700 hectares in the mid 1990s to about 3,700 by 2010 [3]."
  },
  "preservation": {
   "paragraphs": [
-   "Saffron has always been kept like something valuable. In Khorasan whole threads are still tied with cotton into small bunches, the dasteh, the form in which they were long sold [2]. In Kashmir, shops weigh threads into small screw-top boxes and tins. In La Mancha the custom survives in some villages of giving a few threads to an engaged couple as a wish for prosperity, and the designation's rules tell producers to store the toasted spice away from moisture and light [7].",
-   "The enemies are light, moisture, heat and air. Crocin, the pigment, fades in light, dry threads take up water from humid air, and safranal, the main aroma compound, slowly escapes. Modern packing answers each in turn: opaque tins, dark glass or foil, a tight seal and small quantities. La Mancha saffron may be sold only as whole threads, in packs of no more than 100 grams, with moisture below 11 per cent [7]."
+   "In Khorasan whole threads are still tied with cotton into small bunches, the dasteh, the form in which they were long sold [2]. In some villages of La Mancha a few threads are still given to an engaged couple as a wish for prosperity [7]."
   ],
   "facts": [
    {
     "label": "Whole",
-    "value": "Two to three years in an airtight, dark container; the aroma is strongest in the first year"
+    "value": "Two to three years, airtight and dark; the aroma is strongest in the first"
    },
    {
     "label": "Ground",
     "value": "Fades within months and is easily adulterated; grind threads only as needed"
-   },
-   {
-    "label": "Enemies",
-    "value": "Light, humidity, heat and air"
-   },
-   {
-    "label": "Best container",
-    "value": "A small metal tin or dark glass jar with a tight lid, in a cool cupboard"
    },
    {
     "label": "Signs of age",
@@ -442,7 +373,7 @@
    "w": 1920,
    "h": 1280,
    "alt": "A bunch of dried saffron threads, red at the tips and yellow at the base, tied in the middle with red thread",
-   "caption": "A dasteh, the traditional tied bunch of whole dried threads, from Torbat-e Heydarieh in Razavi Khorasan.",
+   "caption": "A dasteh from Torbat-e Heydarieh, Razavi Khorasan.",
    "credit": "Safa Daneshvar",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Saffron-IMG_6644-2.jpg"
@@ -450,8 +381,7 @@
  },
  "flavor": {
   "paragraphs": [
-   "Saffron works on three senses through three compounds. Crocin, a carotenoid that dissolves in water, is the colour: a few threads tint a litre of liquid gold. Picrocrocin is the taste, a clean bitterness. Safranal, formed from picrocrocin as the threads dry, carries most of the aroma, the smell of hay and warm honey [2]. Because drying makes the aroma, the method matters, which is one reason toasted and air-dried saffrons do not smell alike.",
-   "It is a spice of restraint. Used well it is a colour and a background warmth, floral and slightly bitter, that makes rice taste more of itself. Used heavily it turns harsh and bitter. Most traditional recipes for four to six people call for a quarter to half a gram, a generous pinch or two of threads."
+   "A few threads tint a litre of liquid gold, and most traditional recipes for four to six people call for only a quarter to half a gram."
   ],
   "profile": {
    "sweet": 2,
@@ -468,58 +398,42 @@
   "compounds": [
    {
     "name": "Crocin",
-    "note": "The water-soluble carotenoid pigment behind the gold colour"
+    "note": "Water-soluble carotenoid pigment: the gold colour"
    },
    {
     "name": "Picrocrocin",
-    "note": "The source of saffron's clean bitterness, and the parent of safranal"
+    "note": "A clean bitterness, and the parent of safranal [2]"
    },
    {
     "name": "Safranal",
-    "note": "The main aroma compound, formed during drying: hay, honey, a faint metallic note"
+    "note": "The main aroma compound: hay, honey and a faint metallic note"
    }
   ],
-  "in_the_pan": "Saffron gives itself to water, not oil. Crush the threads, steep them in a few spoonfuls of warm water, milk or stock for 15 to 30 minutes, and add the liquid towards the end so the aroma is not boiled away. Dropping threads straight into hot fat wastes colour and can scorch them. Long simmering keeps the colour but thins the scent. Some Iranian cooks grind the threads and let an ice cube melt over the powder, a slow cold steep.",
+  "in_the_pan": "Saffron gives itself to water, not oil: add the steeped liquid towards the end, since long simmering keeps the colour but thins the scent.",
   "pairings": [
    {
     "name": "Rice",
-    "why": "Persian chelow, Kashmiri pulao, Valencian paella and Milanese risotto all use the grain to carry colour and scent evenly"
+    "why": "Chelow, Kashmiri pulao, Valencian paella and Milanese risotto"
    },
    {
     "name": "Chicken",
-    "why": "Mild meat that takes the colour, as in Iranian zereshk polo ba morgh and Castilian pepitoria"
+    "why": "Iranian zereshk polo ba morgh and Castilian pepitoria"
    },
    {
     "name": "Milk",
-    "why": "Milk and cream hold the aroma in Indian kheer and phirni and in Persian saffron ice cream"
+    "why": "Indian kheer and phirni, and Persian saffron ice cream"
    },
    {
     "name": "Almonds",
-    "why": "Slivered into Kashmiri kahwa, scattered over sholeh zard, ground into pepitoria sauce"
-   },
-   {
-    "name": "Cardamom",
-    "why": "The standing partner in kahwa and in milk sweets across Iran and the Indian subcontinent"
-   },
-   {
-    "name": "Rose water",
-    "why": "Paired with saffron in Persian sweets such as sholeh zard and bastani"
+    "why": "Slivered into kahwa, pounded into pepitoria"
    },
    {
     "name": "Barberries",
-    "why": "Their sourness cuts the richness of buttered saffron rice in Iran"
+    "why": "Their sourness cuts buttered saffron rice in Iran"
    },
    {
     "name": "Fish",
-    "why": "Saffron scents the broth of Marseille's bouillabaisse and many Spanish fish stews"
-   },
-   {
-    "name": "Garlic",
-    "why": "Pounded with saffron for rouille in Provence and for the picada that finishes Spanish braises"
-   },
-   {
-    "name": "Butter",
-    "why": "Carries the colour through risotto alla milanese and Swedish saffron buns"
+    "why": "Marseille's bouillabaisse and Spanish fish stews"
    }
   ],
   "cuisines": [
@@ -540,7 +454,7 @@
    "region": "Kashmir valley, India",
    "course": "Drink",
    "kind": "traditional",
-   "background": "Kahwa is the Kashmir valley's green tea, brewed with whole spices and traditionally kept hot in a samovar, a metal urn with a charcoal chimney. It is offered to guests and drunk through the cold months.",
+   "background": "The Kashmir valley's green tea, brewed with whole spices, kept hot in a charcoal samovar and offered to guests through the cold months.",
    "role": "A few threads give the pale tea a gold tint and its top note of hay and honey.",
    "ingredients": [
     "Green tea leaves",
@@ -550,7 +464,7 @@
     "Almonds",
     "Sugar or honey"
    ],
-   "technique": "Simmer the spices in water, steep the tea briefly off the boil, strain over slivered almonds and finish with steeped saffron.",
+   "technique": "Simmer the spices, steep the tea off the boil and finish with steeped saffron over slivered almonds.",
    "image": {
     "file": "Kashmiri Kahwa 2.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Kashmiri_Kahwa_2.jpg/1920px-Kashmiri_Kahwa_2.jpg",
@@ -568,8 +482,8 @@
    "region": "Iran",
    "course": "Savory",
    "kind": "traditional",
-   "background": "Steamed rice with barberries and chicken is a standard of Iranian home cooking and of weddings. The barberries come largely from South Khorasan, the same province that grows much of the saffron.",
-   "role": "Saffron colours a portion of the rice and the chicken's braising liquid, and its bitterness balances the sour berries and butter.",
+   "background": "A standard of Iranian home cooking and weddings. The barberries come largely from South Khorasan, the same province that grows much of the saffron.",
+   "role": "Saffron colours part of the rice and the braise, its bitterness balancing the sour berries and butter.",
    "ingredients": [
     "Basmati rice",
     "Chicken",
@@ -578,7 +492,7 @@
     "Onion",
     "Butter"
    ],
-   "technique": "Parboil and steam the rice, braise the chicken with onion and saffron, and fold butter-softened barberries and saffron-stained rice over the top.",
+   "technique": "Steam the rice, braise the chicken with onion and saffron, and top with saffron rice and buttered barberries.",
    "image": {
     "file": "Zereshk polo - Riso con crespini.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Zereshk_polo_-_Riso_con_crespini.jpg/1920px-Zereshk_polo_-_Riso_con_crespini.jpg",
@@ -597,7 +511,7 @@
    "region": "Iran",
    "course": "Dessert and baking",
    "kind": "traditional",
-   "background": "Sholeh zard is a loose saffron rice pudding, set in shallow bowls and decorated with cinnamon and nuts. Iranian households cook it in large pots to give away as nazri, food shared to fulfil a vow, especially in Muharram and Ramadan.",
+   "background": "A loose saffron rice pudding decorated with cinnamon and nuts. Iranian households cook it in large pots to give away as nazri, food shared to fulfil a vow, especially in Muharram and Ramadan.",
    "role": "Saffron is the whole point: it gives the pudding its name, zard meaning yellow, and its scent.",
    "ingredients": [
     "Short-grain rice",
@@ -608,7 +522,7 @@
     "Almonds",
     "Cinnamon"
    ],
-   "technique": "Cook the rice in plenty of water until it breaks down, then simmer with sugar, saffron, butter and rose water until thick, and pour into bowls to set.",
+   "technique": "Cook the rice until it breaks down, then simmer with sugar, saffron, butter and rose water until thick.",
    "image": {
     "file": "Shole-zrad-2014.JPG",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Shole-zrad-2014.JPG/1920px-Shole-zrad-2014.JPG",
@@ -626,7 +540,7 @@
    "region": "Castile and La Mancha, Spain",
    "course": "Savory",
    "kind": "traditional",
-   "background": "Pepitoria is an old Castilian way of braising hen or chicken in a sauce thickened with almonds and hard-boiled egg yolk. It is cooked for feast days across central Spain, La Mancha included.",
+   "background": "An old Castilian braise of hen or chicken in a sauce thickened with almonds and hard-boiled egg yolk, cooked for feast days across central Spain.",
    "role": "Toasted saffron, pounded with the almonds, colours the sauce pale gold and gives it depth.",
    "ingredients": [
     "Hen or chicken",
@@ -636,7 +550,7 @@
     "Garlic",
     "White wine"
    ],
-   "technique": "Brown the bird, braise it with onion, wine and stock, then stir in a pounded paste of fried almonds, garlic, egg yolk and saffron to thicken.",
+   "technique": "Braise the browned bird with onion and wine, then thicken the sauce with a paste of fried almonds, garlic, egg yolk and saffron.",
    "image": {
     "file": "Gallina en Pepitoria (Ciriaco).JPG",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gallina_en_Pepitoria_%28Ciriaco%29.JPG/1920px-Gallina_en_Pepitoria_%28Ciriaco%29.JPG",
@@ -665,7 +579,7 @@
     "Saffron",
     "Raisins"
    ],
-   "technique": "Work ground saffron into a soft yeasted milk dough, shape ropes into tight S curls, press a raisin into each coil, glaze with egg and bake hot and fast.",
+   "technique": "Shape saffron yeast dough into tight S curls, press a raisin into each coil, glaze and bake hot and fast.",
    "image": {
     "file": "Lussekatter 1 (316623726).jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lussekatter_1_%28316623726%29.jpg/1920px-Lussekatter_1_%28316623726%29.jpg",
@@ -683,7 +597,7 @@
    "region": "Restaurant kitchens, no single home",
    "course": "Modern",
    "kind": "contemporary",
-   "background": "Panna cotta is a set cream from Piedmont in northern Italy. Scenting it with saffron is a recent restaurant habit with no single author, borrowing the pairing of saffron and dairy from Persian and Indian sweets.",
+   "background": "Panna cotta is a set cream from Piedmont; scenting it with saffron is a recent restaurant habit that borrows the saffron and dairy pairing of Persian and Indian sweets.",
    "role": "Steeped in the warm cream, saffron supplies colour and a savoury, honeyed bitterness against the sugar.",
    "ingredients": [
     "Cream",
@@ -692,7 +606,7 @@
     "Gelatine",
     "Saffron"
    ],
-   "technique": "Warm cream and milk with sugar and crushed saffron, steep for 20 minutes, dissolve the softened gelatine in it, and chill in moulds until just set.",
+   "technique": "Steep crushed saffron in warm sweetened cream and milk, dissolve gelatine in it and chill until just set.",
    "image": null
   }
  ],
@@ -701,7 +615,7 @@
    "title": "Kashmiri kahwa",
    "origin": "Kashmir valley, India",
    "kind": "traditional",
-   "intro": "The saffron tea of the Kashmir valley, light, fragrant and drunk without milk. It shows what a few threads can do.",
+   "intro": "Light, fragrant and drunk without milk, it shows what a few threads can do.",
    "serves": "4",
    "time": "15 minutes",
    "ingredients": [
@@ -720,13 +634,13 @@
     "Divide the almonds between four cups. Strain the tea over them.",
     "Stir in the saffron with its liquid, sweeten to taste and serve at once."
    ],
-   "note": "A few dried rose petals may be simmered with the spices."
+   "note": ""
   },
   "adventurous": {
    "title": "Zereshk polo ba morgh",
    "origin": "Iran",
    "kind": "traditional",
-   "intro": "Saffron rice with barberries and braised chicken, a centrepiece of Iranian family tables. The rice is parboiled, then steamed so that every grain stays separate.",
+   "intro": "The rice is parboiled, then steamed so that every grain stays separate.",
    "serves": "4",
    "time": "1 hour 45 minutes, plus 30 minutes soaking",
    "ingredients": [
@@ -757,15 +671,12 @@
   "tips": [
    "Buy whole threads, not powder, and look for deep red threads that flare at one end, with little or no yellow.",
    "Crush threads in a mortar with a pinch of sugar or salt before steeping. The grit helps grind them fine.",
-   "Steep in warm, not boiling, liquid for at least 15 minutes, and add the liquid and threads together.",
    "Check a new batch in water. Real threads release a yellow-gold colour gradually and stay red themselves; dyed fibres bleed red at once and turn pale."
   ],
   "substitutions": [
-   "There is no real substitute for the aroma. Turmeric gives a yellow colour and its own earthy flavour, which makes a different dish.",
-   "Safflower petals, sometimes sold as saffron to travellers, colour food weakly and add almost no flavour.",
-   "If saffron is out of reach, it is more honest to leave it out than to imitate it."
+   "There is no real substitute: turmeric and safflower give colour but not saffron's aroma, and it is more honest to leave saffron out than to imitate it."
   ],
-  "storage": "Keep threads in their tin or a small dark jar, tightly closed, in a cool dry cupboard away from the stove. Take out only what you need so the rest stays dry.",
+  "storage": "Keep threads tightly closed in their tin or a small dark jar, away from the stove.",
   "related": [
    "Cardamom",
    "Turmeric",

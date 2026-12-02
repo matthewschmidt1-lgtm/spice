@@ -5,7 +5,7 @@
   "w": 1920,
   "h": 1440,
   "alt": "A heap of dried green cardamom pods filling the frame, each pale green husk marked with fine ribs running from stalk end to tip.",
-  "caption": "Cured green cardamom pods from India, close enough to see the ribs that run the length of each husk.",
+  "caption": "Cured green cardamom pods, close enough to see the ribs along each husk.",
   "credit": "Libreravi",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Green_Elaichi_from_India.jpg"
@@ -16,7 +16,7 @@
   "w": 1920,
   "h": 1409,
   "alt": "Cardamom capsules on a black background: three whole ribbed pods, two split open to show rows of reddish brown seeds packed inside, an empty husk and a small pile of loose seeds, with a one centimetre scale bar.",
-  "caption": "Whole capsules, split capsules and loose seeds of Elettaria cardamomum. The papery husk has three chambers, and the flavour is in the seeds.",
+  "caption": "Whole and split capsules and loose seeds of Elettaria cardamomum.",
   "credit": "Didier Descouens",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Elettaria_cardamomum_Capsules_and_seeds.jpg"
@@ -31,7 +31,7 @@
  "aroma_words": [
   {
    "word": "Eucalyptus",
-   "explain": "The first thing you notice is a cool, clean rush, like crushing a eucalyptus leaf between your fingers. It comes from 1,8-cineole, the same compound that scents eucalyptus leaves.",
+   "explain": "A cool, clean rush, like a crushed eucalyptus leaf, from 1,8-cineole, the same compound that scents eucalyptus.",
    "tone": "#7FA08C",
    "image": {
     "file": "Eucalyptus with Macro Lens (2359074041).jpg",
@@ -39,7 +39,7 @@
     "w": 1920,
     "h": 1440,
     "alt": "Round, grey green eucalyptus leaves stacked along a stem, seen close up with sunlight showing the veins.",
-    "caption": "Round young eucalyptus leaves in close-up. Their cool scent comes from the same compound that leads in cardamom.",
+    "caption": "Round young eucalyptus leaves in close-up.",
     "credit": "Nick Ares",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Eucalyptus_with_Macro_Lens_(2359074041).jpg"
@@ -47,7 +47,7 @@
   },
   {
    "word": "Lemon peel",
-   "explain": "Behind the coolness is a bright note like the zest of a lemon, the fragrant skin and not the sour juice. Limonene, a compound found in citrus peel, is part of the oil in cardamom seeds.",
+   "explain": "A bright note like lemon zest rather than juice, from limonene, a compound of citrus peel that is also in cardamom's oil.",
    "tone": "#E0B92E",
    "image": {
     "file": "Lemon zest.jpg",
@@ -55,7 +55,7 @@
     "w": 1920,
     "h": 1440,
     "alt": "A small white bowl holding a loose pile of finely grated yellow lemon zest.",
-    "caption": "Freshly grated lemon zest, the fragrant outer skin of the fruit.",
+    "caption": "Freshly grated lemon zest.",
     "credit": "Rebecca Siegel",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lemon_zest.jpg"
@@ -63,7 +63,7 @@
   },
   {
    "word": "Floral",
-   "explain": "A soft, flowery note arrives a moment after the coolness, a little like lavender. It comes from linalool and linalyl acetate, which lavender flowers also make.",
+   "explain": "A soft, lavender like note that arrives a moment later, from linalool and linalyl acetate, which lavender flowers also make.",
    "tone": "#7A5FB0",
    "image": {
     "file": "Lavendelblüte-20220619-RM-160923.jpg",
@@ -79,7 +79,7 @@
   },
   {
    "word": "Sweet",
-   "explain": "Cardamom smells sweet even though there is no sugar in it. The main compound in its oil, alpha-terpinyl acetate, has a gentle sweetness, which is why the spice feels so at home in buns and milk puddings.",
+   "explain": "It smells sweet even though there is no sugar in it, thanks to alpha-terpinyl acetate, the main compound in its oil.",
    "tone": "#C98A3A",
    "image": {
     "file": "One layer of cardamom buns on grate.jpg",
@@ -87,7 +87,7 @@
     "w": 1920,
     "h": 1280,
     "alt": "Rows of golden, knotted cardamom buns sprinkled with sugar, cooling on a steel rack on a checked tablecloth.",
-    "caption": "Newly baked cardamom buns cooling on a rack in Tuntorp, Lysekil Municipality, Sweden.",
+    "caption": "Newly baked cardamom buns in Tuntorp, Sweden.",
     "credit": "W.carter",
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:One_layer_of_cardamom_buns_on_grate.jpg"
@@ -95,7 +95,7 @@
   },
   {
    "word": "Piney",
-   "explain": "Sniff a freshly cracked pod and there is a faint whiff of pine needles and sap. Small amounts of pinene and sabinene, compounds that conifer trees also make, give cardamom this green, resinous edge.",
+   "explain": "A faint whiff of pine needles and sap in a freshly cracked pod, from small amounts of pinene and sabinene, which conifers also make.",
    "tone": "#3F6B4F",
    "image": {
     "file": "Pine needles close-up (Unsplash).jpg",
@@ -111,59 +111,51 @@
   }
  ],
  "portrait": {
-  "aroma": "Cool and penetrating at first, with eucalyptus and lemon peel. A sweet, floral note follows a moment later and stays.",
-  "taste": "Sweet and warming at the start, then cooling and camphor like, with a faint bitterness. There is no chilli heat, and the clean finish lingers on the breath.",
-  "texture": "The pod is a dry, papery, ribbed husk that is too tough to enjoy chewing, and the seeds inside are small, hard, dark and slightly sticky. Crushed, the seeds become a coarse, oily grit that melts away into dough, milk or coffee.",
-  "character": "A lifting spice that brings freshness to rich, sweet and milky foods and sits lightly above heavier spices.",
+  "aroma": "Cool and penetrating first; the sweet, floral note is the one that stays.",
+  "taste": "Sweet and warming, then cool and camphor like, with a faint bitterness and a clean finish that lingers.",
+  "texture": "A papery, ribbed husk around small, hard, slightly sticky seeds that crush to a coarse, oily grit.",
+  "character": "A lifting spice for rich, sweet and milky foods.",
   "associations": [
    "Coffee",
    "Warm milk",
    "Sweet buns",
-   "Rice pudding",
-   "Black tea",
-   "Lemon peel"
+   "Black tea"
   ]
  },
  "life": [
   {
    "state": "Whole pod",
-   "how": "Kept closed in its husk until needed",
-   "text": "A closed pod smells only faintly, because the husk seals the oil inside the seeds. That is why whole pods keep their character for about a year.",
+   "how": "Kept closed until needed",
+   "text": "A closed pod smells only faintly, because the husk seals the oil inside the seeds.",
    "image": {
     "file": "Green Cardamom Pods.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Green_Cardamom_Pods.jpg/1920px-Green_Cardamom_Pods.jpg",
     "w": 1920,
     "h": 1920,
     "alt": "A handful of whole green cardamom pods lying in the bottom of a round, mottled green stone bowl, seen from above.",
-    "caption": "Whole dried green cardamom pods from Tamil Nadu, India, in a stone bowl.",
+    "caption": "Whole green cardamom pods from Tamil Nadu.",
     "credit": "Misterneedlemouse",
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Green_Cardamom_Pods.jpg"
    }
   },
   {
-   "state": "Cracked pod",
-   "how": "Bruised and dropped into hot ghee, rice, milk or tea",
-   "text": "Cracking the husk lets hot fat or liquid reach the seeds. In ghee the aroma rushes out within half a minute, while in milk, stock or rice it comes out slowly and stays gentle and rounded.",
-   "image": null
-  },
-  {
    "state": "Seeds, freshly ground",
-   "how": "Shaken from the pod and crushed in a mortar just before use",
-   "text": "This is cardamom at its strongest: cool, lemony and floral all at once. The smell fades fast once the seeds are broken, so crush only what you need.",
+   "how": "Crushed in a mortar just before use",
+   "text": "Cardamom at its strongest: cool, lemony and floral all at once.",
    "image": null
   },
   {
    "state": "Ready ground",
-   "how": "Bought as powder and spooned from a jar",
-   "text": "Handy for baking, but the bright top notes fade within weeks of grinding. What is left is milder, sweeter and a little dusty.",
+   "how": "Bought as powder",
+   "text": "Handy for baking, but the bright top notes fade within weeks of grinding, leaving something milder, sweeter and a little dusty.",
    "image": {
     "file": "Bags of cardamom in Nablus 039 - Aug 2011.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bags_of_cardamom_in_Nablus_039_-_Aug_2011.jpg/1920px-Bags_of_cardamom_in_Nablus_039_-_Aug_2011.jpg",
     "w": 1920,
     "h": 1278,
     "alt": "Clear plastic bags packed tight with pale grey green ground cardamom, each labelled by hand in Arabic, stacked in a shop.",
-    "caption": "Bags of cardamom, labelled hal in Arabic, in a spice shop in the old city of Nablus, West Bank, in August 2011.",
+    "caption": "Bags of cardamom, labelled hal in Arabic, in a spice shop in Nablus, 2011.",
     "credit": "Guillaume Paumier",
     "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bags_of_cardamom_in_Nablus_039_-_Aug_2011.jpg"

@@ -5,7 +5,7 @@
   "w": 1920,
   "h": 1275,
   "alt": "Extreme close-up of a mound of ground turmeric, each orange-yellow grain of powder visible against a soft golden blur",
-  "caption": "Ground turmeric in a focus-stacked macro photograph, close enough to see the single grains of powder.",
+  "caption": "Ground turmeric in a focus-stacked macro photograph.",
   "credit": "Diego Delso",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:C%C3%BArcuma_(Curcuma_longa)_molida,_2020-06-23,_DD_16-24_FS.jpg"
@@ -16,7 +16,7 @@
   "w": 1920,
   "h": 791,
   "alt": "A knobbly brown fresh turmeric rhizome with three cut slices showing bright orange flesh, beside a heap of orange-yellow powder on white",
-  "caption": "A fresh turmeric rhizome sliced to show its orange flesh, beside a heap of the ground spice.",
+  "caption": "A fresh rhizome sliced to show its orange flesh, beside ground turmeric.",
   "credit": "Simon A. Eugster",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg"
@@ -31,7 +31,7 @@
  "aroma_words": [
   {
    "word": "Earthy",
-   "explain": "Like a garden bed after rain, or a root just pulled from the ground. Turmeric grows underground, and the oils that give it most of its smell, the turmerones, carry that scent of soil.",
+   "explain": "Soil after rain, carried by the turmerones, the oils behind most of its smell.",
    "tone": "#6B4A2B",
    "image": {
     "file": "Soil Health NR 05 (39071904661).jpg",
@@ -39,7 +39,7 @@
     "w": 1920,
     "h": 1272,
     "alt": "Two cupped hands holding a mound of crumbly brown soil, with green crop leaves blurred behind",
-    "caption": "A handful of crumbly field soil, photographed for the USDA Natural Resources Conservation Service in Montana.",
+    "caption": "A handful of crumbly field soil in Montana.",
     "credit": "USDA NRCS Montana",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_05_(39071904661).jpg"
@@ -47,7 +47,7 @@
   },
   {
    "word": "Woody",
-   "explain": "Dry and warm, like pencil shavings or a freshly planed board. You notice it most in the dried spice, once the juiciness of the fresh root has gone.",
+   "explain": "Dry and warm like pencil shavings, strongest in the dried spice.",
    "tone": "#B08A5A",
    "image": {
     "file": "Germany Plane-with-wood-shavings-01.jpg",
@@ -63,7 +63,7 @@
   },
   {
    "word": "Mustard-like",
-   "explain": "A dry, slightly sharp warmth, a little like opening a jar of mustard seeds. It comes from the same turmerone oils that smell earthy.",
+   "explain": "The dry, slightly sharp warmth of a jar of mustard seeds, from the same turmerones.",
    "tone": "#A8701C",
    "image": {
     "file": "Mustard Seeds (Sarson) (49696132737).jpg",
@@ -79,7 +79,7 @@
   },
   {
    "word": "Gingery",
-   "explain": "Turmeric is a cousin of ginger, and the two share an aroma compound called zingiberene. Scratch a fresh root and you get a softer version of ginger's bright, warm smell.",
+   "explain": "A softer echo of ginger, from zingiberene, a compound the two cousins share.",
    "tone": "#D9B36A",
    "image": {
     "file": "Ginger on Light Board.jpg",
@@ -95,7 +95,7 @@
   },
   {
    "word": "Orange peel",
-   "explain": "Fresh turmeric has a bright, lightly sweet top note, somewhere between orange zest and raw carrot. Drying fades it, so look for it in the fresh root.",
+   "explain": "A sweet top note between orange zest and raw carrot, found in the fresh root and lost in drying.",
    "tone": "#E07B1A",
    "image": {
     "file": "Orange peel.jpg",
@@ -103,7 +103,7 @@
     "w": 1920,
     "h": 1440,
     "alt": "A peeled orange beside a strip of its bright orange peel, the oil pores visible on the skin",
-    "caption": "Fresh orange peel, with the oil pores that hold its scent.",
+    "caption": "Orange peel, with the oil pores that hold its scent.",
     "credit": "DENker",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Orange_peel.jpg"
@@ -111,16 +111,14 @@
   }
  ],
  "portrait": {
-  "aroma": "Earthy and woody first, with a dry warmth that recalls mustard seed. The fresh rhizome is brighter, with ginger, raw carrot and a little orange peel.",
-  "taste": "Mildly bitter and peppery, with a musky depth and a gentle warmth. It is never hot, and too much of it makes a dish harsh.",
-  "texture": "Fresh, it is crisp and juicy like a small carrot, and dried whole it is a hard finger that snaps cleanly. Ground, it is a fine, soft powder that tastes chalky raw and melts into hot oil.",
-  "character": "A quiet background spice that gives a dish its colour and a steady, earthy base for brighter flavours to stand on.",
+  "aroma": "Earthy and woody when dried; brighter and gingery when fresh.",
+  "taste": "Mildly bitter and peppery with a musky depth, never hot, but harsh in excess.",
+  "texture": "Crisp and juicy fresh, a hard finger that snaps when dried, and ground, a fine powder that tastes chalky until it meets hot oil.",
+  "character": "A quiet background spice: it gives a dish its colour and an earthy base for brighter flavours.",
   "associations": [
    "Yellow rice",
    "Dal",
    "Yellow mustard",
-   "Fresh ginger",
-   "Raw carrot",
    "Curry powder"
   ]
  },
@@ -128,14 +126,14 @@
   {
    "state": "Fresh",
    "how": "Peeled, then grated or pounded",
-   "text": "Juicy and bright, with a carrot-like sweetness, a gingery bite and a hint of orange peel. This is the turmeric of Southeast Asian curry pastes, marinades and pressed drinks.",
+   "text": "Juicy and bright, with a carrot-like sweetness and a gingery bite.",
    "image": {
     "file": "Flickr - cyclonebill - Gurkemeje, korianderrod og citrongræs.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Flickr_-_cyclonebill_-_Gurkemeje%2C_korianderrod_og_citrongr%C3%A6s.jpg/1920px-Flickr_-_cyclonebill_-_Gurkemeje%2C_korianderrod_og_citrongr%C3%A6s.jpg",
     "w": 1920,
     "h": 1275,
     "alt": "A short piece of fresh turmeric with vivid orange flesh beside a coriander root and a stalk of lemongrass on a dark board",
-    "caption": "Fresh turmeric with coriander root and lemongrass, ready to be pounded into a spice paste.",
+    "caption": "Fresh turmeric with coriander root and lemongrass, for a spice paste.",
     "credit": "cyclonebill",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Gurkemeje,_korianderrod_og_citrongr%C3%A6s.jpg"
@@ -143,15 +141,15 @@
   },
   {
    "state": "Dried and ground",
-   "how": "Boiled, sun dried and milled to powder",
-   "text": "Deeper, muskier and more bitter than the fresh root, with the earthy and woody notes in front. Smelled straight from the jar it is dry and a little dusty.",
+   "how": "Boiled, sun dried and milled",
+   "text": "Deeper, muskier and more bitter, smelling dry and a little dusty from the jar.",
    "image": {
     "file": "Turmeric (Haldi) (49696132012).jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Turmeric_%28Haldi%29_%2849696132012%29.jpg/1920px-Turmeric_%28Haldi%29_%2849696132012%29.jpg",
     "w": 1920,
     "h": 1080,
     "alt": "Ground turmeric filling the frame, a soft orange-yellow powder with small clumps and ridges",
-    "caption": "Ground turmeric, haldi, with the soft clumps of a freshly opened batch.",
+    "caption": "Ground turmeric, haldi, from a freshly opened batch.",
     "credit": "Ajay Suresh",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Turmeric_(Haldi)_(49696132012).jpg"
@@ -159,15 +157,15 @@
   },
   {
    "state": "Bloomed in oil",
-   "how": "Stirred into hot oil for a few seconds",
-   "text": "The colour dissolves into the fat and the raw, chalky edge cooks away, leaving a rounder, warmer smell. Keep the heat moderate, because it scorches fast and turns bitter.",
+   "how": "Stirred into hot oil",
+   "text": "The colour floods into the fat and the chalky edge cooks away, but keep the heat moderate: it scorches fast.",
    "image": {
     "file": "Turmeric and oil - Cha Ca La Vong.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Turmeric_and_oil_-_Cha_Ca_La_Vong.jpg/1920px-Turmeric_and_oil_-_Cha_Ca_La_Vong.jpg",
     "w": 1920,
     "h": 1285,
     "alt": "A metal pan of hot oil stained deep yellow-orange by turmeric, with pieces of fish, dill and spring onion",
-    "caption": "Oil turned yellow by turmeric in the pan at the Cha Ca La Vong restaurant, Hanoi.",
+    "caption": "Oil turned yellow by turmeric at the Cha Ca La Vong restaurant, Hanoi.",
     "credit": "avlxyz",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Turmeric_and_oil_-_Cha_Ca_La_Vong.jpg"
@@ -175,25 +173,19 @@
   },
   {
    "state": "Simmered",
-   "how": "Cooked long in dal, stew or curry",
-   "text": "The flavour softens and settles into the background while the colour stays. You notice it less as a smell of its own and more as a gentle earthiness under everything else.",
+   "how": "Cooked long in dal or curry",
+   "text": "The flavour settles into a gentle earthiness under everything else while the colour stays.",
    "image": {
     "file": "Yellow Dal Tadka - The Indismart Hotel - Salt Lake City - Kolkata 2023-08-13 3308.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Yellow_Dal_Tadka_-_The_Indismart_Hotel_-_Salt_Lake_City_-_Kolkata_2023-08-13_3308.jpg/1920px-Yellow_Dal_Tadka_-_The_Indismart_Hotel_-_Salt_Lake_City_-_Kolkata_2023-08-13_3308.jpg",
     "w": 1920,
     "h": 1280,
     "alt": "A steel serving dish of thick yellow lentil dal flecked with chopped coriander leaves",
-    "caption": "Yellow dal tadka, lentils simmered with turmeric, served in Kolkata.",
+    "caption": "Dal tadka, lentils simmered with turmeric, in Kolkata.",
     "credit": "Biswarup Ganguly",
     "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Yellow_Dal_Tadka_-_The_Indismart_Hotel_-_Salt_Lake_City_-_Kolkata_2023-08-13_3308.jpg"
    }
-  },
-  {
-   "state": "Raw powder",
-   "how": "Sprinkled in at the end, uncooked",
-   "text": "Chalky and a little harsh, because the powder has not met hot fat. Most cooks avoid it and fry the spice first.",
-   "image": null
   }
  ],
  "family": "earthy-woody"

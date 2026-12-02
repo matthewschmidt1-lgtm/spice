@@ -138,12 +138,6 @@ def figure(im, cls="", sizes="100vw", lazy=True, caption=True, where=""):
     return '<figure class="fig %s" data-reveal>%s%s</figure>' % (cls, img_tag(im, sizes, lazy), cap)
 
 
-def stamp(kind, slug, title, href):
-    """A 'keep in my passport' toggle. Hidden until spice.js confirms it can save on this device."""
-    return ('<button type="button" class="stamp" data-stamp="%s:%s" data-title="%s" data-kind="%s" data-href="%s" hidden>'
-            'Keep in my passport</button>') % (e(kind.lower()), e(slug), e(clean(title)), e(kind), e(href))
-
-
 def facts(items, cls=""):
     rows = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (e(clean(f.get("label"))), t(f.get("value")))
                    for f in (items or []) if f)
@@ -273,7 +267,7 @@ def shell(title, desc, body, root="", page="", accent=None, og=None, scripts=(),
       <p class="foot-line">%(tagline)s</p>
     </div>
     <nav aria-label="Footer">
-      <a href="%(root)sindex.html">Home</a>%(nav)s<a href="%(root)spassport.html">Your passport</a><a href="%(root)scredits.html">Sources and credits</a>
+      <a href="%(root)sindex.html">Home</a>%(nav)s<a href="%(root)scredits.html">Sources and credits</a>
     </nav>
     <p class="foot-note">A spice is more than an ingredient. It carries the story of a place, the people who grow it, and the traditions that bring it to the table.</p>
   </div>
@@ -519,7 +513,7 @@ def serves_label(v):
     return v if v.lower().startswith(("makes", "serves")) else "Serves " + v
 
 
-def recipe_html(r, rid, label, extra=""):
+def recipe_html(r, rid, label):
     if not r:
         return ""
     kind = (r.get("kind") or "traditional").lower()
@@ -531,7 +525,6 @@ def recipe_html(r, rid, label, extra=""):
   <h3>%s</h3>
   <p class="recipe-meta"><span>%s</span><span>%s</span><span>%s</span><span>%s</span></p>
   <p class="recipe-intro">%s</p>
-  %s
   <div class="recipe-cols">
     <div><h4>Ingredients</h4><ul class="ingredients">%s</ul></div>
     <div><h4>Method</h4><ol class="method">%s</ol></div>
@@ -539,7 +532,7 @@ def recipe_html(r, rid, label, extra=""):
   %s
 </article>""" % (rid, label, e(clean(r.get("title"))), e(clean(r.get("origin"))),
                  "Traditional preparation" if kind == "traditional" else "An adaptation",
-                 e(serves_label(r.get("serves"))), e(clean(r.get("time"))), t(r.get("intro")), extra, ings, steps, note)
+                 e(serves_label(r.get("serves"))), e(clean(r.get("time"))), t(r.get("intro")), ings, steps, note)
 
 
 def character_dl(s):
@@ -601,23 +594,22 @@ def spice_page(s, spices, all_names):
       <div><dt>Part used</dt><dd>%s</dd></div>
       <div><dt>Origin <span class="status status-%s">%s</span></dt><dd>%s<small>%s</small></dd></div>
     </dl>
-    %s
   </aside>
 </section>""" % (e(clean(s.get("tagline"))), paras(s.get("intro")), character_dl(s), figure(s.get("botanical_plate"), "plate", "(min-width: 900px) 32vw, 90vw", where=w),
                  e(s.get("botanical")), e(s.get("family")), t(s.get("part_used")),
                  "documented" if cert == "established" else "interpretation",
                  "Historically established" if cert == "established" else "Debated",
-                 t(origin.get("label")), t(origin.get("note")), stamp("Spice", slug, name, "spices/%s.html" % slug)))
+                 t(origin.get("label")), t(origin.get("note"))))
 
     b.append(portrait_block(s, w))
 
     # the five stage strip
     b.append("""<nav class="stages wrap" aria-label="The journey of %s" data-reveal>
-  <a href="#land"><span>I</span><b>The land</b><i>Where it grows</i></a>
-  <a href="#cultivation"><span>II</span><b>The harvest</b><i>How it is raised and gathered</i></a>
-  <a href="#craft"><span>III</span><b>The craft</b><i>How it is prepared</i></a>
-  <a href="#journey"><span>IV</span><b>The trade</b><i>How it travels</i></a>
-  <a href="#food"><span>V</span><b>The kitchen</b><i>How it becomes food</i></a>
+  <a href="#land"><span>I</span><b>The land</b></a>
+  <a href="#cultivation"><span>II</span><b>The harvest</b></a>
+  <a href="#craft"><span>III</span><b>The craft</b></a>
+  <a href="#journey"><span>IV</span><b>The trade</b></a>
+  <a href="#food"><span>V</span><b>The kitchen</b></a>
 </nav>""" % e(name))
 
     # 02 land
@@ -721,12 +713,13 @@ def spice_page(s, spices, all_names):
     <div class="split-text">
       %s
       <div class="prose">%s</div>
+      %s
     </div>
-    <div class="split-img">%s%s</div>
+    <div class="split-img">%s</div>
   </div>
 </section>""" % (chapter_head(6, "preservation", "Packaging &amp; Preservation"), paras(pres.get("paragraphs")),
-                 figure(pimg, "", "(min-width: 900px) 42vw, 100vw", where=w) if pimg else "",
-                 facts(pres.get("facts"), "facts-box")))
+                 facts(pres.get("facts"), "facts-box"),
+                 figure(pimg, "", "(min-width: 900px) 42vw, 100vw", where=w) if pimg else ""))
 
     # 07 flavor
     comps = "".join("<li><b>%s</b><span>%s</span></li>" % (e(clean(c.get("name"))), t(c.get("note")))
@@ -738,7 +731,7 @@ def spice_page(s, spices, all_names):
   <div class="wrap">
     %s
     <div class="flavor-grid">
-      <div class="wheel-wrap" data-reveal>%s<p class="wheel-note">How strongly each quality shows in ordinary cooking, from none at the centre to dominant at the rim. An editorial judgement from tasting notes and the sources below, not a laboratory measurement.</p></div>
+      <div class="wheel-wrap" data-reveal>%s<p class="wheel-note">How strongly each quality shows in ordinary cooking, from none at the centre to dominant at the rim: an editorial judgement from tasting notes and the sources below, not a laboratory measurement.</p></div>
       <div>
         <div class="prose">%s</div>
         <h3 class="minor">What you are smelling</h3>
@@ -784,7 +777,7 @@ def spice_page(s, spices, all_names):
     %s
     <div class="dishes">%s</div>
   </div>
-</section>""" % (chapter_head(8, "food", "The Food", "What you can make with %s" % name.lower()), "".join(dishes)))
+</section>""" % (chapter_head(8, "food", "The Food"), "".join(dishes)))
 
     # 09 kitchen
     tips = "".join("<li>%s</li>" % t(x) for x in kit.get("tips") or [])
@@ -805,10 +798,8 @@ def spice_page(s, spices, all_names):
     <p class="related"><span>Worth meeting next</span>%s</p>
   </div>
 </section>""" % (chapter_head(9, "kitchen", "Bring It Into Your Kitchen"),
-                 recipe_html(kit.get("simple"), "recipe-simple", "A place to begin",
-                             stamp("Recipe", slug + "-simple", g(kit, "simple.title", ""), "spices/%s.html#recipe-simple" % slug)),
-                 recipe_html(kit.get("adventurous"), "recipe-adventurous", "When you are ready for more",
-                             stamp("Recipe", slug + "-adventurous", g(kit, "adventurous.title", ""), "spices/%s.html#recipe-adventurous" % slug)),
+                 recipe_html(kit.get("simple"), "recipe-simple", "A place to begin"),
+                 recipe_html(kit.get("adventurous"), "recipe-adventurous", "When you are ready for more"),
                  tips, subs, t(kit.get("storage")), " ".join(rel)))
 
     srcs = "".join('<li id="src-%s">%s%s</li>' % (
@@ -1165,7 +1156,6 @@ def note_page(x, data_by):
     <h2 class="minor">Find it in</h2><ul class="plain">%s</ul>
     <p class="in-prep">A field note. Full chapters on %s are in preparation, and will be added only when they can be told as completely as the first six.</p>
     <p class="more"><a class="link" href="../map.html#spice=%s">See %s on the map</a> <a class="link" href="../flavor.html#spice=%s">Explore its pairings</a></p>
-    %s
   </div>
 </article>""" % (figure(x.get("image"), "plate", "(min-width: 900px) 36vw, 90vw", where="notes/" + x["slug"]),
                  e(x.get("category")), e(x["name"]), e(x.get("botanical")), t(x.get("summary")), e(x.get("family")),
@@ -1174,8 +1164,7 @@ def note_page(x, data_by):
                  e(", ".join(f.title() for f in x.get("flavors") or [])), prods,
                  e(clean(", ".join(x.get("pairings") or []))),
                  "".join("<li><b>%s</b>, %s</li>" % (e(clean(q.get("name"))), e(clean(q.get("region")))) for q in x.get("dishes") or []),
-                 e(x["name"].lower()), e(x["slug"]), e(x["name"].lower()), e(x["slug"]),
-                 stamp("Field note", x["slug"], x["name"], "notes/%s.html" % x["slug"]))
+                 e(x["name"].lower()), e(x["slug"]), e(x["name"].lower()), e(x["slug"]))
     return shell(x["name"], x.get("summary") or x["name"], body, root="../", page="notes/" + x["slug"], hero=False, theme=theme_for(x["slug"]))
 
 
@@ -1232,11 +1221,10 @@ def story_page(x, names):
 </section>
 <div class="story-body">%s</div>
 <p class="story-rel wrap">%s</p>
-<p class="story-keep wrap">%s</p>
 <section class="sources wrap"><h2>Sources</h2><ol>%s</ol></section>
 </article>""" % (img_tag(hero, "100vw", lazy=False), e(x.get("kicker") or "Story"), e(x.get("reading_time") or ""),
                  e(clean(x["title"])), e(clean(x.get("dek"))), credit_line(hero) if hero.get("url") else "",
-                 "\n".join(blocks), rel, stamp("Story", x["slug"], x["title"], "read/%s.html" % x["slug"]), srcs)
+                 "\n".join(blocks), rel, srcs)
     return shell(clean(x["title"]), x.get("dek") or "", body, root="../", page="stories.html", og=hero.get("url"))
 
 
@@ -1265,22 +1253,6 @@ def credits_page():
 </section>""" % "".join(rows)
     return shell("Sources and credits", "How The Spice is researched, and credits for every photograph and illustration.",
                  body, page="credits.html", hero=False)
-
-
-PASSPORT_BLOCK = """  <div class="passport" data-passport hidden>
-        <p class="passport-how" data-passport-empty>Press <b>Keep in my passport</b> on any spice, field note, story or recipe to gather it here.</p>
-    <ul class="passport-list" data-passport-list></ul>
-    <p class="passport-note">Kept on this device only, and cleared with your browser's site data. Nothing is sent anywhere.</p>
-  </div>
-"""
-
-
-def passport_page():
-    body = page_head("", "Your spice passport", "") + """<section class="wrap passport-page">
-%s
-  <noscript><p class="empty">The passport needs JavaScript, because it is kept in your own browser.</p></noscript>
-</section>""" % PASSPORT_BLOCK
-    return shell("Your spice passport", "The spices, stories and recipes you have kept, stored on this device only.", body, page="passport.html", hero=False)
 
 
 def notfound():
@@ -1340,7 +1312,6 @@ def main():
     write("cook.html", cook_page())
     write("stories.html", stories_index(stories))
     write("credits.html", credits_page())
-    write("passport.html", passport_page())
     write("404.html", notfound())
     write("assets/data.js", "window.SPICE=" + json.dumps({"spices": data, "flavors": FLAVORS, "categories": CATEGORIES},
                                                          ensure_ascii=False, separators=(",", ":")) + ";\n")

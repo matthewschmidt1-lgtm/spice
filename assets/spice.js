@@ -145,58 +145,6 @@
     sync();
   }
 
-  // the spice passport: kept in this browser only. If storage is unavailable, nothing is shown.
-  var KEY = 'theSpicePassport';
-  var store = null;
-  try { localStorage.setItem(KEY + '.test', '1'); localStorage.removeItem(KEY + '.test'); store = localStorage; } catch (err) { store = null; }
-  var ROOT = (document.querySelector('.wordmark') || {}).getAttribute ? document.querySelector('.wordmark').getAttribute('href').replace(/index\.html$/, '') : '';
-  function readPass() { try { var v = JSON.parse(store.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (err) { return []; } }
-  function writePass(list) { try { store.setItem(KEY, JSON.stringify(list)); return true; } catch (err) { return false; } }
-  function has(id) { return readPass().some(function (x) { return x.id === id; }); }
-  function paintStamps() {
-    document.querySelectorAll('[data-stamp]').forEach(function (b) {
-      var on = has(b.getAttribute('data-stamp'));
-      b.classList.toggle('on', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.textContent = on ? 'Kept in my passport' : 'Keep in my passport';
-    });
-  }
-  function escH(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function paintPassport() {
-    var box = document.querySelector('[data-passport]');
-    if (!box) return;
-    var list = readPass(), ul = box.querySelector('[data-passport-list]');
-    box.hidden = false;
-    box.querySelector('[data-passport-empty]').hidden = list.length > 0;
-    ul.innerHTML = list.map(function (x) {
-      return '<li><a href="' + escH(ROOT + x.href) + '"><small>' + escH(x.kind) + '</small>' + escH(x.title) + '</a>' +
-        '<button type="button" data-unstamp="' + escH(x.id) + '" aria-label="Remove ' + escH(x.title) + ' from your passport">Remove</button></li>';
-    }).join('');
-  }
-  if (store) {
-    document.querySelectorAll('[data-stamp]').forEach(function (b) {
-      b.hidden = false;
-      b.addEventListener('click', function () {
-        var id = b.getAttribute('data-stamp'), list = readPass();
-        if (has(id)) list = list.filter(function (x) { return x.id !== id; });
-        else list.push({ id: id, title: b.getAttribute('data-title'), kind: b.getAttribute('data-kind'), href: b.getAttribute('data-href') });
-        writePass(list); paintStamps(); paintPassport();
-      });
-    });
-    var pbox = document.querySelector('[data-passport]');
-    if (pbox) pbox.addEventListener('click', function (ev) {
-      var r = ev.target.closest('[data-unstamp]');
-      if (!r) return;
-      var id = r.getAttribute('data-unstamp');
-      writePass(readPass().filter(function (x) { return x.id !== id; }));
-      paintStamps(); paintPassport();
-      var first = pbox.querySelector('[data-unstamp]');
-      if (first) first.focus();
-    });
-    window.addEventListener('storage', function (ev) { if (ev.key === KEY) { paintStamps(); paintPassport(); } });
-    paintStamps(); paintPassport();
-  }
-
   // the sensory opening: each aroma word shows its picture and a short explanation
   document.querySelectorAll('[data-sense]').forEach(function (sec) {
     var layers = sec.querySelectorAll('.sense-layer'), btns = sec.querySelectorAll('[data-word]');

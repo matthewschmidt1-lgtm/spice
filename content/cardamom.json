@@ -9,13 +9,13 @@
  "origin": {
   "label": "Southern Western Ghats, India",
   "certainty": "established",
-  "note": "The plant is native to the wet evergreen forests of the southern Western Ghats, where it is still grown under forest shade. When people first began tending it rather than gathering it wild is not recorded. [1][3]"
+  "note": "Native to the wet evergreen forests of the southern Western Ghats, where it is still grown under forest shade. When people first began tending it rather than gathering it wild is not recorded. [1][3]"
  },
  "tagline": "A forest floor spice raised in mist",
  "accent": "#3F5B2A",
  "intro": [
-  "Green cardamom is the fruit of a tall ginger relative that flowers at its own feet. In the Cardamom Hills of Idukki district, Kerala, the plants stand in the half light under forest trees, and the pods form on stalks that trail across the leaf litter. Pickers work bent double, taking only the capsules that are ready. Malayalam has a word for each stage: elam for the plant, elakka for the pod, elathari for the seed. [1][3]",
-  "For most of its history the spice came out of these hills in small quantities, gathered from forest clearings and sold through the Travancore state depot at Alappuzha. Today it is auctioned electronically at Puttady, and the largest exporter is not India at all but Guatemala, where Q'eqchi' Maya farmers in Alta Verapaz grow it for the coffee pots of the Arabian Peninsula. The same pod perfumes Onam payasam in Kerala and Saturday buns in Stockholm. [1][2]"
+  "Green cardamom is the fruit of a tall ginger relative that flowers at its own feet. In the Cardamom Hills of Idukki district, Kerala, the pods form on stalks that trail across the forest floor, and Malayalam has a word for each stage: elam for the plant, elakka for the pod, elathari for the seed. [1][3]",
+  "The largest exporter today is not India but Guatemala, where Q'eqchi' Maya farmers in Alta Verapaz grow it for the coffee pots of the Arabian Peninsula. The same pod perfumes Onam payasam in Kerala and Saturday buns in Stockholm. [1][2]"
  ],
  "character": {
   "aroma": "Cool and penetrating, with eucalyptus, lemon peel and a sweet floral note that arrives a moment later.",
@@ -28,7 +28,7 @@
   "w": 1920,
   "h": 1270,
   "alt": "Dense clumps of cardamom plants with long, arching green leaves growing beneath the trunks of shade trees, with a small tiled roof house on the slope behind.",
-  "caption": "Cardamom growing under forest shade in the Cardamom Hills of Kerala, photographed in December 1988.",
+  "caption": "Cardamom under forest shade in the Cardamom Hills of Kerala, December 1988.",
   "credit": "Ziegler175",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:KardamomHillsKardamom.jpg"
@@ -39,7 +39,7 @@
   "w": 1462,
   "h": 1915,
   "alt": "Colour lithograph of the cardamom plant showing a leafy shoot, the rhizome with a flowering stalk, and numbered details of the flower, capsule and seeds.",
-  "caption": "Elettaria cardamomum, plate 186 of Köhler's Medizinal-Pflanzen, from the 1890 edition digitised by the Biodiversity Heritage Library.",
+  "caption": "Elettaria cardamomum, plate 186 of Köhler's Medizinal-Pflanzen, 1890 edition.",
   "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler's_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_186)_(8232821584).jpg"
@@ -47,26 +47,13 @@
  "land": {
   "place": "The Cardamom Hills, Idukki, Kerala",
   "paragraphs": [
-   "The Cardamom Hills are the southern Western Ghats at their wettest, a block of ridges and deep valleys along the border between Kerala and Tamil Nadu. The southwest monsoon breaks against them from June to September, the northeast monsoon follows from October, and for much of the year cloud sits in the valleys until mid morning. Cardamom country lies between about 600 and 1,500 metres, around Vandanmedu, Kumily, Kattappana, Nedumkandam and Udumbanchola, where estates run under a thinned canopy of forest trees rather than in open fields. [1][3]",
-   "This was thinly settled forest when the Travancore court issued a proclamation in 1822 to organise cardamom growing here, and much of today's population descends from farming families who climbed up from the Kottayam and Pala lowlands in the twentieth century. They brought the building habits of central Kerala with them: houses with steep clay tiled roofs and deep verandas against the rain, whitewashed Syrian Christian churches on the ridges, small temples and mosques in the bazaars. Among the plants stand the estate curing houses, plain sheds with a chimney. Many pickers are Tamil women who travel up each day from the Cumbum valley below the eastern scarp.",
-   "The crop is sold by auction. At the Spices Board's park in Puttady, near Kumily, and at Bodinayakanur on the Tamil Nadu side, licensed auctioneers put up each lot, a sample is passed along the tables and buyers bid on terminals. On the table, the high ranges eat as the rest of Kerala does, with a few habits of their own: tapioca cooked with beef, puttu with black chickpea curry, appam with a coconut milk stew scented with whole cardamom, and tea from the neighbouring estates of Munnar and Peermade, served with a crushed pod in the glass. [3]"
+   "The Cardamom Hills are the southern Western Ghats at their wettest, on the border between Kerala and Tamil Nadu, with two monsoons and, for much of the year, cloud in the valleys until mid morning. Cardamom grows between about 600 and 1,500 metres, around Vandanmedu, Kumily, Kattappana and Udumbanchola, under a thinned forest canopy. [1][3]",
+   "The Travancore court organised cardamom growing here by proclamation in 1822, and much of today's population descends from farming families who climbed up from the Kottayam and Pala lowlands in the twentieth century, bringing steep tiled roofs, deep verandas and whitewashed Syrian Christian churches. Many pickers are Tamil women who travel up each day from the Cumbum valley below the eastern scarp."
   ],
   "facts": [
    {
-    "label": "Terrain",
-    "value": "Steep forested ridges and valleys of the southern Western Ghats, on the Kerala and Tamil Nadu border"
-   },
-   {
-    "label": "Climate",
-    "value": "Two monsoons, heavy mist and a short dry season from January to March"
-   },
-   {
-    "label": "Elevation",
-    "value": "Cardamom is grown from about 600 to 1,500 metres [3]"
-   },
-   {
     "label": "Architecture",
-    "value": "Tiled, steep roofed Kerala houses with deep verandas, hill churches, and estate curing houses"
+    "value": "Steep tiled Kerala houses with deep verandas, hill churches and estate curing houses"
    },
    {
     "label": "At the market",
@@ -84,7 +71,7 @@
     "lat": 9.72,
     "lon": 77.15,
     "kind": "origin",
-    "note": "A planting town in the heart of the Cardamom Hills of Idukki, inside the plant's native forest range."
+    "note": "Planting town in the heart of the Cardamom Hills."
    },
    {
     "name": "Puttady, near Kumily",
@@ -92,7 +79,7 @@
     "lat": 9.68,
     "lon": 77.16,
     "kind": "modern",
-    "note": "Home of the Spices Board park where much of Kerala's crop is sold by electronic auction."
+    "note": "Spices Board park where much of Kerala's crop is auctioned."
    },
    {
     "name": "Bodinayakanur",
@@ -100,7 +87,7 @@
     "lat": 10.01,
     "lon": 77.35,
     "kind": "historic",
-    "note": "Tamil Nadu trading town at the foot of the hills, long a cardamom market and now the second auction centre."
+    "note": "Long a cardamom market, now the second auction centre."
    },
    {
     "name": "Alappuzha",
@@ -108,7 +95,7 @@
     "lat": 9.49,
     "lon": 76.33,
     "kind": "historic",
-    "note": "The port, formerly Alleppey, where Travancore's state depot received the crop and gave the Alleppey Green grades their name."
+    "note": "The port, formerly Alleppey, whose Travancore depot gave the Alleppey Green grades their name."
    },
    {
     "name": "Kodagu",
@@ -116,7 +103,7 @@
     "lat": 12.42,
     "lon": 75.74,
     "kind": "modern",
-    "note": "Karnataka's hill district, where cardamom is grown alongside coffee and pepper."
+    "note": "Karnataka hill district growing cardamom with coffee and pepper."
    },
    {
     "name": "Knuckles Range",
@@ -124,7 +111,7 @@
     "lat": 7.45,
     "lon": 80.78,
     "kind": "historic",
-    "note": "Hill forest above Kandy and Matale where cardamom was planted on a large scale in the British period."
+    "note": "Hill forest above Kandy and Matale, planted on a large scale in the British period."
    },
    {
     "name": "Cobán, Alta Verapaz",
@@ -132,7 +119,7 @@
     "lat": 15.47,
     "lon": -90.37,
     "kind": "modern",
-    "note": "Market town of the cloud forest department that grows most of Guatemala's export crop."
+    "note": "Market town of the department that grows most of Guatemala's export crop."
    }
   ],
   "images": [
@@ -142,7 +129,7 @@
     "w": 1920,
     "h": 1440,
     "alt": "View from a grassy ridge over forested green hills and valleys under heavy grey cloud, with rain and mist hiding the far ranges.",
-    "caption": "Rain cloud over the western slope of the Cardamom Hills and the village of Kokkayar, seen from Vagamon in Idukki district.",
+    "caption": "Rain cloud over the Cardamom Hills and the village of Kokkayar, seen from Vagamon, Idukki.",
     "credit": "Anand2202",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cardamom_Hills.jpg"
@@ -164,7 +151,7 @@
     "w": 1920,
     "h": 1080,
     "alt": "A road junction in a small hill town with a brightly painted roadside shrine, a three storey block of shops and a line of parked autorickshaws.",
-    "caption": "The bazaar junction at Udumbanchola, one of the cardamom towns of Idukki, in April 2024.",
+    "caption": "The bazaar junction at Udumbanchola, a cardamom town of Idukki, April 2024.",
     "credit": "Vinayaraj",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Udumbanchola_ksrtmun2k24_(12).jpg"
@@ -173,22 +160,9 @@
  },
  "cultivation": {
   "paragraphs": [
-   "Cardamom is a perennial herb, not a tree. A clump of leafy shoots two to four metres tall rises from an underground rhizome, and the flowering stalks, called panicles, emerge at the base. In the Malabar type they lie flat on the ground, in the Mysore type they stand upright, and the Vazhukka type, the commonest in Idukki, sits between the two. Each small white flower carries a violet streaked lip and is pollinated chiefly by honeybees. A flower open today will be a pickable capsule three to four months later. [1][3]",
-   "The plant needs what the forest gives it: filtered light, steady moisture, acidic loam rich in leaf mould, and shelter from wind. Growers thin the canopy before the monsoon to let in light and leave it heavier through the dry months. Planting material is either seedlings or, more often now, rooted suckers split from a chosen clump, which keeps the character of the parent. One such selection, Njallani Green Gold, made by the Idukki farmer Sebastian Joseph Njallani and his son Reji, spread across the hills from the 1990s and raised yields sharply. [1][2]"
+   "Cardamom is a perennial herb two to four metres tall whose flowering stalks, called panicles, emerge at the base: flat on the ground in the Malabar type, upright in the Mysore type, and in between in the Vazhukka type, the commonest in Idukki. A flower open today will be a pickable capsule three to four months later. [1][3] One farmer's selection, Njallani Green Gold, made by Sebastian Joseph Njallani of Idukki and his son Reji, spread across the hills from the 1990s and raised yields sharply. [1][2]"
   ],
   "facts": [
-   {
-    "label": "Plant",
-    "value": "Rhizomatous perennial herb, 2 to 4 metres tall, in the ginger family"
-   },
-   {
-    "label": "Part used",
-    "value": "The three chambered capsule, picked just before full ripeness, and its dark seeds"
-   },
-   {
-    "label": "Soil",
-    "value": "Deep, well drained, acidic forest loam with plenty of humus"
-   },
    {
     "label": "Climate",
     "value": "Humid, shaded and frost free, with well distributed rain"
@@ -209,15 +183,7 @@
    },
    {
     "when": "April to May",
-    "what": "Summer showers bring the panicles into flower. Shade trees are lopped to let in light before the monsoon."
-   },
-   {
-    "when": "June to July",
-    "what": "The southwest monsoon arrives. New suckers and seedlings are planted, and flowering and fruit set continue."
-   },
-   {
-    "when": "August to September",
-    "what": "The first capsules mature and picking begins on the earliest panicles."
+    "what": "Summer showers bring the panicles into flower."
    },
    {
     "when": "October to February",
@@ -230,7 +196,7 @@
    "w": 1920,
    "h": 1280,
    "alt": "Close view of a cardamom flowering stalk lying on dry leaf litter at the base of a green shoot, carrying round green capsules and a small white flower.",
-   "caption": "Unripe capsules and a late flower on a panicle at ground level, in a spice garden at Kumily, Idukki.",
+   "caption": "A panicle with unripe capsules and a late flower at ground level, Kumily, Idukki.",
    "credit": "Rainer Halama",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Green_Park_Spices_plantation-WUS07413.jpg"
@@ -238,33 +204,24 @@
  },
  "craft": {
   "paragraphs": [
-   "Everything in the handling of cardamom is aimed at one thing, keeping the pod green. A capsule picked too early shrivels, one picked fully ripe splits in the dryer and loses seed, so pickers take fruit at the stage Idukki growers call karimkai, when the seeds inside have turned black but the skin is still firm and green. Because the capsules on a panicle mature a few at a time, the same clump is visited round after round through the season. [1][2]",
-   "The day's picking goes straight to the curing house. There the washed capsules are spread on tiered wire trays in a closed room heated by a furnace and flue pipes, traditionally fired with wood and now often with gas or electricity. Over roughly eighteen to twenty four hours at 45 to 55 degrees Celsius the moisture falls from about 80 percent to near 10, slowly enough that the chlorophyll survives. Sun drying is quicker to arrange but bleaches the skin, which is why the best Kerala cardamom never sees direct light. [1][2]"
+   "Everything aims at keeping the pod green. Pickers take fruit at the stage Idukki growers call karimkai, when the seeds have turned black but the skin is still firm and green, and the same day it goes onto wire trays in a closed, flue heated curing room, where over roughly eighteen to twenty four hours at 45 to 55 degrees Celsius the moisture falls from about 80 percent to near 10, slowly enough that the chlorophyll survives. Sun drying bleaches the skin, which is why the best Kerala cardamom never sees direct light. [1][2]"
   ],
   "steps": [
    {
     "title": "Picking",
-    "text": "Capsules are taken by hand from panicles at ground level, one at a time, leaving unripe fruit and flowers on the same stalk for later rounds."
-   },
-   {
-    "title": "Washing",
-    "text": "The fresh fruit is rinsed to remove soil picked up from the forest floor, then drained."
+    "text": "By hand, one capsule at a time, leaving unripe fruit and flowers on the same stalk for later rounds."
    },
    {
     "title": "Curing",
-    "text": "Trays of capsules dry overnight in a flue heated curing room, turned and shifted so that every tray dries evenly."
+    "text": "Overnight, with the trays turned and shifted so that every one dries evenly."
    },
    {
     "title": "Polishing",
-    "text": "While still warm the dried pods are rubbed against wire mesh or tumbled, which breaks off stalks and the dried remains of the flower."
+    "text": "While still warm the pods are rubbed against wire mesh or tumbled, which breaks off stalks and the dried remains of the flower."
    },
    {
     "title": "Grading",
-    "text": "Sieves sort the pods by diameter, and lots are judged on colour and weight per litre. The export names, Alleppey Green Extra Bold, Bold and Superior, describe size and colour. [3][12]"
-   },
-   {
-    "title": "Packing",
-    "text": "Graded cardamom is sealed in lined bags and kept in the dark until it is sampled for auction."
+    "text": "Sieves sort the pods by diameter, and lots are judged on colour and weight per litre; the export names Alleppey Green Extra Bold, Bold and Superior describe size and colour. [3][12]"
    }
   ],
   "by_the_numbers": {
@@ -278,7 +235,7 @@
     "w": 1920,
     "h": 1440,
     "alt": "A woman stands on a sloping forest floor beside a tall cardamom clump, examining its capsules; dozens of fruiting stalks spread out over the ground from the base of the plant.",
-    "caption": "Fruiting panicles fan out from the base of a cardamom clump in Idukki district, Kerala, where every capsule is picked by hand.",
+    "caption": "Fruiting panicles at the base of a cardamom clump in Idukki.",
     "credit": "Aleenathomas1250",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:I_can_bet_you_the_best_cardamom_in_the_world_%E2%80%A6.jpg"
@@ -289,7 +246,7 @@
     "w": 1920,
     "h": 2560,
     "alt": "A white sack filled with freshly picked green cardamom capsules, many still carrying short pinkish stalks.",
-    "caption": "Freshly picked capsules in Kerala, still bright green and with their stalks attached, before washing and curing.",
+    "caption": "Freshly picked capsules, stalks still attached.",
     "credit": "Athulvis",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cardamom_raw.jpg"
@@ -298,69 +255,38 @@
  },
  "journey": {
   "paragraphs": [
-   "Cardamom reached the Mediterranean early, but the old names are slippery. Greek and Roman writers describe kardamomon and amomum as costly Indian aromatics, and a Roman customs list from Alexandria taxes both, yet scholars cannot always say which plant a given passage means. What is clear is that the pods travelled with pepper from the Malabar Coast across the Arabian Sea, and that Arab and Persian merchants carried them onward for centuries after Rome. Medieval European cooks knew cardamom as one more ingredient of the spiced sauces of the rich. [4][5]",
-   "Until the nineteenth century most of the crop was gathered rather than farmed, from patches of forest cleared to let the wild plants fruit. Travancore made the trade a state monopoly, with every pod delivered to its depot at Alappuzha, and British planters later set out regular estates in Travancore, Mysore, Coorg and Ceylon. The decisive move came from elsewhere. Around 1914 a German coffee planter, Oscar Majus Kloeffer, planted cardamom in Alta Verapaz, Guatemala. By about 1980 Guatemala was producing more than India. [1][2]"
+   "The old names are slippery: Greek and Roman writers describe kardamomon and amomum as costly Indian aromatics, yet scholars cannot always say which plant a passage means. [4][5] Until the nineteenth century most of the crop was gathered from forest patches rather than farmed. Travancore made the trade a state monopoly, and British planters later set out estates in Travancore, Mysore, Coorg and Ceylon. [1][2]"
   ],
   "timeline": [
    {
     "date": "c. 300 BCE",
     "title": "A Greek botanist's note",
     "status": "interpretation",
-    "text": "Theophrastus lists kardamomon and amomon among aromatics said to come from Media or India. The text is secure, the identification with today's green cardamom is not. [4]"
-   },
-   {
-    "date": "1st century CE",
-    "title": "Pliny grades cardamomum",
-    "status": "documented",
-    "text": "The Natural History describes cardamomum in several grades, showing a settled Roman trade in a spice of that name. [5]"
+    "text": "Theophrastus lists kardamomon and amomon among aromatics said to come from Media or India. The text is secure; its identification with today's green cardamom is not. [4]"
    },
    {
     "date": "c. 176 to 180 CE",
     "title": "Taxed at Alexandria",
     "status": "documented",
-    "text": "A rescript of Marcus Aurelius preserved in Justinian's Digest lists cardamomum and amomum among eastern goods liable to import duty at Alexandria. [5]"
+    "text": "A rescript of Marcus Aurelius, preserved in Justinian's Digest, lists cardamomum and amomum among eastern goods liable to import duty at Alexandria. [5]"
    },
    {
     "date": "9th to 11th century",
     "title": "The Viking story",
     "status": "legend",
-    "text": "It is often said that Vikings brought cardamom home from Constantinople. No source from the period supports this, and the Nordic taste for it is better explained by later medieval trade."
-   },
-   {
-    "date": "c. 1300",
-    "title": "In a northern cookbook",
-    "status": "documented",
-    "text": "The Libellus de arte coquinaria, a recipe collection surviving in Danish and Icelandic manuscripts, calls for cardamom in a spiced sauce. [10]"
-   },
-   {
-    "date": "1563",
-    "title": "Garcia de Orta in Goa",
-    "status": "documented",
-    "text": "The Portuguese physician devotes a chapter of his Coloquios to cardamom, distinguishing a larger and a smaller kind and reporting that it grew in Malabar. [6]"
-   },
-   {
-    "date": "1692",
-    "title": "Drawn in the Hortus Malabaricus",
-    "status": "documented",
-    "text": "Hendrik van Rheede's flora of Malabar, compiled at Kochi with local physicians, illustrates the plant under its Malayalam name, Elettari. [7]"
+    "text": "Vikings are often said to have brought cardamom home from Constantinople. No source from the period supports this, and later medieval trade better explains the Nordic taste for it."
    },
    {
     "date": "1811",
     "title": "A genus of its own",
     "status": "documented",
-    "text": "William George Maton separates the plant from Amomum and names the genus Elettaria, taking the word from Rheede's Malayalam. [1]"
+    "text": "William George Maton names the genus Elettaria, after Elettari, the Malayalam name under which Rheede's Hortus Malabaricus illustrated the plant in 1692. [1][7]"
    },
    {
     "date": "c. 1914",
     "title": "Planted in Alta Verapaz",
     "status": "documented",
-    "text": "Oscar Majus Kloeffer introduces cardamom to his coffee estate in Alta Verapaz. Guatemala overtakes India in output around 1979 to 1980. [1][2]"
-   },
-   {
-    "date": "1987",
-    "title": "The Spices Board",
-    "status": "documented",
-    "text": "India merges its Cardamom Board into a new Spices Board, which licenses the auctions and later moves them to electronic bidding at Puttady and Bodinayakanur. [1][3]"
+    "text": "A German coffee planter, Oscar Majus Kloeffer, plants cardamom on his estate. Guatemala overtakes India in output around 1979 to 1980. [1][2]"
    }
   ],
   "routes": [
@@ -483,12 +409,11 @@
     ]
    }
   ],
-  "today": "Two countries dominate the trade in true green cardamom. Guatemala, where the crop is grown mostly by smallholders in Alta Verapaz and neighbouring departments, exports nearly everything it produces and has been the leading supplier to world markets since about 1980. Saudi Arabia is its largest customer, followed by other Arab states. India's crop, put by the Spices Board at roughly 24,000 tonnes for 2022 to 2023 and grown overwhelmingly in Kerala's Idukki district, is mostly consumed at home; only a few thousand tonnes a year leave by sea from Kochi, largely for the Gulf. International statistics usually lump cardamom together with nutmeg and mace, so world totals should be read with caution. [2][3][11]"
+  "today": "Guatemala, where it is grown mostly by smallholders in Alta Verapaz and neighbouring departments, exports nearly everything it produces, above all to Saudi Arabia. India's crop, put by the Spices Board at roughly 24,000 tonnes for 2022 to 2023 and grown overwhelmingly in Idukki, is mostly consumed at home. International statistics usually lump cardamom together with nutmeg and mace, so world totals should be read with caution. [2][3][11]"
  },
  "preservation": {
   "paragraphs": [
-   "Cured cardamom has two enemies in its own hills: damp, which the monsoon supplies for months, and light, which fades the green skin within days. Estate practice answers both. Pods are bagged as soon as they have cooled from the dryer, in sacks lined with black polythene, and the sacks are stored off the floor in closed wooden chests or a dark, dry room until auction day. Traders judge a lot first by eye, and a parcel that has gone pale or yellow sells at a discount whatever its aroma. [1][2]",
-   "Further along the chain the same logic holds with newer materials. Exporters ship in lined cartons or lined jute bags, and retail packers use foil pouches or tins that shut out light and air. The husk is the spice's own best packaging: inside an intact capsule the seeds keep their oil for a year or more, while ground cardamom loses its top notes in weeks. [9]"
+   "Damp and light are the enemies. Pods are bagged in sacks lined with black polythene as soon as they cool from the dryer and kept in the dark until auction, because a parcel that has gone pale sells at a discount whatever its aroma. [1][2]"
   ],
   "facts": [
    {
@@ -498,14 +423,6 @@
    {
     "label": "Ground",
     "value": "Fades within weeks. Grind seeds only as needed"
-   },
-   {
-    "label": "Enemies",
-    "value": "Light, humidity, heat and air"
-   },
-   {
-    "label": "Best container",
-    "value": "A small tin or dark glass jar with a tight lid, kept away from the stove"
    },
    {
     "label": "Signs of age",
@@ -518,7 +435,7 @@
    "w": 1920,
    "h": 2560,
    "alt": "A heap of dried cardamom pods, pale green and ridged, filling the frame.",
-   "caption": "Cured green cardamom photographed in Kannur district, Kerala. An even green colour is the first thing a buyer looks for.",
+   "caption": "Cured green cardamom in Kannur district, Kerala.",
    "credit": "Karikkan",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Cardamom_dry.jpg"
@@ -526,8 +443,7 @@
  },
  "flavor": {
   "paragraphs": [
-   "The flavour lives in the seeds, small, dark and slightly sticky, packed into three chambers inside a papery husk that has little taste of its own. Their volatile oil can reach about 8 percent of the seed's weight, a high figure among spices, and it is dominated by two compounds that pull in different directions. One is cool and medicinal, the other sweet and floral. Good cardamom holds the two in balance, and the ratio between them shifts with variety, origin and age. [1][9]",
-   "That double character explains its range. In milk, cream and butter the sweet, floral side comes forward, which is why it suits payasam, kulfi and enriched doughs. Against the bitterness of coffee or strong tea the cool side reads as freshness. In rice and meat dishes it lifts heavier spices, sitting above clove, cinnamon and black pepper. [9]"
+   "The flavour lives in the seeds, whose volatile oil can reach about 8 percent of their weight, a high figure among spices. [1][9] Its two main compounds pull in opposite directions: in milk, cream and butter the sweet, floral side comes forward, which is why it suits payasam, kulfi and enriched doughs, while against the bitterness of coffee or strong tea the cool side reads as freshness. [9]"
   ],
   "profile": {
    "sweet": 3,
@@ -544,62 +460,38 @@
   "compounds": [
    {
     "name": "1,8-Cineole",
-    "note": "The cool, penetrating eucalyptus note and the clearing sensation at the back of the nose."
+    "note": "The cool rush and the clearing sensation at the back of the nose."
    },
    {
     "name": "Alpha-terpinyl acetate",
-    "note": "Sweet, floral and gently herbal. The compound most responsible for the characteristic cardamom scent."
-   },
-   {
-    "name": "Linalool and linalyl acetate",
-    "note": "Lighter floral and lavender like notes that round out the sweetness."
-   },
-   {
-    "name": "Limonene",
-    "note": "A background of citrus peel."
+    "note": "The sweet side, and the compound most responsible for the characteristic cardamom scent."
    }
   ],
-  "in_the_pan": "Whole pods dropped into hot ghee or oil swell and crack, giving up aroma to the fat within half a minute; left longer over high heat they scorch and turn bitter. Simmered in milk, stock or rice they release flavour slowly and can stay in the pot throughout. Ground seed is volatile and is best added near the end of cooking or worked into dough, where fat and a closed crumb hold it.",
+  "in_the_pan": "Whole pods in hot ghee or oil give up their aroma within half a minute and scorch if left longer over high heat, while ground seed is volatile and belongs near the end of cooking or in a dough.",
   "pairings": [
    {
     "name": "Coffee",
-    "why": "Gulf gahwa is brewed from pale roasted beans with crushed cardamom."
+    "why": "Brewed together in Gulf gahwa."
    },
    {
     "name": "Milk",
-    "why": "Payasam in Kerala and kheer and kulfi further north are perfumed with it."
+    "why": "It perfumes Kerala payasam, kheer and kulfi."
    },
    {
     "name": "Jaggery",
-    "why": "Kerala's ada pradhaman sets cardamom against dark cane sugar."
-   },
-   {
-    "name": "Coconut milk",
-    "why": "The base of the Syrian Christian stew eaten with appam."
+    "why": "Set against dark cane sugar in Kerala's ada pradhaman."
    },
    {
     "name": "Rice",
-    "why": "Whole pods go into the ghee for Thalassery biryani and Persian rice dishes."
+    "why": "Whole pods go into the ghee for Thalassery biryani."
    },
    {
     "name": "Butter",
-    "why": "Swedish and Finnish yeast doughs carry cardamom in a rich, buttery crumb."
-   },
-   {
-    "name": "Saffron",
-    "why": "The two are steeped together in Gulf coffee and in Persian sweets."
-   },
-   {
-    "name": "Rose water",
-    "why": "A standard partner in Persian and Arab confectionery."
+    "why": "The rich crumb of Swedish and Finnish yeast doughs."
    },
    {
     "name": "Black tea",
-    "why": "Kozhikode's sulaimani is black tea with cardamom and lemon."
-   },
-   {
-    "name": "Clove",
-    "why": "They are fried together at the start of Kerala meat curries and stews."
+    "why": "With lemon in Kozhikode's sulaimani."
    }
   ],
   "cuisines": [
@@ -619,7 +511,7 @@
    "region": "Kerala, India",
    "course": "Dessert and baking",
    "kind": "traditional",
-   "background": "The richest of the payasams served at the end of an Onam sadya, the banana leaf feast of Kerala's harvest festival. It is made in a bronze uruli from ada, small flakes of steamed rice batter, cooked in jaggery syrup and three pressings of coconut milk.",
+   "background": "The richest of the payasams that end an Onam sadya, Kerala's harvest feast, made in a bronze uruli from flakes of steamed rice batter cooked in jaggery syrup and three pressings of coconut milk.",
    "role": "Crushed cardamom, added off the heat with a little dry ginger, cuts the weight of jaggery and coconut.",
    "ingredients": [
     "rice ada",
@@ -630,7 +522,7 @@
     "cardamom",
     "dry ginger"
    ],
-   "technique": "The ada is simmered in melted jaggery until glossy, thin coconut milk is added and reduced, and the thick first pressing is stirred in at the end without boiling.",
+   "technique": "The ada is simmered in jaggery until glossy and reduced with thin coconut milk, and the thick first pressing goes in at the end without boiling.",
    "image": {
     "file": "അടപ്രഥമൻ.JPG",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%E0%B4%85%E0%B4%9F%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%A5%E0%B4%AE%E0%B5%BB.JPG/1920px-%E0%B4%85%E0%B4%9F%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%A5%E0%B4%AE%E0%B5%BB.JPG",
@@ -648,8 +540,8 @@
    "region": "Central Kerala, India",
    "course": "Savory",
    "kind": "traditional",
-   "background": "A pale coconut milk stew of chicken, mutton or vegetables, closely tied to the Syrian Christian households of Kottayam and Kochi and served with lace edged rice hoppers, above all at Easter and Christmas breakfast. The name is a Malayalam rendering of the English word stew.",
-   "role": "Whole pods, fried with clove and cinnamon at the start, give the mild, white gravy its perfume.",
+   "background": "A pale coconut milk stew tied to the Syrian Christian households of Kottayam and Kochi, served with lace edged rice hoppers above all at Easter and Christmas breakfast. The name is a Malayalam rendering of the English word stew.",
+   "role": "Whole pods, fried with clove and cinnamon at the start, perfume the mild white gravy.",
    "ingredients": [
     "chicken or mutton",
     "potato",
@@ -662,7 +554,7 @@
     "cinnamon",
     "curry leaves"
    ],
-   "technique": "Whole spices are bloomed in coconut oil, the meat and vegetables are simmered in thin coconut milk, and thick coconut milk is added last and only warmed through.",
+   "technique": "Whole spices are bloomed in coconut oil, meat and vegetables simmer in thin coconut milk, and the thick milk goes in last, only warmed through.",
    "image": {
     "file": "Aapam-Stew.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Aapam-Stew.jpg",
@@ -680,8 +572,8 @@
    "region": "Kozhikode and the Malabar Coast, India",
    "course": "Drink",
    "kind": "traditional",
-   "background": "The milkless tea of Kerala's northern coast, amber and sweet, poured after a biryani in the homes and restaurants of the Mappila Muslim community. Local tradition connects it with the Arab merchants who traded on this coast for centuries.",
-   "role": "A crushed pod boiled with the water gives the tea its fragrance, sharpened by lemon.",
+   "background": "The amber, milkless tea poured after a biryani in Mappila Muslim homes and restaurants on Kerala's northern coast. Local tradition connects it with the Arab merchants who traded there for centuries.",
+   "role": "A crushed pod boiled with the water gives the tea its fragrance, and lemon sharpens it.",
    "ingredients": [
     "black tea",
     "cardamom",
@@ -689,7 +581,7 @@
     "lemon juice",
     "clove or cinnamon, optional"
    ],
-   "technique": "Water is boiled with crushed cardamom and sugar, tea is added briefly so that it stays light, and lemon is squeezed into the glass.",
+   "technique": "Water is boiled with crushed cardamom and sugar, tea is added briefly so that it stays light, and lemon goes into the glass.",
    "image": {
     "file": "KERALA SULAIMANI.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/KERALA_SULAIMANI.jpg/1920px-KERALA_SULAIMANI.jpg",
@@ -707,15 +599,15 @@
    "region": "Arabian Peninsula",
    "course": "Drink",
    "kind": "traditional",
-   "background": "The coffee of welcome in Saudi Arabia, the Emirates, Qatar and Oman, recognised by UNESCO as intangible cultural heritage. It is poured from a long spouted dallah into small handleless cups, a little at a time, and offered with dates. [8]",
-   "role": "Cardamom is as important as the coffee itself, and in some households nearly as much of it goes into the pot as beans.",
+   "background": "The coffee of welcome in Saudi Arabia, the Emirates, Qatar and Oman, recognised by UNESCO as intangible cultural heritage, poured a little at a time from a long spouted dallah and offered with dates. [8]",
+   "role": "Cardamom matters as much as the coffee itself.",
    "ingredients": [
     "lightly roasted coffee",
     "cardamom",
     "saffron, optional",
     "water"
    ],
-   "technique": "Coarsely ground pale coffee is boiled, crushed cardamom is added for the last few minutes, and the brew is left to settle before it is poured unfiltered and unsweetened.",
+   "technique": "Pale coffee is boiled, cardamom goes in for the last few minutes, and the brew is poured unfiltered and unsweetened.",
    "image": {
     "file": "Arabic coffee with dates.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Arabic_coffee_with_dates.jpg/1920px-Arabic_coffee_with_dates.jpg",
@@ -734,8 +626,8 @@
    "region": "Sweden",
    "course": "Bread",
    "kind": "traditional",
-   "background": "Knotted cardamom buns are a fixture of fika, the Swedish coffee break, and of every neighbourhood bakery. Cardamom is the default seasoning of sweet wheat dough across Sweden, Finland and Norway, in buns, braided loaves and Christmas breads alike.",
-   "role": "Coarsely crushed seed goes into both dough and filling, so the flavour is in the crumb as well as the swirl.",
+   "background": "Knotted cardamom buns are a fixture of fika, the Swedish coffee break, and cardamom is the default seasoning of sweet wheat dough across Sweden, Finland and Norway.",
+   "role": "Crushed seed goes into both dough and filling, so the flavour is in the crumb as well as the swirl.",
    "ingredients": [
     "wheat flour",
     "milk",
@@ -745,7 +637,7 @@
     "cardamom",
     "pearl sugar"
    ],
-   "technique": "An enriched dough is rolled out, spread with cardamom butter, folded, cut in strips, twisted into knots and baked hot and fast.",
+   "technique": "An enriched dough is spread with cardamom butter, folded, cut, twisted into knots and baked hot and fast.",
    "image": {
     "file": "Cardamom buns.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cardamom_buns.jpg/1920px-Cardamom_buns.jpg",
@@ -763,15 +655,15 @@
    "region": "Cobán, Alta Verapaz, Guatemala",
    "course": "Drink",
    "kind": "contemporary",
-   "background": "Guatemala sells almost all of its cardamom abroad and has no old tradition of cooking with it. In Cobán, where coffee and cardamom grow on the same slopes, cafés and growers' cooperatives have in recent years begun to sell the two together.",
-   "role": "Ground cardamom is blended with local highland coffee, bringing the export crop into the cup at home.",
+   "background": "Guatemala sells almost all of its cardamom abroad and has no old tradition of cooking with it, but in Cobán, where coffee and cardamom share the slopes, cafés and cooperatives have recently begun to sell the two together.",
+   "role": "Ground cardamom is blended with local highland coffee.",
    "ingredients": [
     "Alta Verapaz coffee",
     "green cardamom",
     "water",
     "sugar, optional"
    ],
-   "technique": "A small amount of freshly ground seed is mixed into the ground coffee before brewing by drip or in a cloth filter.",
+   "technique": "A little freshly ground seed is mixed into the coffee before brewing.",
    "image": null
   }
  ],
@@ -780,7 +672,7 @@
    "title": "Gahwa, Gulf coffee with cardamom",
    "origin": "Arabian Peninsula",
    "kind": "traditional",
-   "intro": "This is coffee as it is made for guests from Riyadh to Muscat: pale, thin, unsweetened and strongly scented. Proportions vary from house to house, and this version follows the common Gulf habit of nearly as much cardamom as coffee.",
+   "intro": "Pale, thin, unsweetened and strongly scented, with nearly as much cardamom as coffee, as is common in the Gulf.",
    "serves": "6 to 8 small cups",
    "time": "25 minutes",
    "ingredients": [
@@ -803,7 +695,7 @@
    "title": "Kardemummabullar, Swedish cardamom buns",
    "origin": "Sweden",
    "kind": "traditional",
-   "intro": "The Swedish bakery bun, with cardamom in the dough and again in the filling. Crush the seeds by hand so that some pieces stay large enough to see.",
+   "intro": "Crush the seeds by hand so that some pieces stay large enough to see.",
    "serves": "Makes 16 buns",
    "time": "2 hours 30 minutes, including rising",
    "ingredients": [
@@ -829,22 +721,17 @@
     "Set the buns on two lined baking trays, cover and leave to rise for 30 to 40 minutes, until puffy. Heat the oven to 225 degrees Celsius (200 fan).",
     "Brush with beaten egg, scatter with pearl sugar and bake for 8 to 10 minutes, until deep golden. Cool on a rack."
    ],
-   "note": "The buns are best the day they are baked. They freeze well once cool."
+   "note": ""
   },
   "tips": [
-   "Buy whole pods that are evenly green, plump and closed. Avoid pale or split ones, and skip ready ground cardamom where you can.",
-   "To use the seeds, crack the pod with the flat of a knife, shake out the dark seeds and crush them in a mortar just before they go into the dish.",
-   "For rice, stews and milk puddings, bruise whole pods lightly and cook them in the pot. Warn guests or fish them out before serving.",
-   "Cardamom is strong. Two or three pods are enough to scent rice for four, and too much turns a dish soapy and medicinal.",
-   "Do not throw away the husks. A few in the tea caddy or the sugar jar will perfume the contents."
+   "Crack the pod with the flat of a knife, shake out the dark seeds and crush them in a mortar just before they go into the dish.",
+   "Cardamom is strong: two or three pods will scent rice for four, and too much turns a dish soapy and medicinal.",
+   "Keep the husks. A few in the tea caddy or the sugar jar will perfume the contents."
   ],
   "substitutions": [
-   "There is no real substitute for green cardamom. Its mix of cool and floral notes is not found in any other common spice.",
-   "Black cardamom, the smoke dried pod of Amomum subulatum from the eastern Himalaya, is a different spice with a camphor and woodsmoke character. It does not work in sweets or coffee.",
-   "In baking, if you have none, a mixture of cinnamon and a little nutmeg will give a pleasant spiced result, but it will not taste of cardamom.",
-   "White cardamom is green cardamom that has been bleached. It can be used in the same way but is milder."
+   "There is no real substitute: black cardamom is a different, smoke dried spice that does not work in sweets or coffee, and cinnamon with a little nutmeg gives a pleasant spiced result that does not taste of cardamom."
   ],
-  "storage": "Keep whole pods in a small airtight tin or dark jar, away from light, steam and the heat of the stove, and aim to use them within a year. Grind only what you need.",
+  "storage": "Keep whole pods in a small airtight tin or dark jar, away from light, steam and the stove, and use them within a year.",
   "related": [
    "Black Pepper",
    "Ginger",

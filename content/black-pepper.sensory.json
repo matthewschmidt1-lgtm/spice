@@ -5,7 +5,7 @@
   "w": 1920,
   "h": 1280,
   "alt": "Extreme close-up of black peppercorns on pale wood, their dark skins creased into ridges and hollows",
-  "caption": "Whole black peppercorns on a wooden board, close enough to see every fold of the dried skin.",
+  "caption": "Whole black peppercorns, close enough to see every fold of the dried skin.",
   "credit": "Prosthetic Head",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Black_Pepper.jpg"
@@ -16,7 +16,7 @@
   "w": 1920,
   "h": 1312,
   "alt": "A small group of black peppercorns, several cut in half to show a pale cream seed inside a thin dark skin",
-  "caption": "Peppercorns cut open: a thin, dark, wrinkled skin around a hard pale seed.",
+  "caption": "Peppercorns cut open: a dark, wrinkled skin around a pale seed.",
   "credit": "Krigore",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Black_pepper_%E2%80%93_Piper_nigrum_%E2%80%93_Pieprz_czarny.jpg"
@@ -31,7 +31,7 @@
  "aroma_words": [
   {
    "word": "Peppery",
-   "explain": "This is the smell that makes pepper smell like pepper: dry, dark and a little dusty, the one you know before you even look. It comes from rotundone, a compound so strong that the tiniest trace is enough.",
+   "explain": "The dry, dark, slightly dusty smell of pepper itself comes from rotundone, a compound so strong that the tiniest trace is enough.",
    "tone": "#4A3228",
    "image": {
     "file": "Pimienta negra (Piper nigrum), 2020-06-12, DD 20-40 FS.jpg",
@@ -47,7 +47,7 @@
   },
   {
    "word": "Pungent",
-   "explain": "Crack a peppercorn and something sharp prickles the inside of your nose, almost enough to make you sneeze. That bite is piperine, the same thing that gives pepper its slow heat on the tongue.",
+   "explain": "Crack a peppercorn and piperine, the source of its heat, prickles your nose almost enough to make you sneeze.",
    "tone": "#7A6248",
    "image": {
     "file": "Homemade lemon pepper.jpg",
@@ -55,7 +55,7 @@
     "w": 1920,
     "h": 1278,
     "alt": "A blue and white porcelain bowl of coarsely crushed black peppercorns flecked with lemon zest",
-    "caption": "Peppercorns crushed in a mortar with a little lemon zest: breaking the berry is what lets the bite out.",
+    "caption": "Peppercorns crushed in a mortar with a little lemon zest.",
     "credit": "krzysiu.net (Krzysztof Blachnicki)",
     "license": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Homemade_lemon_pepper.jpg"
@@ -63,7 +63,7 @@
   },
   {
    "word": "Woody",
-   "explain": "Under the sharpness there is a warm, dry smell, like a freshly sharpened pencil or a carpenter's workshop. It comes from caryophyllene, an oil that cloves also carry.",
+   "explain": "Under the sharpness lies a warm, dry smell like a freshly sharpened pencil, from caryophyllene, an oil that cloves also carry.",
    "tone": "#B08A5B",
    "image": {
     "file": "Trucioli legno 002.jpg",
@@ -79,7 +79,7 @@
   },
   {
    "word": "Piney",
-   "explain": "Freshly ground pepper has a cool, green, forest smell, like pine needles rubbed between your fingers. Pepper's oil is rich in pinene and sabinene, which conifers make too.",
+   "explain": "A cool, green smell like pine needles rubbed between your fingers, from pinene and sabinene, which conifers make too.",
    "tone": "#4F7A5A",
    "image": {
     "file": "Pine Tree Needles (Macro).jpg",
@@ -95,7 +95,7 @@
   },
   {
    "word": "Citrus",
-   "explain": "Sniff just after grinding and you may catch a quick, bright note of lemon peel. It is limonene, the oil in citrus skin, and it is the first part of the aroma to fade.",
+   "explain": "Just after grinding comes a bright note of lemon peel: limonene, the oil in citrus skin, and the first part of the aroma to fade.",
    "tone": "#D9A91E",
    "image": {
     "file": "Lemon zest.jpg",
@@ -111,31 +111,29 @@
   }
  ],
  "portrait": {
-  "aroma": "Sharp and woody at first sniff, with pine, a flash of lemon peel and the dry, dark note that belongs to pepper alone. Nearly all of it lives in the wrinkled outer skin and is set free the moment the berry is broken.",
-  "taste": "A clean heat that builds slowly and sits on the tongue and at the back of the throat, far gentler than chilli. There is no sweetness, only a faint bitterness behind the warmth.",
-  "texture": "Whole peppercorns are hard, dry and wrinkled, and they rattle in the jar. Cracked, they give a coarse crunch and bursts of heat; ground fine, they vanish into the dish.",
+  "aroma": "Sharp and resinous, and released the moment the berry breaks.",
+  "taste": "A clean, slow heat on the tongue and throat, far gentler than chilli, with a faint bitterness behind it.",
+  "texture": "Whole peppercorns are hard and rattle in the jar; ground fine, they vanish into the dish.",
   "character": "Bold and direct, the seasoning that sharpens almost anything savoury without hiding it.",
   "associations": [
    "Cacio e pepe",
    "A seared steak",
-   "Fried eggs",
    "Pencil shavings",
-   "Lemon peel",
    "Strawberries with sugar"
   ]
  },
  "life": [
   {
    "state": "Whole",
-   "how": "Simmered in stocks, braises and pickles",
-   "text": "An unbroken peppercorn smells of very little, because the skin and the hard seed keep the oils locked in. In a simmering pot it gives a mild, rounded warmth with almost no sharp top note.",
+   "how": "Simmered whole",
+   "text": "Unbroken, it smells of very little, and in a simmering pot gives a mild, rounded warmth.",
    "image": {
     "file": "Nahrungsmittel 2012-07-08-9530.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Nahrungsmittel_2012-07-08-9530.jpg/1920px-Nahrungsmittel_2012-07-08-9530.jpg",
     "w": 1920,
     "h": 1279,
     "alt": "A heap of whole black peppercorns on a white surface, a few paler berries among them",
-    "caption": "Whole dried peppercorns, the state in which the aroma keeps best.",
+    "caption": "Whole dried peppercorns.",
     "credit": "Slick",
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Nahrungsmittel_2012-07-08-9530.jpg"
@@ -143,30 +141,24 @@
   },
   {
    "state": "Cracked",
-   "how": "Crushed coarse in a mortar or under a heavy pan",
-   "text": "Breaking the berry open releases everything at once: pine, wood, citrus and a real prickle in the nose. The uneven pieces give crunch and little bursts of heat, which is why crusts and dry roasts use them.",
+   "how": "Crushed coarse",
+   "text": "Breaking the berry releases pine, wood, citrus and a prickle in the nose; the pieces give crunch to crusts and dry roasts.",
    "image": {
     "file": "BlackPepperCorn.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/BlackPepperCorn.jpg/1920px-BlackPepperCorn.jpg",
     "w": 1920,
     "h": 1440,
     "alt": "A dark dish of coarsely cracked peppercorns, pale seed fragments mixed with pieces of black skin",
-    "caption": "Roughly cracked peppercorns: pale seed and dark skin in uneven pieces.",
+    "caption": "Roughly cracked peppercorns.",
     "credit": "SoHome Jacaranda Lilau",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:BlackPepperCorn.jpg"
    }
   },
   {
-   "state": "Toasted",
-   "how": "Warmed in a dry pan for about a minute",
-   "text": "Gentle heat wakes up the oils and makes the smell rounder, warmer and more woody. Stop as soon as it is fragrant, because scorched pepper turns harsh and bitter.",
-   "image": null
-  },
-  {
    "state": "Freshly ground",
-   "how": "Milled over the dish at the last moment",
-   "text": "This is pepper at its brightest, with the piney and lemony notes still in the air. They are the lightest part of the aroma and drift away within minutes, so cooks grind it last.",
+   "how": "Milled at the end",
+   "text": "Pepper at its brightest, but the piney and lemony notes drift away within minutes, so cooks grind it last.",
    "image": {
     "file": "Black pepper (ground).jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Black_pepper_%28ground%29.jpg/1920px-Black_pepper_%28ground%29.jpg",
@@ -181,8 +173,8 @@
   },
   {
    "state": "Ground long ago",
-   "how": "Shaken from a tin or shaker that has sat for months",
-   "text": "The heat is still there, because piperine lasts, but the fragrance has mostly gone. What remains smells flat and dusty, with none of the pine or citrus.",
+   "how": "From an old tin",
+   "text": "The heat remains, because piperine lasts, but the fragrance has gone.",
    "image": {
     "file": "Spilled Pepper.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Spilled_Pepper.jpg/1920px-Spilled_Pepper.jpg",

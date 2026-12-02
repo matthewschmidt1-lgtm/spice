@@ -14,13 +14,13 @@
  "tagline": "The yellow root of field, dye pot and kitchen",
  "accent": "#945600",
  "intro": [
-  "Turmeric is the rhizome of Curcuma longa, a broad-leaved relative of ginger. Lifted from the soil it looks like a knuckled brown root. Boiled, dried in the sun and polished, it becomes a hard yellow finger that snaps cleanly and shows a core the colour of a marigold. Across South and Southeast Asia it has long done three jobs at once: a daily seasoning, a dye for cloth and thread, and the yellow that marks a wedding or a harvest festival. [1][2]",
-  "This page follows it to Erode, a market town on the Kaveri plain of western Tamil Nadu, where sacks of cured turmeric are auctioned through most of the year. From there the map widens to Sangli, Nizamabad, Alleppey and the Jaintia Hills, then east to Java, Thailand, Vietnam and Okinawa, where the fresh rhizome matters as much as the powder. Where the plant began is not known. It has never been found growing wild. [3]"
+  "Turmeric is the rhizome of Curcuma longa, a relative of ginger. Boiled, sun dried and polished, the knuckled brown root becomes a hard yellow finger with a core the colour of a marigold. Across South and Southeast Asia it has long been a daily seasoning, a dye for cloth and thread, and the yellow that marks a wedding or a harvest festival. [1][2]",
+  "Erode, a market town on the Kaveri plain of western Tamil Nadu, auctions sacks of cured turmeric through most of the year."
  ],
  "character": {
   "aroma": "Earthy and woody with a dry, faintly mustard-like warmth; the fresh rhizome adds a carroty, gingery brightness.",
   "flavor": "Mildly bitter and peppery with a musky depth, never hot, and harsh if used by the spoonful.",
-  "culinary": "A background spice and a colour: a pinch fried in oil at the start of a dish tints everything it touches and rounds off sharper flavours."
+  "culinary": "A background spice and a colour: a pinch fried in oil first tints everything and rounds off sharper flavours."
  },
  "hero": {
   "file": "\"amazing Turmeric field\".jpg",
@@ -47,22 +47,13 @@
  "land": {
   "place": "Erode and the Kaveri plain, Tamil Nadu",
   "paragraphs": [
-   "Erode stands on the west bank of the Kaveri in Kongu Nadu, the inland west of Tamil Nadu. The Bhavani river joins the Kaveri at the temple town of Bhavani a short way upstream, and the country between and below the two rivers is flat, hot and dry for much of the year. Rain comes mainly with the north-east monsoon from October to December. What makes this a turmeric district is water led out of the rivers: the old Kalingarayan canal, cut in the thirteenth century, and the long Lower Bhavani canal that runs from the Bhavanisagar dam. Sugarcane, banana, paddy and coconut share the irrigated land with the turmeric.",
-   "The trade is concentrated in and around the town. Farmers bring cured turmeric in gunny sacks to the regulated market yard and to the cooperative marketing societies at Erode and Gobichettipalayam, where lots are sampled and sold by tender. Two shapes are kept apart: the slender fingers, virali manjal, and the round mother rhizomes, kizhangu manjal. Buyers snap a finger to read the colour of the core. The district's own strain is known as Chinna Nadan, and Erode Manjal was registered as a geographical indication on 6 March 2019. [5]",
-   "Turmeric here is a household matter as much as a commodity. Manjal is the Tamil word both for the spice and for the colour yellow. At Pongal, the harvest festival in mid January, a fresh turmeric plant with its leaves and rhizome is tied round the neck of the pot in which the new rice boils over, and the plants are sold in bundles in the days before. The thread of a Tamil wedding thali is rubbed yellow with turmeric. In the kitchen, Kongu cooking leans on turmeric, shallots, dried red chillies and coconut, as in the dry chicken fry named after Pallipalayam, the town facing Erode across the river. [2][9]"
+   "Erode, on the Kaveri in Kongu Nadu, grows its turmeric on river water led out by the thirteenth-century Kalingarayan canal and the Lower Bhavani canal. Cured turmeric is sampled and sold by tender at the regulated market yard and the cooperative societies at Erode and Gobichettipalayam, where buyers snap a finger to read the colour of the core. The district's own strain is known as Chinna Nadan. [5]",
+   "Manjal is the Tamil word both for the spice and for the colour yellow. At Pongal, the January harvest festival, a fresh turmeric plant is tied round the neck of the pot in which the new rice boils over, and a Tamil bride's thali thread is rubbed yellow with turmeric. Kongu cooking leans on turmeric, shallots, dried red chillies and coconut. [2][9]"
   ],
   "facts": [
    {
-    "label": "Terrain",
-    "value": "Level river plain of the Kaveri and Bhavani, with red loam and black soils and forested hills to the north and west"
-   },
-   {
     "label": "Climate",
-    "value": "Hot and semi-arid; most rain falls from October to December, so the crop depends on canals and wells"
-   },
-   {
-    "label": "Elevation",
-    "value": "About 180 m at Erode town"
+    "value": "Hot and semi-arid; most rain falls from October to December, so the crop depends on canals"
    },
    {
     "label": "Architecture",
@@ -70,11 +61,11 @@
    },
    {
     "label": "At the market",
-    "value": "Finger and bulb turmeric in gunny sacks, sold by tender at the regulated market and cooperative society yards"
+    "value": "Finger and bulb turmeric in gunny sacks, sold by tender at the regulated and cooperative yards"
    },
    {
     "label": "On the table",
-    "value": "Kongu cooking: turmeric with shallots, dried red chillies, coconut and curry leaves"
+    "value": "Pallipalayam chicken, the dry chicken fry of the Kongu kitchen"
    }
   ],
   "regions": [
@@ -84,7 +75,7 @@
     "lat": 11.34,
     "lon": 77.72,
     "kind": "historic",
-    "note": "Tamil Nadu's turmeric market town on the Kaveri, with its own registered Erode Manjal."
+    "note": "Tamil Nadu's turmeric market town, with its own registered Erode Manjal."
    },
    {
     "name": "Sangli",
@@ -92,7 +83,7 @@
     "lat": 16.85,
     "lon": 74.58,
     "kind": "historic",
-    "note": "Trading centre of southern Maharashtra on the Krishna river, long a rival price setter to Erode."
+    "note": "Southern Maharashtra's trading centre, long a rival price setter to Erode."
    },
    {
     "name": "Nizamabad",
@@ -100,7 +91,7 @@
     "lat": 18.67,
     "lon": 78.09,
     "kind": "modern",
-    "note": "The main turmeric district and market of Telangana, one of the largest producing states."
+    "note": "The main turmeric district and market of Telangana."
    },
    {
     "name": "Alleppey (Alappuzha)",
@@ -108,7 +99,7 @@
     "lat": 9.49,
     "lon": 76.33,
     "kind": "historic",
-    "note": "The Kerala port that gave its name to Alleppey Finger Turmeric, a deep orange trade grade."
+    "note": "The Kerala port that named Alleppey Finger Turmeric, a deep orange grade."
    },
    {
     "name": "Lakadong, Jaintia Hills",
@@ -116,7 +107,7 @@
     "lat": 25.4,
     "lon": 92.3,
     "kind": "modern",
-    "note": "Hill villages of Meghalaya whose rain-fed turmeric is prized for unusually strong colour."
+    "note": "Meghalaya hill villages whose rain-fed turmeric is prized for strong colour."
    },
    {
     "name": "Central Java",
@@ -124,7 +115,7 @@
     "lat": -7.57,
     "lon": 110.82,
     "kind": "historic",
-    "note": "Kunir or kunyit colours the ceremonial rice cone and the bottled herbal drinks called jamu."
+    "note": "Kunir or kunyit colours the ceremonial rice cone and the herbal drinks called jamu."
    },
    {
     "name": "Nakhon Si Thammarat",
@@ -132,7 +123,7 @@
     "lat": 8.43,
     "lon": 99.96,
     "kind": "historic",
-    "note": "In the cooking of southern Thailand fresh khamin is pounded into curry pastes and fish marinades."
+    "note": "Fresh khamin is pounded into southern Thai curry pastes and fish marinades."
    },
    {
     "name": "Hanoi",
@@ -148,7 +139,7 @@
     "lat": 26.5,
     "lon": 127.95,
     "kind": "historic",
-    "note": "Known here as ucchin, a monopoly crop of the Ryukyu Kingdom in the seventeenth century and now drunk mostly as tea."
+    "note": "Ucchin, a Ryukyu Kingdom monopoly crop in the seventeenth century, now drunk mostly as tea."
    }
   ],
   "images": [
@@ -158,7 +149,7 @@
     "w": 1920,
     "h": 843,
     "alt": "A long low weir with water spilling over it across a broad river, trees on both banks",
-    "caption": "The Kodiveri weir on the Bhavani river near Gobichettipalayam, Erode district, where river water is turned into irrigation canals.",
+    "caption": "The Kodiveri weir on the Bhavani river near Gobichettipalayam, Erode district.",
     "credit": "Immanuvel Arokiyadass",
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Kodiveri_Bhavani.jpg"
@@ -169,7 +160,7 @@
     "w": 1920,
     "h": 1272,
     "alt": "A granite temple shrine with a brightly painted tower of sculpted figures above it, in a paved courtyard",
-    "caption": "The Sangameswarar temple at Bhavani, where the Bhavani river meets the Kaveri upstream of Erode.",
+    "caption": "The Sangameswarar temple at Bhavani, where the Bhavani river meets the Kaveri.",
     "credit": "Shanze1",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sangameswarar_Temple_3.jpg"
@@ -189,59 +180,34 @@
  },
  "cultivation": {
   "paragraphs": [
-   "Curcuma longa is a perennial herb grown as an annual. Above ground it is a clump of long, pointed leaves about a metre tall. Below, a round mother rhizome sends out branching side shoots, the fingers. The plant can raise a spike of pale bracts and yellow flowers, but it sets no seed, so every field is planted with pieces of rhizome kept back from the last crop. A turmeric variety is in effect a clone, handed on by farmers. [1][3]",
-   "Around Erode the seed rhizomes go into ridges or raised beds in May and June and are watered from canals and wells for eight or nine months. In Kerala and in the Jaintia Hills the crop is rain-fed and planted with the first showers of April and May. The beds are weeded and earthed up as the rhizomes swell. By January the leaves yellow, dry and fall over. That is the signal to cut the tops and lift the clumps, by fork, spade or plough, before the hot season. [11]"
+   "Curcuma longa sets no seed, so every field is planted with pieces of rhizome kept back from the last crop, and a turmeric variety is in effect a clone handed on by farmers. [1][3] Around Erode the seed rhizomes are watered from canals and wells for eight or nine months; in Kerala and the Jaintia Hills the crop is rain-fed. [11]"
   ],
   "facts": [
    {
-    "label": "Plant",
-    "value": "Leafy herb of the ginger family, about 1 m tall, perennial but farmed as an annual"
-   },
-   {
-    "label": "Part used",
-    "value": "The rhizome: round mother bulbs and slender side fingers"
-   },
-   {
     "label": "Soil",
-    "value": "Loose, well drained sandy or clay loam rich in organic matter; standing water rots the rhizome"
+    "value": "Loose, well drained loam rich in organic matter; standing water rots the rhizome"
    },
    {
     "label": "Climate",
-    "value": "Warm and humid, about 20 to 35 degrees C, with good rain or irrigation; grown from sea level to about 1,500 m"
-   },
-   {
-    "label": "Propagation",
-    "value": "Pieces of rhizome only; the plant is a sterile triploid"
+    "value": "Warm and humid, about 20 to 35 degrees C, from sea level to about 1,500 m"
    },
    {
     "label": "Time to first harvest",
-    "value": "Seven to nine months from planting"
+    "value": "Seven to nine months"
    }
   ],
   "timeline": [
    {
-    "when": "April to May",
-    "what": "Fields are ploughed with the first showers, manured and shaped into ridges or raised beds."
-   },
-   {
     "when": "May to June",
-    "what": "Seed rhizomes saved from the last crop are planted by hand; shoots show within a few weeks."
+    "what": "Seed rhizomes from the last crop are planted by hand in ridges or raised beds."
    },
    {
     "when": "July to September",
-    "what": "Weeding, earthing up and regular watering while the leaf canopy closes over the beds."
-   },
-   {
-    "when": "October to December",
-    "what": "The rhizomes swell underground through the north-east monsoon."
+    "what": "Weeding, earthing up and watering as the leaves close over the beds."
    },
    {
     "when": "January to March",
-    "what": "Leaves yellow and dry; the tops are cut and the clumps lifted, cleaned of soil and roots."
-   },
-   {
-    "when": "February to April",
-    "what": "Boiling, drying and polishing on the farm, while seed rhizomes are set aside in shade for the next planting."
+    "what": "The leaves yellow and dry; the tops are cut and the clumps lifted."
    }
   ],
   "image": {
@@ -258,38 +224,29 @@
  },
  "craft": {
   "paragraphs": [
-   "Fresh turmeric will not keep and cannot be ground, so the crop is cured on the farm within a few days of lifting. Mother bulbs and fingers are separated and boiled in water, traditionally in open pans of metal or earthenware and now often in steam boilers, for about 45 minutes to an hour, until the rhizomes are soft, froth rises and the steam carries the smell of the spice. Boiling stops the rhizome sprouting, gelatinises its starch so that it dries evenly, and spreads the yellow pigment through the flesh. [11]",
-   "The cooked rhizomes are then spread on mats or a hard drying floor in a layer a few centimetres deep and turned in the sun for ten to fifteen days, until they are hard and break with a clean, metallic snap. At this stage they are dull, scaly and rough. Polishing rubs off the skin and root stubs, by hand against a hard surface or in a rotating drum of metal mesh, and a little turmeric powder may be sprinkled in at the end to brighten the surface. [4][11]"
+   "Fresh turmeric will not keep and cannot be ground, so it is cured on the farm within a few days of lifting. Boiling, traditionally in open pans and now often in steam boilers, stops the rhizome sprouting, gelatinises its starch so that it dries evenly, and spreads the yellow pigment through the flesh. [11] Sun dried until it breaks with a clean, metallic snap, it is then polished, sometimes with a little turmeric powder sprinkled in to brighten the surface. [4][11]"
   ],
   "steps": [
    {
-    "title": "Lifting",
-    "text": "The dry tops are cut and the clumps dug out whole, then shaken free of soil and stripped of roots."
-   },
-   {
     "title": "Sorting",
-    "text": "Fingers are broken from the mother bulbs, which are cured separately because they cook more slowly."
+    "text": "Mother bulbs cook more slowly, so they are broken from the fingers and cured apart."
    },
    {
     "title": "Boiling",
-    "text": "Rhizomes are boiled or steamed for about 45 to 60 minutes, until soft and evenly yellow through the core."
+    "text": "Boiled or steamed for about 45 to 60 minutes."
    },
    {
     "title": "Drying",
-    "text": "Ten to fifteen days in the sun on mats or a drying floor, heaped or covered at night, until the fingers snap."
+    "text": "Ten to fifteen days in the sun on mats, heaped or covered at night."
    },
    {
     "title": "Polishing",
-    "text": "Rubbing by hand or tumbling in a mesh drum removes the rough skin and leaves a smooth yellow surface."
-   },
-   {
-    "title": "Grading",
-    "text": "Fingers, bulbs and broken pieces are bagged separately for the market yard, or milled into powder."
+    "text": "Rubbed by hand or tumbled in a mesh drum to strip the skin and root stubs."
    }
   ],
   "by_the_numbers": {
    "figure": "5",
-   "text": "kilograms of fresh rhizome, roughly, for one kilogram of cured turmeric, though the ratio varies widely with the variety [11]"
+   "text": "kilograms of fresh rhizome, roughly, for one kilogram cured; the ratio varies with the variety [11]"
   },
   "images": [
    {
@@ -298,7 +255,7 @@
     "w": 1920,
     "h": 2513,
     "alt": "A woman in a straw hat lifts steaming turmeric rhizomes with a ladle from a pan set in the ground into a basket, under a thatched shelter",
-    "caption": "Boiling freshly dug turmeric in an open pan on a farm in Myanmar; the same step is carried out on farms across India.",
+    "caption": "Boiling freshly dug turmeric in an open pan on a farm in Myanmar.",
     "credit": "Etan J. Tal",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:TurmericMyanmar2.jpg"
@@ -309,7 +266,7 @@
     "w": 1920,
     "h": 1280,
     "alt": "A thick layer of yellow-brown turmeric rhizomes spread on the ground beside a village road, with thatched houses behind",
-    "caption": "Boiled turmeric spread to dry in the sun beside a village road in Myanmar.",
+    "caption": "Boiled turmeric drying in the sun beside a village road in Myanmar.",
     "credit": "Etan J. Tal",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:TurmericMyanmar3.jpg"
@@ -318,68 +275,37 @@
  },
  "journey": {
   "paragraphs": [
-   "Turmeric has no single date of discovery. The names are the oldest evidence: haridra in Sanskrit, manjal in Tamil, kunyit in Malay, and the Arabic kurkum, a word also used for saffron, from which botanists took Curcuma. Its uses travelled together. David Sopher, surveying Asia and Oceania in 1964, found the same pattern from India to Polynesia: turmeric as food, as a dye for cloth and skin, and as a sign of good fortune in marriage and other rites. It is a fugitive dye, bright but quick to fade in light, and it turns red with alkali, which is how turmeric and slaked lime came to be made into the red kumkum powder of Indian households. [2]",
-   "Unlike pepper or cloves, turmeric was never a costly long-distance luxury. It was cheap, bulky and grown almost everywhere it was eaten. Europeans met it as a poor relation of saffron: Garcia de Orta, writing in Goa in 1563, called it saffron of the land and noted that it was shipped in quantity from the Malabar ports to Arabia and Persia. In later centuries it reached Western kitchens mainly inside blended curry powders and as a colouring for mustard and pickles. [4][8]"
+   "The oldest evidence is in the names: haridra in Sanskrit, manjal in Tamil, kunyit in Malay, and the Arabic kurkum, from which botanists took Curcuma. David Sopher, surveying Asia and Oceania in 1964, found it used from India to Polynesia as food, as a dye for cloth and skin, and as a sign of good fortune in marriage and other rites. [2]"
   ],
   "timeline": [
    {
     "date": "Third millennium BCE",
     "title": "Starch on a Harappan cooking pot",
-    "text": "Starch grains identified as turmeric and ginger were reported from a cooking vessel at Farmana in Haryana. The authors called the work a pilot study, and the method is still being tested. [7]",
+    "text": "Starch grains reported as turmeric and ginger on a cooking pot at Farmana, Haryana, come from a pilot study whose method is still being tested. [7]",
     "status": "interpretation"
    },
    {
     "date": "Before European contact",
     "title": "Carried across the Pacific",
-    "text": "Turmeric was growing in Polynesia, as far as Hawaii, when Europeans arrived. As a seedless plant it can only have travelled as living rhizomes in the canoes of settlers, though the dates are inferred, not recorded. [2]",
+    "text": "Turmeric was growing as far as Hawaii when Europeans arrived; seedless, it can only have travelled as living rhizomes in settlers' canoes, at dates that are inferred, not recorded. [2]",
     "status": "interpretation"
-   },
-   {
-    "date": "Early centuries CE",
-    "title": "Haridra and manjal in the texts",
-    "text": "Turmeric appears under its Sanskrit and Tamil names in early Indian literature, among cultivated garden plants and as a colouring and ritual substance. The dating of these texts is itself debated. [9]",
-    "status": "documented"
    },
    {
     "date": "c. 1298",
     "title": "Marco Polo's false saffron",
-    "text": "Polo's account of Fujian mentions a fruit that resembles saffron and serves the same purpose. Early editors read this as turmeric. Henry Yule doubted it and thought safflower just as likely. [10]",
+    "text": "Polo describes a fruit in Fujian that serves like saffron; early editors read it as turmeric, but Henry Yule thought safflower just as likely. [10]",
     "status": "interpretation"
    },
    {
     "date": "1563",
     "title": "Orta describes saffron of the land",
-    "text": "In his Colloquies, printed at Goa, Garcia de Orta records its Indian, Malay, Persian and Arabic names and its export from Cannanore and Calicut to Arabia and Persia. [8]",
-    "status": "documented"
-   },
-   {
-    "date": "1753",
-    "title": "Linnaeus names the plant",
-    "text": "Curcuma longa is published in Species Plantarum, giving the cultivated turmeric its scientific name. [3]",
-    "status": "documented"
-   },
-   {
-    "date": "1815",
-    "title": "The pigment is isolated",
-    "text": "Vogel and Pelletier extract the yellow colouring matter and call it curcumin. Its chemical structure is worked out in 1910. [1]",
+    "text": "Garcia de Orta, in Goa, records its export from Cannanore and Calicut to Arabia and Persia, and calls it saffron of the land. [8]",
     "status": "documented"
    },
    {
     "date": "1997",
     "title": "A patent is withdrawn",
-    "text": "The United States patent office cancels a 1995 patent on a use of turmeric powder after India's Council of Scientific and Industrial Research shows that the use was already recorded in older Indian sources. [12]",
-    "status": "documented"
-   },
-   {
-    "date": "2019",
-    "title": "Erode Manjal is registered",
-    "text": "India's Geographical Indications Registry certifies Erode turmeric on 6 March 2019. [5]",
-    "status": "documented"
-   },
-   {
-    "date": "2023",
-    "title": "A national board for turmeric",
-    "text": "The Government of India notifies a National Turmeric Board on 4 October 2023 to coordinate research, quality standards and exports. [6]",
+    "text": "The US patent office cancels a 1995 patent on a use of turmeric powder after India's Council of Scientific and Industrial Research shows it was already recorded in older Indian sources. [12]",
     "status": "documented"
    }
   ],
@@ -426,12 +352,11 @@
     ]
    }
   ],
-  "today": "India is the largest grower, consumer and exporter of turmeric. In 2022 to 2023 it had about 324,000 hectares under the crop and produced about 1.16 million tonnes, more than three quarters of the world's output, led by Maharashtra, Telangana, Karnataka and Tamil Nadu. Most of it is eaten at home. Exports that year were about 153,400 tonnes of turmeric and turmeric products worth 207 million US dollars, shipped as whole fingers, powder and extracted colour, with Bangladesh, the United Arab Emirates, the United States and Malaysia the leading buyers. [6]"
+  "today": "India is the largest grower, consumer and exporter of turmeric: in 2022 to 2023 it produced about 1.16 million tonnes, more than three quarters of the world's output, and exported about 153,400 tonnes worth 207 million US dollars. [6]"
  },
  "preservation": {
   "paragraphs": [
-   "Properly cured turmeric is one of the most durable of spices. Whole fingers, dried hard, are packed in jute gunny sacks and stacked in godowns, and growers who can afford to wait hold stock for months in the hope of a better price. Around Sangli in Maharashtra, dried turmeric has traditionally been stored in deep pits dug in the earth and sealed over, a method said to keep it sound for two or three years.",
-   "For export, polished fingers travel in jute or woven plastic sacks and powder in lined cartons or sealed pouches. At home the rules are simple. The pigment fades in light and the aroma leaves ground turmeric steadily once the jar is opened, so buy powder in small amounts and keep it in the dark. Fresh rhizomes are a different product: they keep for two or three weeks wrapped in the refrigerator and can be frozen whole and grated from frozen."
+   "Properly cured turmeric is one of the most durable of spices. Around Sangli in Maharashtra it has traditionally been stored in deep pits dug in the earth and sealed over, a method said to keep it sound for two or three years."
   ],
   "facts": [
    {
@@ -439,16 +364,8 @@
     "value": "Dried fingers keep their colour and most of their aroma for two to three years"
    },
    {
-    "label": "Ground",
-    "value": "Best within six to twelve months of opening"
-   },
-   {
     "label": "Enemies",
-    "value": "Light, which bleaches the pigment, and damp, which cakes the powder and invites mould"
-   },
-   {
-    "label": "Best container",
-    "value": "An opaque airtight tin or a dark glass jar kept in a cupboard"
+    "value": "Light bleaches the pigment; damp cakes the powder and invites mould"
    },
    {
     "label": "Signs of age",
@@ -461,7 +378,7 @@
    "w": 1920,
    "h": 1440,
    "alt": "A tray of whole dried yellow turmeric rhizomes, some dabbed with red powder and tied with red thread",
-   "caption": "Whole dried turmeric, the form in which it keeps best, left as offerings at a temple in Tamil Nadu.",
+   "caption": "Whole dried turmeric left as offerings at a temple in Tamil Nadu.",
    "credit": "SnapMeUp",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Dry_Turmeric_at_temple.jpg"
@@ -469,8 +386,7 @@
  },
  "flavor": {
   "paragraphs": [
-   "Turmeric is two things in one rhizome. The colour comes from curcumin and its close relatives, pigments with almost no smell. The aroma comes from a separate essential oil dominated by turmerones, which smell earthy, woody and slightly of mustard, with zingiberene, a compound shared with ginger. The balance differs by origin: Alleppey and Lakadong turmeric are deep orange and strongly coloured, while many fingers sold at Erode and Sangli are a lighter, brighter yellow. [1][4]",
-   "Fresh and dried turmeric behave like different ingredients. The fresh rhizome is juicy, crisp and bright, with a carrot-like sweetness and a gingery bite, and it is pounded into the curry pastes of southern Thailand, grated into Vietnamese marinades, pressed for Javanese drinks and pickled raw with lime and salt in western India. Boiling and drying remove that freshness and leave a deeper, muskier, more bitter spice that is always cooked."
+   "Turmeric is two things in one rhizome: a yellow pigment, curcumin, with almost no smell, and an aroma carried by a separate essential oil. The balance differs by origin: Alleppey and Lakadong turmeric are deep orange and strongly coloured, while many fingers sold at Erode and Sangli are a lighter, brighter yellow. [1][4]"
   ],
   "profile": {
    "sweet": 0,
@@ -487,58 +403,38 @@
   "compounds": [
    {
     "name": "Curcumin",
-    "note": "The principal yellow pigment, with its related curcuminoids; colour, a little bitterness and almost no aroma"
+    "note": "The main yellow pigment, with its related curcuminoids: colour, a little bitterness, almost no aroma"
    },
    {
     "name": "Turmerones",
-    "note": "ar-Turmerone and its relatives make up most of the essential oil and give the earthy, woody, mustard-like smell"
-   },
-   {
-    "name": "Zingiberene",
-    "note": "Shared with ginger; a warm, fresh note that is stronger in the undried rhizome"
+    "note": "ar-Turmerone and its relatives make up most of the essential oil: the earthy, woody, mustard-like smell"
    }
   ],
-  "in_the_pan": "Curcumin barely dissolves in water but dissolves readily in fat, so turmeric is usually stirred into hot oil for a few seconds at the start of cooking, which spreads the colour and cooks out the raw, chalky taste. It scorches fast and turns bitter, so the heat is kept moderate and liquid or vegetables follow quickly. Acid keeps it bright yellow; alkali such as baking soda turns it red-brown. Long simmering softens the flavour without losing the colour.",
+  "in_the_pan": "Curcumin dissolves in fat, not water, so turmeric goes into hot oil at the start of cooking. Acid keeps it yellow; alkali such as baking soda turns it red-brown.",
   "pairings": [
    {
     "name": "Rice",
-    "why": "From Tamil lemon rice to Javanese nasi kuning, rice shows the colour better than anything"
+    "why": "From Tamil lemon rice to Javanese nasi kuning"
    },
    {
     "name": "Coconut milk",
-    "why": "Fat carries the pigment in the fish stews of Kerala and the curries of Java and southern Thailand"
+    "why": "Fat carries the pigment in Kerala and Javanese curries"
    },
    {
     "name": "Black mustard seed",
-    "why": "The standard South Indian tempering: mustard popped in oil, then turmeric"
+    "why": "Popped in oil just before it, the standard South Indian tempering"
    },
    {
     "name": "Split pigeon peas",
-    "why": "A pinch boiled with the lentils is the base of everyday dal and sambar"
+    "why": "A pinch in every pot of dal and sambar"
    },
    {
     "name": "Fish",
-    "why": "Rubbed with turmeric and salt before frying in Bengal, Kerala and Thailand, and marinated in it for Hanoi's cha ca"
-   },
-   {
-    "name": "Tamarind",
-    "why": "Sour against earthy in Tamil kuzhambu and the Javanese drink kunyit asam"
-   },
-   {
-    "name": "Ginger",
-    "why": "A botanical relative that sharpens turmeric's muted warmth"
-   },
-   {
-    "name": "Dried red chilli",
-    "why": "The red and yellow pair behind most Indian masalas, and the heart of Kongu cooking"
-   },
-   {
-    "name": "Lemongrass",
-    "why": "Pounded together with fresh turmeric in Thai and Indonesian spice pastes"
+    "why": "Rubbed with turmeric and salt before frying, from Bengal to Thailand"
    },
    {
     "name": "Dill",
-    "why": "The unexpected partner in northern Vietnam, wilted over turmeric fish"
+    "why": "Wilted over turmeric fish in northern Vietnam"
    }
   ],
   "cuisines": [
@@ -559,8 +455,8 @@
    "region": "Kongu Nadu, Tamil Nadu, India",
    "course": "Savory",
    "kind": "traditional",
-   "background": "A dry chicken fry named after Pallipalayam, the town that faces Erode across the Kaveri. It is a signature of Kongu cooking, which uses few ground spices and relies on shallots, dried chillies and coconut.",
-   "role": "Turmeric is the only ground spice in most versions, colouring the meat and tempering the sharpness of the chillies.",
+   "background": "A dry chicken fry named after Pallipalayam, the town facing Erode across the Kaveri, and a signature of Kongu cooking.",
+   "role": "In most versions the only ground spice, it colours the meat and tempers the chillies.",
    "ingredients": [
     "chicken on the bone, in small pieces",
     "shallots",
@@ -570,14 +466,14 @@
     "curry leaves",
     "sesame or coconut oil"
    ],
-   "technique": "Whole deseeded dried chillies and shallots are fried in oil, the chicken and turmeric are added and cooked covered in their own juices, and coconut slivers go in at the end as the pan dries.",
+   "technique": "Dried chillies and shallots are fried in oil, the chicken cooked covered with turmeric in its own juices, and coconut slivers added as the pan dries.",
    "image": {
     "file": "Chicken Pallipalayam.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Chicken_Pallipalayam.jpg/1920px-Chicken_Pallipalayam.jpg",
     "w": 1920,
     "h": 1486,
     "alt": "A steel serving tray of small pieces of chicken in a dry yellow-brown masala with curry leaves and green chillies",
-    "caption": "Pallipalayam chicken on a buffet, photographed in Kerala.",
+    "caption": "Pallipalayam chicken on a buffet in Kerala.",
     "credit": "Vis M",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Chicken_Pallipalayam.jpg"
@@ -588,8 +484,8 @@
    "region": "Kerala, India",
    "course": "Savory",
    "kind": "traditional",
-   "background": "A mild fish stew of the Kerala coast, associated above all with the kitchens of the state's Christian communities. It is eaten with rice or with lacy rice-flour appam.",
-   "role": "Turmeric gives the coconut milk its pale gold colour and stands in for the red chilli of hotter Kerala fish curries.",
+   "background": "A mild fish stew of the Kerala coast, associated above all with the state's Christian communities and eaten with rice or lacy appam.",
+   "role": "Turmeric turns the coconut milk pale gold in place of the red chilli of hotter Kerala fish curries.",
    "ingredients": [
     "firm fish steaks such as seer fish or pomfret",
     "coconut milk",
@@ -599,7 +495,7 @@
     "curry leaves",
     "coconut oil"
    ],
-   "technique": "Fish rubbed with turmeric and salt is lightly fried, then simmered briefly in thin coconut milk with onion, ginger and green chillies and finished with thick coconut milk off the boil.",
+   "technique": "Fish rubbed with turmeric and salt is lightly fried, simmered in thin coconut milk with onion, ginger and green chillies, and finished with thick coconut milk off the boil.",
    "image": {
     "file": "Fish Moilee Kerala Style.JPG",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Fish_Moilee_Kerala_Style.JPG/1920px-Fish_Moilee_Kerala_Style.JPG",
@@ -617,8 +513,8 @@
    "region": "Java, Indonesia",
    "course": "Savory",
    "kind": "traditional",
-   "background": "Yellow rice is festive food in Java and across Indonesia. Moulded into a tall cone it becomes the tumpeng, the centrepiece of a slametan, the communal meal that marks births, anniversaries and thanksgivings.",
-   "role": "Fresh or ground turmeric turns the rice gold, a colour linked with good fortune, and adds a faint earthiness to the coconut milk.",
+   "background": "Festive yellow rice of Java; moulded into a tall cone it becomes the tumpeng, centrepiece of the slametan, the communal meal that marks births, anniversaries and thanksgivings.",
+   "role": "Turmeric turns the rice gold, a colour linked with good fortune.",
    "ingredients": [
     "long grain rice",
     "coconut milk",
@@ -628,7 +524,7 @@
     "kaffir lime leaf",
     "salt"
    ],
-   "technique": "Rice is cooked in coconut milk with turmeric juice, bruised lemongrass and leaves, then steamed until fluffy and pressed into a cone or served in mounds with side dishes.",
+   "technique": "Rice is cooked in coconut milk with turmeric juice, lemongrass and leaves, steamed until fluffy and pressed into a cone or served in mounds.",
    "image": {
     "file": "Nasi Tumpengan.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nasi_Tumpengan.jpg/1920px-Nasi_Tumpengan.jpg",
@@ -647,8 +543,8 @@
    "region": "Hanoi, Vietnam",
    "course": "Savory",
    "kind": "traditional",
-   "background": "Hanoi's best known fish dish takes its name from a family restaurant in the Old Quarter that has served it since the late nineteenth century; the street outside is now called Cha Ca. It is cooked at the table and eaten with rice vermicelli, peanuts and herbs.",
-   "role": "Fresh turmeric, pounded with galangal, stains the fish deep yellow and gives the marinade its earthy base.",
+   "background": "Hanoi's best known fish dish takes its name from a family restaurant in the Old Quarter that has served it since the late nineteenth century; the street outside is now called Cha Ca.",
+   "role": "Fresh turmeric pounded with galangal stains the fish deep yellow.",
    "ingredients": [
     "firm river fish such as catfish",
     "fresh turmeric",
@@ -677,8 +573,8 @@
    "region": "Goa and the Konkan and Tulu Nadu coast, India",
    "course": "Dessert and baking",
    "kind": "traditional",
-   "background": "Sweet rice parcels steamed in fresh turmeric leaves, made along India's west coast in the monsoon months when the leaves are at their best. Goan Catholics make patoleo for the feast of the Assumption on 15 August, and Hindu households of the Konkan and Tulu Nadu make their own versions for Nag Panchami and Ganesh Chaturthi.",
-   "role": "Here the leaf is the spice: steaming releases a perfume from the turmeric leaf that scents the rice and coconut filling.",
+   "background": "Sweet rice parcels steamed in fresh turmeric leaves on India's west coast in the monsoon months. Goan Catholics make patoleo for the Assumption on 15 August, Hindu households of the Konkan and Tulu Nadu for Nag Panchami and Ganesh Chaturthi.",
+   "role": "Here the leaf is the spice, perfuming the rice and coconut as it steams.",
    "ingredients": [
     "fresh turmeric leaves",
     "rice, soaked and ground to a paste",
@@ -687,7 +583,7 @@
     "cardamom",
     "salt"
    ],
-   "technique": "Rice paste is spread thinly on each leaf, a line of coconut and jaggery is laid down the middle, and the leaf is folded shut and steamed for about twenty minutes.",
+   "technique": "Rice paste is spread on each leaf, filled with coconut and jaggery, folded shut and steamed for about twenty minutes.",
    "image": {
     "file": "Manjaltirethadye is a type of cake that is steam-boiled in folded turmeric leaves (14).jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Manjaltirethadye_is_a_type_of_cake_that_is_steam-boiled_in_folded_turmeric_leaves_%2814%29.jpg/1920px-Manjaltirethadye_is_a_type_of_cake_that_is_steam-boiled_in_folded_turmeric_leaves_%2814%29.jpg",
@@ -705,8 +601,8 @@
    "region": "Cafes worldwide",
    "course": "Drink",
    "kind": "contemporary",
-   "background": "Cafe menus in cities such as London, Sydney and San Francisco took up turmeric latte, also sold as golden milk, in the mid 2010s. It descends from haldi doodh, the turmeric milk of North Indian homes, and has cousins in Java's bottled kunyit asam and Okinawa's ucchin tea.",
-   "role": "Turmeric supplies the colour and an earthy bitterness that sweetened hot milk softens.",
+   "background": "Cafes from London to Sydney took up the turmeric latte, or golden milk, in the mid 2010s; it descends from haldi doodh, the turmeric milk of North Indian homes.",
+   "role": "Turmeric gives colour and an earthy bitterness that sweetened milk softens.",
    "ingredients": [
     "milk or a plant milk",
     "ground or fresh turmeric",
@@ -715,7 +611,7 @@
     "black pepper",
     "honey or sugar"
    ],
-   "technique": "The spices are whisked into milk, brought just to a simmer for a few minutes, strained if fresh roots were used, sweetened and frothed.",
+   "technique": "The spices are whisked into milk, brought just to a simmer, strained if fresh roots were used, sweetened and frothed.",
    "image": {
     "file": "Golden turmeric latte - Hello My Moon 2024-04-07.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Golden_turmeric_latte_-_Hello_My_Moon_2024-04-07.jpg/1920px-Golden_turmeric_latte_-_Hello_My_Moon_2024-04-07.jpg",
@@ -734,7 +630,7 @@
    "title": "Lemon rice (elumichai sadam)",
    "origin": "Tamil Nadu, India",
    "kind": "traditional",
-   "intro": "One of the mixed rices of Tamil home cooking, packed for journeys and temple outings because it keeps well at room temperature for a day. Turmeric goes into the hot oil, and the lemon is added off the heat so that it stays fresh.",
+   "intro": "One of the mixed rices of Tamil home cooking, packed for journeys and temple outings because it keeps well at room temperature for a day.",
    "serves": "4",
    "time": "20 minutes with cooked rice",
    "ingredients": [
@@ -760,13 +656,13 @@
     "Lower the heat, stir in the turmeric and salt for 10 seconds, then take the pan off the heat.",
     "Stir in the lemon juice, add the rice and fold gently until every grain is yellow. Taste for salt and lemon. Rest for 10 minutes before serving."
    ],
-   "note": "Day-old rice works well. Do not return the pan to the heat after adding the lemon juice, or it will turn bitter."
+   "note": "Day-old rice works well; keep the pan off the heat once the lemon is in, or it will turn bitter."
   },
   "adventurous": {
    "title": "Turmeric fish with dill, in the manner of cha ca",
    "origin": "Hanoi, Vietnam",
    "kind": "adaptation",
-   "intro": "A home version of Hanoi's cha ca La Vong, built for a single frying pan instead of a charcoal grill and a table burner. It shows what fresh turmeric can do that the powder cannot.",
+   "intro": "A home version of Hanoi's cha ca La Vong, made in one frying pan instead of over a charcoal grill and a table burner.",
    "serves": "4",
    "time": "45 minutes, plus 1 hour to marinate",
    "ingredients": [
@@ -790,22 +686,17 @@
     "Heat the remaining 4 tablespoons of oil in a large frying pan over medium-high heat. Fry the fish in a single layer for 2 to 3 minutes a side until golden and just cooked. Work in two batches if the pan is crowded.",
     "Return all the fish to the pan, add the dill and spring onions and toss for about 30 seconds, until just wilted.",
     "Spoon the fish, herbs and yellow oil over the noodles. Scatter with peanuts and serve with the dipping sauce."
-   ],
-   "note": "In Hanoi the marinade is soured with fermented rice and the dish is served with fermented shrimp paste; yogurt and the lime dipping sauce are stand-ins. Fresh turmeric stains fingers and boards, so wear gloves."
+   ]
   },
   "tips": [
-   "Fry ground turmeric in oil for a few seconds over moderate heat before adding liquid. Raw powder stirred in at the end tastes chalky.",
-   "Use it sparingly. A quarter to half a teaspoon is enough for a dish for four, and too much makes food bitter.",
-   "To swap fresh for dried, use about three times the volume: one tablespoon of grated fresh rhizome for one teaspoon of powder.",
-   "Turmeric stains plastic, wood and cloth. Sunlight fades a fresh stain better than scrubbing does, because the pigment breaks down in light.",
-   "Whole dried fingers are very hard. Break them with a pestle before grinding, or buy good powder in small quantities."
+   "Use it sparingly: a quarter to half a teaspoon is enough for four, and too much makes food bitter.",
+   "Use about three times the volume of fresh to dried: one tablespoon grated rhizome for one teaspoon of powder.",
+   "Turmeric stains plastic, wood and cloth; sunlight fades a fresh stain better than scrubbing does."
   ],
   "substitutions": [
-   "There is no real substitute for the flavour of turmeric. If it is only one spice among many in a masala, the dish will survive without it, paler.",
-   "For colour alone, saffron or annatto will tint a dish yellow to orange, each with its own quite different taste.",
-   "Fresh and dried turmeric can stand in for each other in cooked dishes, but only the fresh rhizome works in raw pickles and pounded Southeast Asian pastes."
+   "There is no real substitute for its flavour; for colour alone, saffron or annatto will tint a dish, each with a quite different taste."
   ],
-  "storage": "Keep ground turmeric in an airtight tin or dark jar away from light and the heat of the stove, and replace it within a year. Wrap fresh rhizomes in paper in the refrigerator for up to three weeks, or freeze them whole.",
+  "storage": "Keep ground turmeric airtight and dark and replace it within a year; wrap fresh rhizomes in paper and refrigerate them for up to three weeks, or freeze them whole.",
   "related": [
    "Ginger",
    "Saffron",
